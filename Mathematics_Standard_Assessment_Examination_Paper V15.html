@@ -1,0 +1,2531 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="artifact-type" content="dashboard">
+<meta name="design-style" content="showroom">
+<title>CBSE Class 10 Mathematics Standard — 5-Year Solved Question Bank (2021–2025)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.18.2/dist/contrib/auto-render.min.js"></script>
+<script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+<style>
+:root {
+  color-scheme: light;
+  --background: #fbfbfd;
+  --surface-container-low: #f5f5f7;
+  --surface-container: #e8e8ed;
+  --surface-container-high: #dcdce1;
+  --surface-translucent: rgba(251, 251, 253, 0.88);
+  --on-surface: #1d1d1f;
+  --on-surface-variant: #6e6e73;
+  --outline: #d2d2d7;
+  --outline-variant: #e5e5ea;
+  --primary: #006bd6;
+  --primary-hover: #0055ad;
+  --on-primary: #ffffff;
+  --primary-container: #e8f1fd;
+  --on-primary-container: #0058b0;
+  --secondary: #bf4800;
+  --secondary-container: #fff0e6;
+  --tertiary: #1d1d1f;
+  --positive: #248a3d;
+  --positive-container: #eaf7ee;
+  --warning: #b25000;
+  --warning-container: #fff4e5;
+  --error: #d70015;
+  --error-container: #fdebec;
+  --on-error: #ffffff;
+  --focus: #006bd6;
+  --data-1: #006bd6;
+  --data-2: #bf4800;
+  --data-3: #248a3d;
+  --data-4: #8944ab;
+  --data-context: #aeaeb2;
+  --font-headline: 'Inter Tight', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-label: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+  --display-size: clamp(1.85rem, 1.35rem + 1.6vw, 2.65rem);
+  --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.55rem);
+  --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  --label-size: 0.75rem;
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --rounded: 9999px;
+  --rounded-md: 0.75rem;
+  --rounded-lg: 1.25rem;
+  --rounded-full: 9999px;
+  --headline-tracking: -0.035em;
+  --figure-tracking: -0.03em;
+  --tile-shadow-hover: 0 8px 28px rgba(0, 0, 0, 0.08);
+  --nav-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body {
+  overflow-x: clip;
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--body-size);
+  line-height: 1.55;
+  scroll-behavior: smooth;
+}
+header { position: static !important; }
+button, input, select, textarea { font-family: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Transparent shifting top navigation bar */
+.top-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background: transparent;
+  border-bottom: 1px solid transparent;
+  transition: background-color var(--dur-short) var(--ease-out),
+              border-color var(--dur-short) var(--ease-out),
+              box-shadow var(--dur-short) var(--ease-out),
+              backdrop-filter var(--dur-short) var(--ease-out);
+}
+.top-nav.scrolled {
+  background: var(--surface-translucent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom-color: var(--outline-variant);
+  box-shadow: var(--nav-shadow);
+}
+.top-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-sm) var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  min-height: 64px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  color: var(--on-surface);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: var(--space-xs) 0;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--rounded-md);
+  background: var(--primary);
+  color: var(--on-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+.nav-tab {
+  background: transparent;
+  color: var(--on-surface-variant);
+  border: 0;
+  border-radius: var(--rounded);
+  padding: var(--space-sm) var(--space-md);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+}
+.nav-tab:hover {
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+}
+.nav-tab.active {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-weight: 600;
+}
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.mobile-toggle {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline);
+  background: var(--background);
+  color: var(--on-surface);
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.mobile-dropdown {
+  display: none;
+  background: var(--background);
+  border-top: 1px solid var(--outline-variant);
+  border-bottom: 1px solid var(--outline-variant);
+  padding: var(--space-md) var(--space-lg);
+  flex-direction: column;
+  gap: var(--space-xs);
+  box-shadow: var(--nav-shadow);
+}
+.mobile-dropdown.open { display: flex; }
+
+/* Main container */
+.page-grid {
+  display: grid;
+  gap: var(--space-lg);
+  padding: calc(64px + var(--space-lg)) var(--space-lg) var(--space-xl);
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.page-grid * { min-width: 0; }
+
+/* Hero masthead */
+.hero-band {
+  text-align: center;
+  padding: var(--space-lg) var(--space-md) var(--space-md);
+}
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: var(--label-size);
+  font-weight: 600;
+  color: var(--secondary);
+  background: var(--secondary-container);
+  padding: 0.3rem 0.85rem;
+  border-radius: var(--rounded);
+  margin-bottom: var(--space-sm);
+}
+.hero-band h1 {
+  font-family: var(--font-headline);
+  font-size: var(--display-size);
+  font-weight: 700;
+  letter-spacing: var(--headline-tracking);
+  line-height: 1.08;
+  margin: 0;
+  color: var(--on-surface);
+}
+.hero-band .lede {
+  color: var(--on-surface-variant);
+  max-width: 60ch;
+  margin: var(--space-md) auto 0;
+  font-size: var(--subhead-size);
+}
+
+/* KPI summary strip */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+.tile {
+  background: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  border: 0;
+}
+.tile.figure {
+  text-align: center;
+  padding: var(--space-lg) var(--space-md);
+}
+.tile.figure .label {
+  font-size: var(--label-size);
+  font-weight: 500;
+  color: var(--on-surface-variant);
+}
+.tile.figure .value {
+  font-family: var(--font-headline);
+  font-size: clamp(1.75rem, 1.4rem + 1vw, 2.35rem);
+  font-weight: 700;
+  letter-spacing: var(--figure-tracking);
+  line-height: 1.15;
+  color: var(--on-surface);
+  margin: var(--space-xs) 0;
+  font-variant-numeric: tabular-nums;
+}
+.tile.figure .caption {
+  font-size: 0.8125rem;
+  color: var(--on-surface-variant);
+}
+
+/* Buttons & Chips */
+.btn-primary {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-radius: var(--rounded);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.65rem 1.35rem;
+  min-height: 44px;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+.btn-primary:hover { background: var(--primary-hover); }
+.btn-secondary {
+  background: var(--surface-container);
+  color: var(--on-surface);
+  border-radius: var(--rounded);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.65rem 1.2rem;
+  min-height: 44px;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  transition: background-color var(--dur-micro) var(--ease-out);
+}
+.btn-secondary:hover { background: var(--surface-container-high); }
+.btn-ghost {
+  background: transparent;
+  color: var(--primary);
+  border-radius: var(--rounded);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.55rem 1rem;
+  min-height: 44px;
+  border: 1px solid var(--outline);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+.btn-ghost:hover { background: var(--primary-container); border-color: var(--primary); }
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  border-radius: var(--rounded);
+  padding: 0.2rem 0.65rem;
+  font-size: var(--label-size);
+  font-weight: 500;
+}
+.chip.neutral {
+  background: var(--surface-container);
+  color: var(--on-surface);
+}
+.chip.repeated {
+  background: var(--secondary-container);
+  color: var(--secondary);
+  font-weight: 600;
+}
+.chip.solved {
+  background: var(--positive-container);
+  color: var(--positive);
+  font-weight: 600;
+}
+.chip.mono {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+/* View Panels */
+.view-section { display: none; gap: var(--space-lg); flex-direction: column; }
+.view-section.active { display: flex; }
+
+/* Filter Bar */
+.filter-panel {
+  background: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  display: grid;
+  gap: var(--space-md);
+}
+.filter-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--space-md);
+  align-items: end;
+}
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.field-group label {
+  font-size: var(--label-size);
+  font-weight: 500;
+  color: var(--on-surface-variant);
+}
+.field-control {
+  background: var(--background);
+  color: var(--on-surface);
+  border: 1px solid var(--outline);
+  border-radius: var(--rounded-md);
+  padding: 0.6rem 0.85rem;
+  min-height: 44px;
+  font-size: 0.9rem;
+  width: 100%;
+}
+select.field-control { padding-right: 2rem; }
+.field-control:focus {
+  border-color: var(--primary);
+  outline: 2px solid var(--primary-container);
+}
+
+.pill-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  align-items: center;
+}
+.filter-pill {
+  background: var(--background);
+  color: var(--on-surface-variant);
+  border: 1px solid var(--outline);
+  border-radius: var(--rounded);
+  padding: 0.45rem 0.95rem;
+  min-height: 44px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color var(--dur-micro), color var(--dur-micro), border-color var(--dur-micro);
+}
+.filter-pill:hover { border-color: var(--primary); color: var(--on-surface); }
+.filter-pill.active {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--primary);
+}
+
+/* Question Cards */
+.questions-list {
+  display: grid;
+  gap: var(--space-md);
+}
+.q-card {
+  background: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  display: grid;
+  gap: var(--space-md);
+  transition: box-shadow var(--dur-short) var(--ease-out);
+}
+.q-card:hover { box-shadow: var(--tile-shadow-hover); }
+.q-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+.q-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+.q-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.icon-btn {
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--rounded);
+  border: 1px solid var(--outline);
+  background: var(--background);
+  color: var(--on-surface-variant);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 0.35rem;
+  padding: 0 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+.icon-btn:hover { border-color: var(--primary); color: var(--primary); }
+.icon-btn.active-bookmark {
+  background: var(--warning-container);
+  border-color: var(--warning);
+  color: var(--warning);
+}
+.icon-btn.active-solved {
+  background: var(--positive-container);
+  border-color: var(--positive);
+  color: var(--positive);
+}
+
+.q-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--space-lg);
+  align-items: start;
+}
+.q-body.no-fig { grid-template-columns: minmax(0, 1fr); }
+.q-text {
+  font-size: 1rem;
+  color: var(--on-surface);
+  line-height: 1.65;
+  max-width: 72ch;
+}
+.q-figure {
+  background: var(--background);
+  border-radius: var(--rounded-md);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  min-width: 220px;
+  max-width: 280px;
+}
+.q-figure figcaption {
+  font-size: 0.75rem;
+  color: var(--on-surface-variant);
+  text-align: center;
+}
+
+.mcq-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+.mcq-opt {
+  background: var(--background);
+  border: 1px solid var(--outline);
+  border-radius: var(--rounded-md);
+  padding: 0.65rem 0.9rem;
+  min-height: 44px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+  color: var(--on-surface);
+  transition: border-color var(--dur-micro), background-color var(--dur-micro);
+}
+.mcq-opt:hover { border-color: var(--primary); background: var(--primary-container); }
+.mcq-opt.opt-correct {
+  background: var(--positive-container);
+  border-color: var(--positive);
+  color: var(--positive);
+  font-weight: 600;
+}
+.mcq-opt.opt-wrong {
+  background: var(--error-container);
+  border-color: var(--error);
+  color: var(--error);
+}
+.mcq-opt.opt-selected {
+  background: var(--primary-container);
+  border-color: var(--primary);
+  color: var(--on-primary-container);
+  font-weight: 600;
+}
+
+.sol-drawer {
+  background: var(--background);
+  border-radius: var(--rounded-md);
+  padding: var(--space-md) var(--space-lg);
+  border-left: 3px solid var(--primary);
+  display: none;
+  gap: var(--space-sm);
+}
+.sol-drawer.open { display: grid; }
+.sol-step {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: var(--space-sm);
+  align-items: start;
+  font-size: 0.94rem;
+}
+.step-num {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--rounded);
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.final-ans-bar {
+  margin-top: var(--space-xs);
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--rounded-md);
+  background: var(--positive-container);
+  color: var(--positive);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+/* Pagination */
+.pagination-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  padding: var(--space-md) 0;
+}
+
+/* Formula Hub */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--space-sm);
+}
+.chap-btn {
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  border: 1px solid transparent;
+  border-radius: var(--rounded-md);
+  padding: 0.75rem 1rem;
+  min-height: 48px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.chap-btn:hover { background: var(--surface-container); }
+.chap-btn.active {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  border-color: var(--primary);
+  font-weight: 600;
+}
+.formula-board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-md);
+}
+.formula-card {
+  background: var(--surface-container-low);
+  border-radius: var(--rounded-lg);
+  padding: var(--space-lg);
+  display: grid;
+  gap: var(--space-sm);
+  align-content: start;
+}
+.formula-card h3 {
+  margin: 0;
+  font-family: var(--font-headline);
+  font-size: var(--subhead-size);
+  font-weight: 600;
+}
+.formula-math {
+  background: var(--background);
+  border-radius: var(--rounded-md);
+  padding: var(--space-md);
+  overflow-x: auto;
+  font-size: 0.96rem;
+}
+
+/* Mock Test Simulator */
+.mock-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: var(--space-lg);
+  align-items: start;
+}
+.timer-badge {
+  font-family: var(--font-mono);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+.palette-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.4rem;
+}
+.pal-btn {
+  min-height: 44px;
+  border-radius: var(--rounded-md);
+  border: 1px solid var(--outline);
+  background: var(--background);
+  color: var(--on-surface);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.pal-btn.current { border: 2px solid var(--primary); font-weight: 700; }
+.pal-btn.answered { background: var(--primary-container); color: var(--on-primary-container); border-color: var(--primary); }
+.pal-btn.marked { background: var(--warning-container); color: var(--warning); border-color: var(--warning); }
+
+/* Profile & Analytics */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: var(--space-lg);
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+.data-table th {
+  text-align: left;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--outline-variant);
+}
+.data-table td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--outline-variant);
+  font-variant-numeric: tabular-nums;
+}
+.status-msg {
+  font-size: 0.85rem;
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--rounded-md);
+  display: none;
+}
+.status-msg.show { display: block; }
+.status-msg.ok { background: var(--positive-container); color: var(--positive); }
+.status-msg.err { background: var(--error-container); color: var(--error); }
+
+/* Bottom-left auto-hiding scroll-to-top button */
+.scroll-top-btn {
+  position: fixed;
+  bottom: var(--space-lg);
+  left: var(--space-lg);
+  z-index: 45;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--rounded);
+  border: 0;
+  background: var(--primary);
+  color: var(--on-primary);
+  box-shadow: var(--tile-shadow-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out), background-color var(--dur-micro);
+}
+.scroll-top-btn.visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.scroll-top-btn:hover { background: var(--primary-hover); }
+
+/* Footer */
+.site-footer {
+  margin-top: var(--space-xl);
+  padding: var(--space-xl) var(--space-lg);
+  background: var(--surface-container-low);
+  border-top: 1px solid var(--outline-variant);
+  text-align: center;
+  display: grid;
+  gap: var(--space-sm);
+}
+.footer-credit {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-size: 0.95rem;
+  color: var(--on-surface);
+}
+.footer-meta {
+  font-size: 0.8125rem;
+  color: var(--on-surface-variant);
+  max-width: 65ch;
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mock-layout { grid-template-columns: 1fr; }
+  .q-body { grid-template-columns: 1fr; }
+  .q-figure { max-width: 100%; }
+}
+@media (max-width: 640px) {
+  .nav-links { display: none; }
+  .mobile-toggle { display: inline-flex; }
+  .page-grid { padding: calc(64px + var(--space-md)) var(--space-md) var(--space-lg); }
+  .kpi-grid { grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
+  .tile { padding: var(--space-md); }
+  .scroll-top-btn { bottom: var(--space-md); left: var(--space-md); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+
+<nav id="top-nav" class="top-nav" aria-label="Primary navigation">
+  <div class="top-nav-inner">
+    <button type="button" class="brand" onclick="switchView('bank')">
+      <span class="brand-mark">10</span>
+      <span>CBSE Maths Standard</span>
+    </button>
+
+    <div class="nav-links" role="tablist">
+      <button type="button" class="nav-tab active" data-view="bank" onclick="switchView('bank')">
+        <i data-lucide="library" width="16" height="16"></i> Question Bank (210)
+      </button>
+      <button type="button" class="nav-tab" data-view="formulas" onclick="switchView('formulas')">
+        <i data-lucide="sigma" width="16" height="16"></i> Formula Hub
+      </button>
+      <button type="button" class="nav-tab" data-view="mock" onclick="switchView('mock')">
+        <i data-lucide="timer" width="16" height="16"></i> Mock Test
+      </button>
+      <button type="button" class="nav-tab" data-view="profile" onclick="switchView('profile')">
+        <i data-lucide="user-check" width="16" height="16"></i> Profile &amp; Progress
+      </button>
+    </div>
+
+    <div class="nav-actions">
+      <button type="button" id="nav-user-pill" class="btn-ghost" onclick="switchView('profile')">
+        <i data-lucide="user" width="16" height="16"></i>
+        <span id="nav-user-label">Sign in</span>
+      </button>
+      <button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false" onclick="toggleMobileMenu()">
+        <i data-lucide="menu" width="20" height="20"></i>
+      </button>
+    </div>
+  </div>
+  <div id="mobile-dropdown" class="mobile-dropdown">
+    <button type="button" class="nav-tab active" data-view="bank" onclick="switchView('bank'); toggleMobileMenu(false);">Question Bank (210)</button>
+    <button type="button" class="nav-tab" data-view="formulas" onclick="switchView('formulas'); toggleMobileMenu(false);">Formula &amp; Revision Hub</button>
+    <button type="button" class="nav-tab" data-view="mock" onclick="switchView('mock'); toggleMobileMenu(false);">Timed Mock Test</button>
+    <button type="button" class="nav-tab" data-view="profile" onclick="switchView('profile'); toggleMobileMenu(false);">Profile &amp; Progress</button>
+  </div>
+</nav>
+
+<main class="page-grid">
+  <header class="hero-band">
+    <span class="eyebrow">2021–2025 Board Archives · Sets 1, 2 &amp; 3</span>
+    <h1>CBSE Class 10 Mathematics Standard</h1>
+    <p class="lede">Complete 5-year solved question bank with 210 board-standard questions across 14 chapters, repeated-topic badges, geometric diagrams, formula revision, and a timed 80-mark simulator.</p>
+  </header>
+
+  <section class="kpi-grid" aria-label="Question Bank Summary">
+    <div class="tile figure">
+      <div class="label">Total Solved Pool</div>
+      <div class="value" id="kpi-total">210</div>
+      <div class="caption">42 questions per year · Sets 1–3</div>
+    </div>
+    <div class="tile figure">
+      <div class="label">Repeated Board Themes</div>
+      <div class="value" id="kpi-repeated">0</div>
+      <div class="caption">Tagged across 2021–2025 papers</div>
+    </div>
+    <div class="tile figure">
+      <div class="label">Solved by You</div>
+      <div class="value" id="kpi-solved">0</div>
+      <div class="caption" id="kpi-solved-pct">0% of bank completed</div>
+    </div>
+    <div class="tile figure">
+      <div class="label">Bookmarked</div>
+      <div class="value" id="kpi-bookmarks">0</div>
+      <div class="caption">Saved to active profile</div>
+    </div>
+  </section>
+
+  <!-- VIEW 1: QUESTION BANK -->
+  <section id="view-bank" class="view-section active" aria-label="Solved Question Bank">
+    <div class="filter-panel">
+      <div class="filter-row">
+        <div class="field-group">
+          <label for="f-search">Search questions or concepts</label>
+          <input id="f-search" type="search" class="field-control" placeholder="e.g. Thales, HCF, discriminant, rhombus…" oninput="applyFilters()">
+        </div>
+        <div class="field-group">
+          <label for="f-year">Board Year</label>
+          <select id="f-year" class="field-control" onchange="applyFilters()">
+            <option value="all">All Years (2021–2025)</option>
+            <option value="2025">2025 (42 Qs)</option>
+            <option value="2024">2024 (42 Qs)</option>
+            <option value="2023">2023 (42 Qs)</option>
+            <option value="2022">2022 (42 Qs)</option>
+            <option value="2021">2021 (42 Qs)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="f-set">Paper Set</label>
+          <select id="f-set" class="field-control" onchange="applyFilters()">
+            <option value="all">All Sets (1, 2 &amp; 3)</option>
+            <option value="Set 1">Set 1</option>
+            <option value="Set 2">Set 2</option>
+            <option value="Set 3">Set 3</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="f-chapter">Syllabus Chapter</label>
+          <select id="f-chapter" class="field-control" onchange="applyFilters()">
+            <option value="all">All 14 Chapters</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="pill-strip" aria-label="Mark type and quick filters">
+        <button type="button" class="filter-pill active" data-mark="all" onclick="setMarkFilter('all', this)">All Marks</button>
+        <button type="button" class="filter-pill" data-mark="1" onclick="setMarkFilter('1', this)">1 Mark (MCQ)</button>
+        <button type="button" class="filter-pill" data-mark="2" onclick="setMarkFilter('2', this)">2 Marks (VSA)</button>
+        <button type="button" class="filter-pill" data-mark="3" onclick="setMarkFilter('3', this)">3 Marks (SA)</button>
+        <button type="button" class="filter-pill" data-mark="4" onclick="setMarkFilter('4', this)">4 Marks (Case Study)</button>
+        <button type="button" class="filter-pill" data-mark="5" onclick="setMarkFilter('5', this)">5 Marks (LA)</button>
+        <button type="button" class="filter-pill" id="pill-repeated" onclick="toggleQuickFlag('repeated', this)">Repeated Only</button>
+        <button type="button" class="filter-pill" id="pill-bookmarks" onclick="toggleQuickFlag('bookmarks', this)">Bookmarked</button>
+        <button type="button" class="filter-pill" id="pill-unsolved" onclick="toggleQuickFlag('unsolved', this)">Unsolved Only</button>
+      </div>
+
+      <div class="pagination-bar" style="padding: 0;">
+        <span id="results-summary" style="font-size: 0.875rem; color: var(--on-surface-variant);">Showing 210 questions</span>
+        <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;">
+          <button type="button" class="btn-secondary" onclick="toggleAllSolutions(true)">Expand visible solutions</button>
+          <button type="button" class="btn-secondary" onclick="resetBankFilters()">Reset filters</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="questions-container" class="questions-list"></div>
+
+    <div class="pagination-bar">
+      <button type="button" id="prev-page-btn" class="btn-secondary" onclick="changePage(-1)">Previous</button>
+      <span id="page-indicator" style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--on-surface-variant);">Page 1</span>
+      <button type="button" id="next-page-btn" class="btn-secondary" onclick="changePage(1)">Next</button>
+    </div>
+  </section>
+
+  <!-- VIEW 2: FORMULA & KEY POINTS REVISION HUB -->
+  <section id="view-formulas" class="view-section" aria-label="Formula and Key Points Revision Hub">
+    <div class="tile">
+      <h2 style="margin: 0 0 var(--space-xs); font-family: var(--font-headline);">Formula &amp; Key Points Revision Hub</h2>
+      <p style="margin: 0 0 var(--space-md); color: var(--on-surface-variant);">Select any of the 14 NCERT / CBSE Class 10 Mathematics Standard chapters to revise key definitions, identities, theorems, and geometric schematics.</p>
+      <div id="formula-chapter-grid" class="chapter-grid"></div>
+    </div>
+    <div id="formula-detail-area" class="formula-board"></div>
+  </section>
+
+  <!-- VIEW 3: TIMED MOCK TEST MODE -->
+  <section id="view-mock" class="view-section" aria-label="Timed Mock Test Simulator">
+    <div id="mock-setup" class="tile">
+      <h2 style="margin: 0 0 var(--space-xs); font-family: var(--font-headline);">Timed Mock Test Simulator</h2>
+      <p style="margin: 0 0 var(--space-lg); color: var(--on-surface-variant);">Practise under real board examination conditions with hidden solutions until submission. Default preset follows the CBSE 80-mark, 3-hour (180-minute) blueprint.</p>
+      <div class="filter-row">
+        <div class="field-group">
+          <label for="m-preset">Test Mode</label>
+          <select id="m-preset" class="field-control" onchange="onMockPresetChange()">
+            <option value="full80">Full Board Paper (38 Qs · 80 Marks · 180 min)</option>
+            <option value="quick20">Quick Chapter / Mixed Sprint (15 Qs · 30 min)</option>
+            <option value="mcq20">Section A MCQ Blitz (20 Qs · 20 Marks · 25 min)</option>
+            <option value="custom">Custom Filter Selection</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="m-chapter">Filter by Chapter</label>
+          <select id="m-chapter" class="field-control">
+            <option value="all">All 14 Chapters</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="m-mark">Filter by Mark Type</label>
+          <select id="m-mark" class="field-control">
+            <option value="all">Mixed (Board Blueprint)</option>
+            <option value="1">1 Mark MCQs Only</option>
+            <option value="2">2 Marks Only</option>
+            <option value="3">3 Marks Only</option>
+            <option value="4">4 Marks Case Studies Only</option>
+            <option value="5">5 Marks Long Answers Only</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="m-minutes">Custom Timer (Minutes)</label>
+          <input id="m-minutes" type="number" class="field-control" min="5" max="240" value="180">
+        </div>
+      </div>
+      <div style="margin-top: var(--space-lg); display: flex; gap: var(--space-md); align-items: center; flex-wrap: wrap;">
+        <button type="button" class="btn-primary" onclick="startMockTest()">
+          <i data-lucide="play" width="16" height="16"></i> Start Timed Examination
+        </button>
+        <span id="mock-setup-msg" class="status-msg"></span>
+      </div>
+    </div>
+
+    <div id="mock-active" style="display: none;">
+      <div class="mock-layout">
+        <div class="tile" style="display: grid; gap: var(--space-md);">
+          <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-sm); border-bottom: 1px solid var(--outline-variant); padding-bottom: var(--space-sm);">
+            <div>
+              <span id="mock-q-counter" class="chip mono">Q 1 / 38</span>
+              <span id="mock-q-meta" class="chip neutral" style="margin-left: 0.4rem;">1 Mark</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: var(--space-sm);">
+              <button type="button" class="btn-ghost" onclick="toggleMockFlag()">Flag for Review</button>
+              <button type="button" id="mock-submit-btn" class="btn-primary" onclick="submitMockTest(this)">Submit Paper</button>
+            </div>
+          </div>
+
+          <div id="mock-q-body" class="q-body"></div>
+          <div id="mock-q-input-area"></div>
+
+          <div style="display: flex; justify-content: space-between; gap: var(--space-sm); padding-top: var(--space-sm); border-top: 1px solid var(--outline-variant);">
+            <button type="button" class="btn-secondary" onclick="stepMockQuestion(-1)">Previous Question</button>
+            <button type="button" class="btn-primary" onclick="stepMockQuestion(1)">Next Question</button>
+          </div>
+        </div>
+
+        <aside class="tile" style="display: grid; gap: var(--space-md);">
+          <div>
+            <div style="font-size: var(--label-size); color: var(--on-surface-variant);">Time Remaining</div>
+            <div id="mock-timer" class="timer-badge">03:00:00</div>
+          </div>
+          <div>
+            <div style="font-size: var(--label-size); color: var(--on-surface-variant); margin-bottom: var(--space-xs);">Question Palette</div>
+            <div id="mock-palette" class="palette-grid"></div>
+          </div>
+          <div style="font-size: 0.78rem; color: var(--on-surface-variant); display: grid; gap: 0.25rem;">
+            <span>Blue: Answered · Amber: Flagged · Solutions remain locked until submission.</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <div id="mock-results" class="tile" style="display: none; gap: var(--space-md);"></div>
+  </section>
+
+  <!-- VIEW 4: USER PROFILE & TEST HISTORY -->
+  <section id="view-profile" class="view-section" aria-label="User Profile and Progress">
+    <div class="profile-grid">
+      <div class="tile" style="display: grid; gap: var(--space-md); align-content: start;">
+        <h2 style="margin: 0; font-family: var(--font-headline);">Local Profile (No Email Required)</h2>
+        <p style="margin: 0; color: var(--on-surface-variant); font-size: 0.9rem;">Create or sign in with just your Name and Password to persist your solved questions, bookmarks, and mock test history.</p>
+
+        <div id="auth-form-box" style="display: grid; gap: var(--space-md);">
+          <div class="field-group">
+            <label for="auth-name">Student Name</label>
+            <input id="auth-name" type="text" class="field-control" placeholder="Enter your full name">
+          </div>
+          <div class="field-group">
+            <label for="auth-pass">Password</label>
+            <input id="auth-pass" type="password" class="field-control" placeholder="Choose or enter password">
+          </div>
+          <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;">
+            <button type="button" class="btn-primary" onclick="handleAuth('login')">Sign In</button>
+            <button type="button" class="btn-secondary" onclick="handleAuth('register')">Register New Profile</button>
+          </div>
+          <div id="auth-status" class="status-msg"></div>
+        </div>
+
+        <div id="active-profile-box" style="display: none; gap: var(--space-md);">
+          <div style="background: var(--background); border-radius: var(--rounded-md); padding: var(--space-md); display: flex; justify-content: space-between; align-items: center; gap: var(--space-md);">
+            <div>
+              <div style="font-size: var(--label-size); color: var(--on-surface-variant);">Signed in as</div>
+              <div id="profile-display-name" style="font-family: var(--font-headline); font-size: 1.25rem; font-weight: 700;"></div>
+            </div>
+            <button type="button" class="btn-ghost" onclick="logoutUser()">Sign Out</button>
+          </div>
+          <div style="display: flex; gap: var(--space-sm); flex-wrap: wrap;">
+            <button type="button" class="btn-secondary" onclick="exportProgressCsv()">Export Progress CSV</button>
+            <button type="button" class="btn-ghost" onclick="resetProfileProgress(this)">Reset Progress</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tile" style="display: grid; gap: var(--space-md); align-content: start;">
+        <h3 style="margin: 0; font-family: var(--font-headline);">Chapter Mastery Breakdown</h3>
+        <div id="chapter-progress-list" style="display: grid; gap: 0.55rem;"></div>
+      </div>
+    </div>
+
+    <div class="tile" style="display: grid; gap: var(--space-md);">
+      <h3 style="margin: 0; font-family: var(--font-headline);">Mock Test History</h3>
+      <div style="overflow-x: auto;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Mode</th>
+              <th>Questions</th>
+              <th>Score (Marks)</th>
+              <th>Accuracy</th>
+            </tr>
+          </thead>
+          <tbody id="test-history-tbody">
+            <tr><td colspan="5" style="color: var(--on-surface-variant);">No mock tests completed yet. Start one in the Mock Test tab.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<button type="button" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+  <i data-lucide="arrow-up" width="20" height="20"></i>
+</button>
+
+<footer class="site-footer">
+  <div class="footer-credit">DEVELOPED BY HEM'S ART</div>
+  <div class="footer-meta">CBSE Class 10 Mathematics Standard (Code 041) · 2021–2025 Solved Board Question Bank (Sets 1, 2 &amp; 3) · Built with step-by-step derivations, geometric schematics, and local progress persistence.</div>
+</footer>
+
+<api-shim></api-shim>
+<script>
+const CHAPTERS = [
+  { id: 1, name: `Real Numbers` },
+  { id: 2, name: `Polynomials` },
+  { id: 3, name: `Pair of Linear Equations in Two Variables` },
+  { id: 4, name: `Quadratic Equations` },
+  { id: 5, name: `Arithmetic Progressions` },
+  { id: 6, name: `Triangles` },
+  { id: 7, name: `Coordinate Geometry` },
+  { id: 8, name: `Introduction to Trigonometry` },
+  { id: 9, name: `Applications of Trigonometry` },
+  { id: 10, name: `Circles` },
+  { id: 11, name: `Areas Related to Circles` },
+  { id: 12, name: `Surface Areas and Volumes` },
+  { id: 13, name: `Statistics` },
+  { id: 14, name: `Probability` }
+];
+
+const FORMULAS = {
+  1: [
+    { t: `Fundamental Theorem of Arithmetic`, m: `$$\\text{Every composite number } n = p_1^{a_1} p_2^{a_2} \\cdots p_k^{a_k}$$`, d: `Prime factorisation is unique apart from the order of prime factors.` },
+    { t: `HCF & LCM Identity`, m: `$$\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$$`, d: `Valid for any two positive integers a and b (not directly for three numbers).` },
+    { t: `Terminating Decimal Condition`, m: `$$q = 2^m \\times 5^n \\quad (m, n \\ge 0)$$`, d: `A simplified rational p/q terminates iff denominator q has only prime factors 2 and 5.` },
+    { t: `Theorem for Irrationality`, m: `$$p \\mid a^2 \\implies p \\mid a \\quad (p \\text{ is prime})$$`, d: `Foundation for proving $\\sqrt{2}, \\sqrt{3}, \\sqrt{5}$ are irrational by contradiction.` }
+  ],
+  2: [
+    { t: `Zeroes of Quadratic Polynomial`, m: `$$p(x) = ax^2 + bx + c \\quad (a \\neq 0)$$`, d: `Sum: $\\alpha + \\beta = -\\frac{b}{a}$; Product: $\\alpha\\beta = \\frac{c}{a}$.` },
+    { t: `Forming Quadratic Polynomial`, m: `$$p(x) = k\\big[x^2 - (\\alpha + \\beta)x + \\alpha\\beta\\big]$$`, d: `Use k to match initial value conditions such as $p(0) = 48$.` },
+    { t: `Symmetric Identities`, m: `$$\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$$`, d: `Also $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta}$.` }
+  ],
+  3: [
+    { t: `Intersecting (Unique Solution)`, m: `$$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$$`, d: `Lines meet at one point; consistent system.` },
+    { t: `Coinciding (Infinitely Many)`, m: `$$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$$`, d: `Dependent consistent equations representing the same line.` },
+    { t: `Parallel (No Solution)`, m: `$$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$$`, d: `Inconsistent system; parallel lines never intersect.` }
+  ],
+  4: [
+    { t: `Quadratic Formula`, m: `$$x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$`, d: `Standard form $ax^2 + bx + c = 0$, $a \\neq 0$.` },
+    { t: `Discriminant Cases`, m: `$$D = b^2 - 4ac$$`, d: `$D > 0$: two distinct real roots; $D = 0$: real & equal roots ($b^2=4ac$); $D < 0$: no real roots.` }
+  ],
+  5: [
+    { t: `nth Term of an A.P.`, m: `$$a_n = a + (n - 1)d$$`, d: `From the end towards first term: $l - (n - 1)d$.` },
+    { t: `Sum of First n Terms`, m: `$$S_n = \\frac{n}{2}\\big[2a + (n-1)d\\big] = \\frac{n}{2}(a + l)$$`, d: `Also $a_n = S_n - S_{n-1}$ and for 3 terms in A.P. use $a-d, a, a+d$.` }
+  ],
+  6: [
+    { t: `Basic Proportionality Theorem (Thales)`, m: `$$DE \\parallel BC \\implies \\frac{AD}{DB} = \\frac{AE}{EC}$$`, d: `Converse: if a line divides two sides in the same ratio, it is parallel to the third side.` },
+    { t: `Similarity Criteria & Area Ratio`, m: `$$\\text{AAA / SAS / SSS}; \\quad \\frac{\\text{ar}(\\triangle ABC)}{\\text{ar}(\\triangle PQR)} = \\left(\\frac{AB}{PQ}\\right)^2$$`, d: `Ratio of corresponding altitudes, medians, and perimeters equals ratio of corresponding sides.` }
+  ],
+  7: [
+    { t: `Distance & Origin Formula`, m: `$$d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$`, d: `Distance from origin $(0,0)$ is $\\sqrt{x^2 + y^2}$; distance from x-axis is $|y|$.` },
+    { t: `Section & Midpoint Formula`, m: `$$P(x, y) = \\left(\\frac{mx_2 + nx_1}{m+n}, \\frac{my_2 + ny_1}{m+n}\\right)$$`, d: `Midpoint ($m=n=1$): $\\left(\\frac{x_1+x_2}{2}, \\frac{y_1+y_2}{2}\\right)$. Centroid: $\\left(\\frac{\\sum x_i}{3}, \\frac{\\sum y_i}{3}\\right)$.` }
+  ],
+  8: [
+    { t: `Pythagorean Identities`, m: `$$\\sin^2\\theta + \\cos^2\\theta = 1 \\quad | \\quad \\sec^2\\theta - \\tan^2\\theta = 1 \\quad | \\quad \\csc^2\\theta - \\cot^2\\theta = 1$$`, d: `Note: $(\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta) = 1$.` },
+    { t: `Standard Trigonometric Values`, m: `$$\\sin 30^\\circ = \\frac{1}{2},\\; \\sin 45^\\circ = \\frac{1}{\\sqrt{2}},\\; \\sin 60^\\circ = \\frac{\\sqrt{3}}{2},\\; \\tan 60^\\circ = \\sqrt{3}$$`, d: `Reciprocal ratios: $\\csc\\theta = 1/\\sin\\theta$, $\\sec\\theta = 1/\\cos\\theta$, $\\cot\\theta = 1/\\tan\\theta$.` }
+  ],
+  9: [
+    { t: `Angle of Elevation & Depression`, m: `$$\\tan\\theta = \\frac{\\text{Height}}{\\text{Horizontal Distance}}, \\quad \\sin\\theta = \\frac{\\text{Opposite}}{\\text{Hypotenuse}}$$`, d: `Angle of depression from observer equals angle of elevation from object (alternate interior angles).` }
+  ],
+  10: [
+    { t: `Tangent Perpendicularity & Length`, m: `$$OA \\perp XY \\text{ at point of contact } A; \\quad PA = PB$$`, d: `Tangents from an external point P are equal and $OP$ bisects $\\angle APB$ and $\\angle AOB$.` },
+    { t: `Supplementary Centre Angle`, m: `$$\\angle APB + \\angle AOB = 180^\\circ$$`, d: `In right $\\triangle OAP$, $\\angle POA = 90^\\circ - \\frac{1}{2}\\angle APB$.` }
+  ],
+  11: [
+    { t: `Length of Arc & Area of Sector`, m: `$$l = \\frac{\\theta}{360^\\circ} \\times 2\\pi r, \\quad A_{\\text{sector}} = \\frac{\\theta}{360^\\circ} \\times \\pi r^2$$`, d: `Also $A_{\\text{sector}} = \\frac{1}{2} l r$.` },
+    { t: `Area of Segment`, m: `$$A_{\\text{segment}} = \\frac{\\theta}{360^\\circ}\\pi r^2 - \\frac{1}{2}r^2\\sin\\theta$$`, d: `For $\\theta = 90^\\circ$, area of triangle is $\\frac{1}{2}r^2$; for $\\theta = 60^\\circ$, $\\frac{\\sqrt{3}}{4}r^2$.` }
+  ],
+  12: [
+    { t: `Cylinder & Cone`, m: `$$V_{\\text{cyl}} = \\pi r^2 h,\\; \\text{CSA} = 2\\pi rh \\quad | \\quad V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h,\\; \\text{CSA} = \\pi rl$$`, d: `Slant height $l = \\sqrt{r^2 + h^2}$.` },
+    { t: `Sphere, Hemisphere & Cuboid`, m: `$$V_{\\text{sph}} = \\frac{4}{3}\\pi r^3,\\; \\text{TSA} = 4\\pi r^2 \\quad | \\quad \\text{TSA}_{\\text{hemi}} = 3\\pi r^2$$`, d: `On melting and recasting, total volume remains conserved: $V_{\\text{initial}} = V_{\\text{final}}$.` }
+  ],
+  13: [
+    { t: `Mean, Median & Mode`, m: `$$\\bar{x} = A + \\frac{\\sum f_i u_i}{\\sum f_i}h,\\quad \\text{Mode} = l + \\frac{f_1 - f_0}{2f_1 - f_0 - f_2}h$$`, d: `Median $= l + \\left(\\frac{N/2 - cf}{f}\\right)h$. Also $\\sum f_i(x_i - \\bar{x}) = 0$.` },
+    { t: `Empirical Relation`, m: `$$\\text{Mode} = 3\\text{Median} - 2\\text{Mean}$$`, d: `Frequently tested in 1-mark MCQs across 2023, 2024 & 2025 papers.` }
+  ],
+  14: [
+    { t: `Probability Bounds & Complement`, m: `$$P(E) = \\frac{\\text{Favourable Outcomes}}{\\text{Total Outcomes}}, \\quad 0 \\le P(E) \\le 1$$`, d: `Complementary event: $P(E) + P(\\overline{E}) = 1$. Probability is never negative or $>1$.` }
+  ]
+};
+
+// Complete 210-question pool (42 questions x 5 years: 2021-2025 across Sets 1, 2, 3)
+const QUESTIONS = [
+// ==================== 2021 (42 QUESTIONS) ====================
+{id:`2021-S1-01`,y:2021,s:`Set 1`,m:1,c:1,rep:`Repeated in 2021, 2023 (Set 1)`,q:`The ratio of LCM and HCF of the least composite number and the least prime number is:`,opts:[`1 : 2`,`2 : 1`,`1 : 1`,`1 : 3`],ans:1,steps:[`Least composite number $= 4 = 2^2$; least prime number $= 2 = 2^1$.`,`$\\text{LCM}(4, 2) = 4$ and $\\text{HCF}(4, 2) = 2$.`,`Ratio $= \\text{LCM} : \\text{HCF} = 4 : 2 = 2 : 1$.`],aText:`(b) 2 : 1`},
+{id:`2021-S1-02`,y:2021,s:`Set 1`,m:1,c:3,rep:`Repeated in 2021, 2024 (Set 1, Set 2)`,q:`The value of $k$ for which the lines $5x + 7y = 3$ and $15x + 21y = k$ coincide is:`,opts:[`9`,`5`,`7`,`18`],ans:0,steps:[`For coinciding lines: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$.`,`$\\frac{5}{15} = \\frac{7}{21} = \\frac{3}{k} \\implies \\frac{1}{3} = \\frac{3}{k} \\implies k = 9$.`],aText:`(a) 9`},
+{id:`2021-S1-03`,y:2021,s:`Set 1`,m:1,c:7,rep:``,q:`A girl walks $200\\text{ m}$ towards East and then $150\\text{ m}$ towards North. The distance of the girl from the starting point is:`,opts:[`350 m`,`250 m`,`300 m`,`225 m`],ans:1,steps:[`Apply Pythagoras theorem in right triangle: $D = \\sqrt{200^2 + 150^2}$.`,`$D = \\sqrt{40000 + 22500} = \\sqrt{62500} = 250\\text{ m}$.`],aText:`(b) 250 m`,fig:`right_walk`},
+{id:`2021-S1-04`,y:2021,s:`Set 1`,m:1,c:6,rep:``,q:`The lengths of the diagonals of a rhombus are $24\\text{ cm}$ and $32\\text{ cm}$. The altitude of the rhombus is:`,opts:[`12 cm`,`12.8 cm`,`19 cm`,`19.2 cm`],ans:3,steps:[`Area of rhombus $= \\frac{1}{2} d_1 d_2 = \\frac{1}{2} \\times 24 \\times 32 = 384\\text{ cm}^2$.`,`Side of rhombus $= \\sqrt{(12)^2 + (16)^2} = \\sqrt{144 + 256} = 20\\text{ cm}$.`,`Area $= \\text{Base} \\times h \\implies 384 = 20h \\implies h = 19.2\\text{ cm}$.`],aText:`(d) 19.2 cm`,fig:`rhombus`},
+{id:`2021-S1-05`,y:2021,s:`Set 1`,m:1,c:14,rep:``,q:`Two fair coins are tossed. What is the probability of getting at most one head?`,opts:[`$\\frac{3}{4}$`,`$\\frac{1}{4}$`,`$\\frac{1}{2}$`,`$\\frac{3}{8}$`],ans:0,steps:[`Sample space $S = \\{HH, HT, TH, TT\\}$, total $= 4$.`,`At most one head $= \\{HT, TH, TT\\}$, count $= 3$.`,`$P = \\frac{3}{4}$.`],aText:`(a) 3/4`},
+{id:`2021-S1-06`,y:2021,s:`Set 1`,m:1,c:6,rep:``,q:`If $\\triangle ABC \\sim \\triangle PQR$, $AM$ and $PN$ are altitudes and $AB^2 : PQ^2 = 4 : 9$, then $AM : PN =$`,opts:[`16 : 81`,`4 : 9`,`3 : 2`,`2 : 3`],ans:3,steps:[`Ratio of corresponding altitudes equals ratio of corresponding sides.`,`$\\frac{AM}{PN} = \\frac{AB}{PQ} = \\sqrt{\\frac{4}{9}} = \\frac{2}{3}$.`],aText:`(d) 2 : 3`,fig:`sim_tri`},
+{id:`2021-S1-07`,y:2021,s:`Set 1`,m:1,c:8,rep:``,q:`If $2\\sin^2\\beta - \\cos^2\\beta = 2$, then $\\beta$ is:`,opts:[`$0^\\circ$`,`$90^\\circ$`,`$45^\\circ$`,`$30^\\circ$`],ans:1,steps:[`Substitute $\\cos^2\\beta = 1 - \\sin^2\\beta$: $2\\sin^2\\beta - (1 - \\sin^2\\beta) = 2$.`,`$3\\sin^2\\beta = 3 \\implies \\sin\\beta = 1 \\implies \\beta = 90^\\circ$.`],aText:`(b) 90°`},
+{id:`2021-S1-08`,y:2021,s:`Set 1`,m:1,c:1,rep:``,q:`Prime factors of the denominator of a rational number with terminating decimal expansion $44.123$ are:`,opts:[`2, 3`,`2, 3, 5`,`2, 5`,`3, 5`],ans:2,steps:[`A rational number terminates iff denominator in simplest form is of the form $2^n 5^m$.`,`Hence prime factors are $2$ and $5$.`],aText:`(c) 2, 5`},
+{id:`2021-S1-09`,y:2021,s:`Set 1`,m:1,c:3,rep:``,q:`The lines $x = a$ and $y = b$ are:`,opts:[`intersecting`,`parallel`,`overlapping`,`none of these`],ans:0,steps:[`$x = a$ is parallel to y-axis; $y = b$ is parallel to x-axis.`,`They intersect perpendicularly at $(a, b)$.`],aText:`(a) intersecting`},
+{id:`2021-S1-10`,y:2021,s:`Set 1`,m:1,c:7,rep:`Repeated in 2021, 2022 (Set 1)`,q:`The distance of point $A(-5, 6)$ from the origin $(0, 0)$ is:`,opts:[`11 units`,`61 units`,`$\\sqrt{11}$ units`,`$\\sqrt{61}$ units`],ans:3,steps:[`$D = \\sqrt{(0 - (-5))^2 + (0 - 6)^2} = \\sqrt{25 + 36} = \\sqrt{61}\\text{ units}$.`],aText:`(d) √61 units`},
+{id:`2021-S1-11`,y:2021,s:`Set 1`,m:1,c:1,rep:``,q:`If $\\text{LCM}(x, 18) = 36$ and $\\text{HCF}(x, 18) = 2$, then $x$ is:`,opts:[`2`,`3`,`4`,`5`],ans:2,steps:[`$\\text{LCM} \\times \\text{HCF} = x \\times 18 \\implies 36 \\times 2 = 18x$.`,`$x = \\frac{72}{18} = 4$.`],aText:`(c) 4`},
+{id:`2021-S1-12`,y:2021,s:`Set 1`,m:1,c:8,rep:``,q:`If $4\\tan\\beta = 3$, then $\\frac{4\\sin\\beta - 3\\cos\\beta}{4\\sin\\beta + 3\\cos\\beta} =$`,opts:[`0`,`$\\frac{1}{3}$`,`$\\frac{2}{3}$`,`$\\frac{3}{4}$`],ans:0,steps:[`Divide numerator and denominator by $\\cos\\beta$: $\\frac{4\\tan\\beta - 3}{4\\tan\\beta + 3}$.`,`Substitute $4\\tan\\beta = 3$: $\\frac{3 - 3}{3 + 3} = 0$.`],aText:`(a) 0`},
+{id:`2021-S2-13`,y:2021,s:`Set 2`,m:1,c:2,rep:``,q:`If the zeroes of the quadratic polynomial $x^2 + (a+1)x + b$ are $2$ and $-3$, then:`,opts:[`$a=-7, b=-1$`,`$a=5, b=-1$`,`$a=2, b=-6$`,`$a=0, b=-6$`],ans:3,steps:[`Sum $= 2 + (-3) = -1 = -(a+1) \\implies a+1 = 1 \\implies a = 0$.`,`Product $= 2(-3) = -6 = b$.`],aText:`(d) a = 0, b = -6`},
+{id:`2021-S2-14`,y:2021,s:`Set 2`,m:1,c:2,rep:``,q:`The number of polynomials having zeroes as $-2$ and $5$ is:`,opts:[`1`,`2`,`3`,`more than 3`],ans:3,steps:[`Any $p(x) = k(x+2)(x-5)$ with $k \\neq 0$ has zeroes $-2$ and $5$.`,`Infinitely many (more than 3) polynomials exist.`],aText:`(d) more than 3`},
+{id:`2021-S2-15`,y:2021,s:`Set 2`,m:1,c:11,rep:``,q:`The area of a sector of angle $p^\\circ$ of a circle with radius $R$ is:`,opts:[`$\\frac{p}{180} \\times 2\\pi R$`,`$\\frac{p}{180} \\times \\pi R^2$`,`$\\frac{p}{360} \\times 2\\pi R$`,`$\\frac{p}{720} \\times 2\\pi R^2$`],ans:3,steps:[`Area of sector $= \\frac{p}{360}\\pi R^2$.`,`Multiply numerator and denominator by 2: $\\frac{p}{720} \\times 2\\pi R^2$.`],aText:`(d) (p/720) × 2πR²`,fig:`sector`},
+{id:`2021-S2-16`,y:2021,s:`Set 2`,m:1,c:11,rep:``,q:`If the perimeter of a circle is equal to that of a square, then the ratio of their areas is:`,opts:[`22 : 7`,`14 : 11`,`7 : 22`,`11 : 14`],ans:1,steps:[`$2\\pi r = 4a \\implies a = \\frac{\\pi r}{2}$.`,`Ratio $= \\frac{\\pi r^2}{a^2} = \\frac{\\pi r^2}{\\pi^2 r^2 / 4} = \\frac{4}{\\pi} = \\frac{4 \\times 7}{22} = \\frac{14}{11}$.`],aText:`(b) 14 : 11`},
+{id:`2021-S2-17`,y:2021,s:`Set 2`,m:1,c:14,rep:``,q:`A card is drawn from a well-shuffled deck of $52$ cards. The probability of getting a face card is:`,opts:[`$\\frac{3}{13}$`,`$\\frac{1}{13}$`,`$\\frac{4}{13}$`,`$\\frac{3}{26}$`],ans:0,steps:[`Total face cards (J, Q, K in 4 suits) $= 12$.`,`$P(\\text{face card}) = \\frac{12}{52} = \\frac{3}{13}$.`],aText:`(a) 3/13`},
+{id:`2021-S2-18`,y:2021,s:`Set 2`,m:1,c:4,rep:``,q:`Which of the following equations has $2$ as a root?`,opts:[`$x^2 - 4x + 5 = 0$`,`$x^2 + 3x - 12 = 0$`,`$2x^2 - 7x + 6 = 0$`,`$3x^2 - 6x - 2 = 0$`],ans:2,steps:[`Substitute $x=2$ into $2x^2 - 7x + 6$: $2(4) - 7(2) + 6 = 8 - 14 + 6 = 0$.`],aText:`(c) 2x² - 7x + 6 = 0`},
+{id:`2021-S3-19`,y:2021,s:`Set 3`,m:1,c:5,rep:``,q:`In an A.P., if $d = -4, n = 7, a_n = 4$, then $a$ is:`,opts:[`6`,`7`,`20`,`28`],ans:3,steps:[`$a_n = a + (n-1)d \\implies 4 = a + 6(-4)$.`,`$4 = a - 24 \\implies a = 28$.`],aText:`(d) 28`},
+{id:`2021-S3-20`,y:2021,s:`Set 3`,m:1,c:10,rep:``,q:`From a point $Q$, the length of the tangent to a circle is $24\\text{ cm}$ and the distance of $Q$ from the centre is $25\\text{ cm}$. The radius of the circle is:`,opts:[`7 cm`,`12 cm`,`15 cm`,`24.5 cm`],ans:0,steps:[`By Pythagoras theorem: $r = \\sqrt{OQ^2 - PQ^2} = \\sqrt{25^2 - 24^2} = \\sqrt{625 - 576} = 7\\text{ cm}$.`],aText:`(a) 7 cm`,fig:`tangent_right`},
+{id:`2021-S3-21`,y:2021,s:`Set 3`,m:1,c:12,rep:``,q:`The total surface area of a solid hemisphere of radius $r$ is:`,opts:[`$2\\pi r^2$`,`$3\\pi r^2$`,`$4\\pi r^2$`,`$\\frac{2}{3}\\pi r^3$`],ans:1,steps:[`TSA of solid hemisphere $= \\text{CSA} + \\text{Base area} = 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$.`],aText:`(b) 3πr²`},
+{id:`2021-S3-22`,y:2021,s:`Set 3`,m:1,c:13,rep:``,q:`If the mean of the first $n$ natural numbers is $15$, then $n$ is:`,opts:[`15`,`30`,`14`,`29`],ans:3,steps:[`Mean $= \\frac{n(n+1)/2}{n} = \\frac{n+1}{2} = 15 \\implies n + 1 = 30 \\implies n = 29$.`],aText:`(d) 29`},
+{id:`2021-S3-23`,y:2021,s:`Set 3`,m:1,c:9,rep:``,q:`The ratio of the length of a rod and its shadow is $1 : \\sqrt{3}$. The angle of elevation of the Sun is:`,opts:[`$30^\\circ$`,`$45^\\circ$`,`$60^\\circ$`,`$90^\\circ$`],ans:0,steps:[`$\\tan\\theta = \\frac{\\text{Rod}}{\\text{Shadow}} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$.`],aText:`(a) 30°`,fig:`elevation`},
+{id:`2021-S3-24`,y:2021,s:`Set 3`,m:1,c:11,rep:``,q:`The area of a quadrant of a circle whose circumference is $22\\text{ cm}$ is:`,opts:[`$\\frac{77}{2}\\text{ cm}^2$`,`$\\frac{77}{4}\\text{ cm}^2$`,`$\\frac{77}{8}\\text{ cm}^2$`,`$\\frac{77}{16}\\text{ cm}^2$`],ans:2,steps:[`$2\\pi r = 22 \\implies r = \\frac{7}{2}\\text{ cm}$.`,`Area of quadrant $= \\frac{1}{4}\\pi r^2 = \\frac{1}{4} \\times \\frac{22}{7} \\times \\frac{7}{2} \\times \\frac{7}{2} = \\frac{77}{8}\\text{ cm}^2$.`],aText:`(c) 77/8 cm²`},
+{id:`2021-S1-25`,y:2021,s:`Set 1`,m:2,c:1,rep:``,q:`If $\\text{HCF}(306, 657) = 9$, find $\\text{LCM}(306, 657)$.`,steps:[`Use $\\text{HCF}(a,b) \\times \\text{LCM}(a,b) = a \\times b$.`,`$9 \\times \\text{LCM} = 306 \\times 657 \\implies \\text{LCM} = 34 \\times 657 = 22338$.`],aText:`22338`},
+{id:`2021-S1-26`,y:2021,s:`Set 1`,m:2,c:10,rep:`Repeated in 2021, 2025 (Set 1, Set 2)`,q:`If tangents $PA$ and $PB$ from point $P$ to a circle with centre $O$ are inclined to each other at an angle of $80^\\circ$, then find $\\angle POA$.`,steps:[`$OP$ bisects $\\angle APB \\implies \\angle APO = \\frac{80^\\circ}{2} = 40^\\circ$.`,`In right $\\triangle OAP$ ($\\angle OAP = 90^\\circ$): $\\angle POA = 90^\\circ - 40^\\circ = 50^\\circ$.`],aText:`50°`,fig:`tangent_pair`},
+{id:`2021-S1-27`,y:2021,s:`Set 1`,m:2,c:1,rep:``,q:`If the sum of two numbers is $1215$ and their $\\text{HCF}$ is $81$, then find the possible number of pairs of such numbers.`,steps:[`Let the numbers be $81x$ and $81y$ where $x, y$ are co-prime integers.`,`$81(x+y) = 1215 \\implies x + y = 15$.`,`Co-prime pairs adding to 15: $(1,14), (2,13), (4,11), (7,8)$. Total pairs $= 4$.`],aText:`4 pairs`},
+{id:`2021-S1-28`,y:2021,s:`Set 1`,m:2,c:8,rep:``,q:`If $\\tan\\alpha + \\cot\\alpha = 2$, then find the value of $\\tan^{20}\\alpha + \\cot^{20}\\alpha$.`,steps:[`$\\tan\\alpha + \\frac{1}{\\tan\\alpha} = 2 \\implies (\\tan\\alpha - 1)^2 = 0 \\implies \\tan\\alpha = 1$.`,`Then $\\cot\\alpha = 1$. Hence $\\tan^{20}\\alpha + \\cot^{20}\\alpha = 1^{20} + 1^{20} = 2$.`],aText:`2`},
+{id:`2021-S1-29`,y:2021,s:`Set 1`,m:2,c:3,rep:`Repeated in 2021, 2025 (Symmetric Coeffs)`,q:`If $217x + 131y = 913$ and $131x + 217y = 827$, find $x + y$.`,steps:[`Add the two equations: $(217 + 131)x + (131 + 217)y = 913 + 827$.`,`$348(x + y) = 1740 \\implies x + y = \\frac{1740}{348} = 5$.`],aText:`x + y = 5`},
+{id:`2021-S2-30`,y:2021,s:`Set 2`,m:2,c:11,rep:``,q:`Find the area of a sector of a circle with radius $6\\text{ cm}$ if the angle of the sector is $60^\\circ$. (Use $\\pi = \\frac{22}{7}$)`,steps:[`$\\text{Area} = \\frac{\\theta}{360^\\circ} \\pi r^2 = \\frac{60}{360} \\times \\frac{22}{7} \\times 6 \\times 6$.`,`$= \\frac{1}{6} \\times \\frac{22}{7} \\times 36 = \\frac{132}{7}\\text{ cm}^2$.`],aText:`132/7 cm²`,fig:`sector`},
+{id:`2021-S2-31`,y:2021,s:`Set 2`,m:2,c:4,rep:``,q:`Find the discriminant of the quadratic equation $2x^2 - 4x + 3 = 0$, and hence find the nature of its roots.`,steps:[`Here $a = 2, b = -4, c = 3$.`,`$D = b^2 - 4ac = (-4)^2 - 4(2)(3) = 16 - 24 = -8 < 0$.`,`Since $D < 0$, the equation has no real roots.`],aText:`D = -8 (No real roots)`},
+{id:`2021-S3-32`,y:2021,s:`Set 3`,m:2,c:5,rep:``,q:`Find the $10\\text{th}$ term of the A.P. $2, 7, 12, \\dots$`,steps:[`$a = 2, d = 7 - 2 = 5, n = 10$.`,`$a_{10} = a + 9d = 2 + 9(5) = 47$.`],aText:`47`},
+{id:`2021-S3-33`,y:2021,s:`Set 3`,m:2,c:14,rep:``,q:`A bag contains $3$ red balls and $5$ black balls. A ball is drawn at random. What is the probability that the ball drawn is (i) red (ii) not red?`,steps:[`Total balls $= 3 + 5 = 8$.`,`(i) $P(\\text{Red}) = \\frac{3}{8}$. (ii) $P(\\text{Not Red}) = 1 - \\frac{3}{8} = \\frac{5}{8}$.`],aText:`(i) 3/8, (ii) 5/8`},
+{id:`2021-S1-34`,y:2021,s:`Set 1`,m:3,c:1,rep:`Repeated in 2021, 2023 (Set 1, Set 2)`,q:`Prove that $\\sqrt{5}$ is an irrational number.`,steps:[`Assume $\\sqrt{5} = \\frac{a}{b}$ where $a, b$ are co-prime integers ($b \\neq 0$).`,`Squaring: $a^2 = 5b^2 \\implies 5 \\mid a^2 \\implies 5 \\mid a$. Let $a = 5c$.`,`Substitute: $25c^2 = 5b^2 \\implies b^2 = 5c^2 \\implies 5 \\mid b$.`,`5 is a common factor of $a$ and $b$, contradicting co-primality. Hence $\\sqrt{5}$ is irrational.`],aText:`Hence Proved`},
+{id:`2021-S1-35`,y:2021,s:`Set 1`,m:3,c:7,rep:``,q:`The vertices of a parallelogram taken in order are $A(1, 2)$, $B(4, y)$, $C(x, 6)$, and $D(3, 5)$. Find the values of $x$ and $y$.`,steps:[`Diagonals bisect each other: Midpoint of $AC =$ Midpoint of $BD$.`,`$\\left(\\frac{x+1}{2}, \\frac{6+2}{2}\\right) = \\left(\\frac{3+4}{2}, \\frac{5+y}{2}\\right)$.`,`Equating x: $\\frac{x+1}{2} = \\frac{7}{2} \\implies x = 6$. Equating y: $4 = \\frac{5+y}{2} \\implies y = 3$.`],aText:`x = 6, y = 3`,fig:`parallelogram`},
+{id:`2021-S2-36`,y:2021,s:`Set 2`,m:3,c:11,rep:``,q:`A chord of a circle of radius $10\\text{ cm}$ subtends a right angle at the centre. Find the area of the corresponding minor segment. (Use $\\pi = 3.14$)`,steps:[`Area of sector $= \\frac{90}{360} \\times 3.14 \\times 10^2 = 78.5\\text{ cm}^2$.`,`Area of right $\\triangle OAB = \\frac{1}{2} \\times 10 \\times 10 = 50\\text{ cm}^2$.`,`Minor segment $= 78.5 - 50 = 28.5\\text{ cm}^2$.`],aText:`28.5 cm²`,fig:`sector`},
+{id:`2021-S3-37`,y:2021,s:`Set 3`,m:3,c:8,rep:``,q:`Prove that $\\sqrt{\\frac{1+\\sin A}{1-\\sin A}} = \\sec A + \\tan A$.`,steps:[`Multiply inside root by $(1+\\sin A)$: $\\sqrt{\\frac{(1+\\sin A)^2}{1-\\sin^2 A}} = \\sqrt{\\frac{(1+\\sin A)^2}{\\cos^2 A}}$.`,`$= \\frac{1+\\sin A}{\\cos A} = \\frac{1}{\\cos A} + \\frac{\\sin A}{\\cos A} = \\sec A + \\tan A$.`],aText:`Hence Proved`},
+{id:`2021-S1-38`,y:2021,s:`Set 1`,m:4,c:2,rep:``,q:`Case Study (Diver Trajectory): The path of a diver taking a jump from a diving board $48\\text{ ft}$ above water level is parabolic, modelled by $h(t) = -16t^2 + 8t + k$. (i) Find $k$. (ii) At what time will she touch the water? (iii) Write the polynomial modelling Rita's jump with zeroes $-1$ and $2$ and initial height $48\\text{ ft}$.`,steps:[`(i) At $t=0, h(0)=48 \\implies k = 48$.`,`(ii) Touching water: $-16t^2 + 8t + 48 = 0 \\implies 2t^2 - t - 6 = 0 \\implies (2t+3)(t-2) = 0$. Since $t>0$, $t = 2\\text{ s}$.`,`(iii) $p(t) = c(t+1)(t-2)$, $p(0)=48 \\implies -2c = 48 \\implies c = -24$. So $p(t) = -24t^2 + 24t + 48$.`],aText:`k = 48; t = 2 s; p(t) = -24t² + 24t + 48`,fig:`parabola`},
+{id:`2021-S2-39`,y:2021,s:`Set 2`,m:4,c:7,rep:``,q:`Case Study (Garden Layout): Students plant saplings at $P(2,3), Q(6,3)$ and $R(4,7)$ on a coordinate grid. (i) Find distance $PQ$. (ii) Find midpoint of $QR$. (iii) Determine the centroid of $\\triangle PQR$.`,steps:[`(i) $PQ = \\sqrt{(6-2)^2 + (3-3)^2} = 4\\text{ units}$.`,`(ii) Midpoint of $QR = \\left(\\frac{6+4}{2}, \\frac{3+7}{2}\\right) = (5, 5)$.`,`(iii) Centroid $G = \\left(\\frac{2+6+4}{3}, \\frac{3+3+7}{3}\\right) = \\left(4, \\frac{13}{3}\\right)$.`],aText:`(i) 4 units, (ii) (5,5), (iii) (4, 13/3)`},
+{id:`2021-S1-40`,y:2021,s:`Set 1`,m:5,c:5,rep:``,q:`A manufacturer of TV sets produced $600$ sets in the $3\\text{rd}$ year and $700$ sets in the $7\\text{th}$ year. Assuming uniform annual production increase, find: (i) production in $1\\text{st}$ year (ii) production in $10\\text{th}$ year (iii) total production in first $7$ years.`,steps:[`$a_3 = a + 2d = 600$ and $a_7 = a + 6d = 700$. Subtracting: $4d = 100 \\implies d = 25$.`,`(i) $a = 600 - 2(25) = 550$ sets.`,`(ii) $a_{10} = 550 + 9(25) = 775$ sets.`,`(iii) $S_7 = \\frac{7}{2}[2(550) + 6(25)] = \\frac{7}{2}(1250) = 4375$ sets.`],aText:`(i) 550, (ii) 775, (iii) 4375 sets`},
+{id:`2021-S2-41`,y:2021,s:`Set 2`,m:5,c:12,rep:``,q:`A metallic sphere of radius $4.2\\text{ cm}$ is melted and recast into the shape of a cylinder of radius $6\\text{ cm}$. Find the height of the cylinder.`,steps:[`Volume of sphere $= \\frac{4}{3}\\pi (4.2)^3$; Volume of cylinder $= \\pi (6)^2 h$.`,`Equating volumes: $\\frac{4}{3} \\times 4.2 \\times 4.2 \\times 4.2 = 36h$.`,`$h = \\frac{4 \\times 1.4 \\times 4.2 \\times 4.2}{36} = 2.744\\text{ cm}$.`],aText:`2.74 cm (approx.)`},
+{id:`2021-S3-42`,y:2021,s:`Set 3`,m:5,c:9,rep:``,q:`The angles of elevation of the top of a tower from two points at distances $4\\text{ m}$ and $9\\text{ m}$ from the base of the tower and in the same straight line with it are complementary. Prove that the height of the tower is $6\\text{ m}$.`,steps:[`Let height be $h$ and angles be $\\theta$ and $90^\\circ - \\theta$.`,`$\\tan\\theta = \\frac{h}{4}$ and $\\tan(90^\\circ - \\theta) = \\cot\\theta = \\frac{h}{9}$.`,`Multiply both: $\\tan\\theta \\cdot \\cot\\theta = \\frac{h^2}{36} \\implies 1 = \\frac{h^2}{36} \\implies h = 6\\text{ m}$.`],aText:`Height = 6 m (Proved)`,fig:`elevation`},
+
+// ==================== 2022 (42 QUESTIONS) ====================
+{id:`2022-S1-01`,y:2022,s:`Set 1`,m:1,c:1,rep:`Repeated in 2022, 2024, 2025`,q:`If two positive integers $a$ and $b$ are written as $a = x^3 y^2$ and $b = xy^3$, where $x, y$ are prime numbers, then $\\text{HCF}(a, b)$ is:`,opts:[`$xy$`,`$xy^2$`,`$x^3y^3$`,`$x^2y^2$`],ans:1,steps:[`Take the lowest power of each common prime factor: $x^1$ and $y^2$.`,`$\\text{HCF}(a, b) = xy^2$.`],aText:`(b) xy²`},
+{id:`2022-S1-02`,y:2022,s:`Set 1`,m:1,c:2,rep:``,q:`If one zero of the quadratic polynomial $x^2 + 3x + k$ is $2$, then the value of $k$ is:`,opts:[`10`,`-10`,`-7`,`-2`],ans:1,steps:[`$p(2) = 0 \\implies 2^2 + 3(2) + k = 0 \\implies 10 + k = 0 \\implies k = -10$.`],aText:`(b) -10`},
+{id:`2022-S1-03`,y:2022,s:`Set 1`,m:1,c:3,rep:``,q:`The pair of equations $x + 2y + 5 = 0$ and $-3x - 6y + 1 = 0$ has:`,opts:[`a unique solution`,`exactly two solutions`,`infinitely many solutions`,`no solution`],ans:3,steps:[`$\\frac{a_1}{a_2} = \\frac{1}{-3} = -\\frac{1}{3}$, $\\frac{b_1}{b_2} = \\frac{2}{-6} = -\\frac{1}{3}$, $\\frac{c_1}{c_2} = \\frac{5}{1} = 5$.`,`Since $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$, the lines are parallel with no solution.`],aText:`(d) no solution`},
+{id:`2022-S1-04`,y:2022,s:`Set 1`,m:1,c:7,rep:`Repeated in 2021, 2022`,q:`The distance of point $P(-6, 8)$ from the origin $(0, 0)$ is:`,opts:[`8 units`,`$2\\sqrt{7}$ units`,`10 units`,`6 units`],ans:2,steps:[`$d = \\sqrt{(-6)^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ units}$.`],aText:`(c) 10 units`},
+{id:`2022-S1-05`,y:2022,s:`Set 1`,m:1,c:14,rep:``,q:`Which of the following cannot be the probability of an event?`,opts:[`$\\frac{2}{3}$`,`$-1.5$`,`$15\\%$`,`$0.7$`],ans:1,steps:[`Probability always satisfies $0 \\le P(E) \\le 1$.`,`$-1.5$ is negative and hence cannot be a probability.`],aText:`(b) -1.5`},
+{id:`2022-S2-06`,y:2022,s:`Set 2`,m:1,c:1,rep:``,q:`The $\\text{HCF}$ of $96$ and $404$ by prime factorisation is:`,opts:[`2`,`4`,`8`,`12`],ans:1,steps:[`$96 = 2^5 \\times 3$, $404 = 2^2 \\times 101$.`,`$\\text{HCF} = 2^2 = 4$.`],aText:`(b) 4`},
+{id:`2022-S2-07`,y:2022,s:`Set 2`,m:1,c:4,rep:``,q:`The discriminant of $3x^2 - 2x + \\frac{1}{3} = 0$ is:`,opts:[`0`,`1`,`4`,`-4`],ans:0,steps:[`$D = (-2)^2 - 4(3)\\left(\\frac{1}{3}\\right) = 4 - 4 = 0$.`],aText:`(a) 0`},
+{id:`2022-S2-08`,y:2022,s:`Set 2`,m:1,c:5,rep:``,q:`The $11\\text{th}$ term of the A.P. $-3, -\\frac{1}{2}, 2, \\dots$ is:`,opts:[`28`,`22`,`-38`,`$-48\\frac{1}{2}$`],ans:1,steps:[`$a = -3, d = -\\frac{1}{2} - (-3) = \\frac{5}{2}$.`,`$a_{11} = -3 + 10\\left(\\frac{5}{2}\\right) = -3 + 25 = 22$.`],aText:`(b) 22`},
+{id:`2022-S2-09`,y:2022,s:`Set 2`,m:1,c:6,rep:``,q:`In $\\triangle ABC$, $DE \\parallel BC$ with $AD = 1.5\\text{ cm}$, $DB = 3\\text{ cm}$, and $AE = 1\\text{ cm}$. Then $EC =$`,opts:[`1.5 cm`,`2 cm`,`3 cm`,`4.5 cm`],ans:1,steps:[`By BPT: $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{1.5}{3} = \\frac{1}{EC} \\implies EC = 2\\text{ cm}$.`],aText:`(b) 2 cm`,fig:`bpt`},
+{id:`2022-S2-10`,y:2022,s:`Set 2`,m:1,c:8,rep:``,q:`$9\\sec^2 A - 9\\tan^2 A$ is equal to:`,opts:[`1`,`9`,`8`,`0`],ans:1,steps:[`$9(\\sec^2 A - \\tan^2 A) = 9(1) = 9$.`],aText:`(b) 9`},
+{id:`2022-S2-11`,y:2022,s:`Set 2`,m:1,c:10,rep:``,q:`A circle can have how many parallel tangents at the most?`,opts:[`1`,`2`,`4`,`infinitely many`],ans:1,steps:[`Parallel tangents touch at opposite ends of a diameter; hence at most $2$.`],aText:`(b) 2`},
+{id:`2022-S2-12`,y:2022,s:`Set 2`,m:1,c:11,rep:``,q:`If the area of a circle is $154\\text{ cm}^2$, then its perimeter is:`,opts:[`11 cm`,`22 cm`,`44 cm`,`55 cm`],ans:2,steps:[`$\\frac{22}{7}r^2 = 154 \\implies r^2 = 49 \\implies r = 7\\text{ cm}$.`,`Perimeter $= 2 \\times \\frac{22}{7} \\times 7 = 44\\text{ cm}$.`],aText:`(c) 44 cm`},
+{id:`2022-S2-13`,y:2022,s:`Set 2`,m:1,c:12,rep:``,q:`A cone and a hemisphere have equal bases and equal volumes. The ratio of their heights is:`,opts:[`1 : 2`,`2 : 1`,`4 : 1`,`$\\sqrt{2} : 1$`],ans:1,steps:[`$\\frac{1}{3}\\pi r^2 h = \\frac{2}{3}\\pi r^3 \\implies h = 2r$. Ratio $h : r = 2 : 1$.`],aText:`(b) 2 : 1`},
+{id:`2022-S3-14`,y:2022,s:`Set 3`,m:1,c:13,rep:``,q:`The median class for the data: $0\\text{–}10 (4), 10\\text{–}20 (4), 20\\text{–}30 (8), 30\\text{–}40 (10), 40\\text{–}50 (12), 50\\text{–}60 (8)$ is:`,opts:[`20–30`,`30–40`,`40–50`,`50–60`],ans:1,steps:[`$N = 46 \\implies N/2 = 23$. Cumulative frequencies: $4, 8, 16, 26, 38, 46$.`,`$26 \\ge 23$, so median class is $30\\text{–}40$.`],aText:`(b) 30–40`},
+{id:`2022-S3-15`,y:2022,s:`Set 3`,m:1,c:14,rep:``,q:`A die is thrown once. The probability of getting an odd prime number is:`,opts:[`$\\frac{1}{2}$`,`$\\frac{1}{3}$`,`$\\frac{2}{3}$`,`$\\frac{1}{6}$`],ans:1,steps:[`Odd primes on a die $= \\{3, 5\\}$ (count $= 2$).`,`$P = \\frac{2}{6} = \\frac{1}{3}$.`],aText:`(b) 1/3`},
+{id:`2022-S3-16`,y:2022,s:`Set 3`,m:1,c:7,rep:``,q:`The midpoint of the line segment joining points $A(-2, 8)$ and $B(-6, -4)$ is:`,opts:[`(-4, -6)`,`(2, 6)`,`(-4, 2)`,`(4, 2)`],ans:2,steps:[`Midpoint $= \\left(\\frac{-2 + (-6)}{2}, \\frac{8 + (-4)}{2}\\right) = (-4, 2)$.`],aText:`(c) (-4, 2)`},
+{id:`2022-S3-17`,y:2022,s:`Set 3`,m:1,c:8,rep:``,q:`If $\\sin A = \\frac{1}{2}$, then the value of $\\cot A$ is:`,opts:[`$\\sqrt{3}$`,`$\\frac{1}{\\sqrt{3}}$`,`$\\frac{\\sqrt{3}}{2}$`,`1`],ans:0,steps:[`$\\sin A = \\frac{1}{2} \\implies A = 30^\\circ$. Then $\\cot 30^\\circ = \\sqrt{3}$.`],aText:`(a) √3`},
+{id:`2022-S3-18`,y:2022,s:`Set 3`,m:1,c:2,rep:``,q:`A quadratic polynomial whose sum and product of zeroes are $-3$ and $2$ respectively is:`,opts:[`$x^2 + 3x + 2$`,`$x^2 - 3x + 2$`,`$x^2 - 3x - 2$`,`$x^2 + 3x - 2$`],ans:0,steps:[`$p(x) = x^2 - (\\text{Sum})x + \\text{Product} = x^2 - (-3)x + 2 = x^2 + 3x + 2$.`],aText:`(a) x² + 3x + 2`},
+{id:`2022-S3-19`,y:2022,s:`Set 3`,m:1,c:3,rep:``,q:`If $x = a, y = b$ is the solution of $x - y = 2$ and $x + y = 4$, then the values of $a$ and $b$ are:`,opts:[`3 and 5`,`5 and 3`,`3 and 1`,`-1 and -3`],ans:2,steps:[`Add equations: $2x = 6 \\implies x = 3$. Then $y = 4 - 3 = 1$.`],aText:`(c) 3 and 1`},
+{id:`2022-S3-20`,y:2022,s:`Set 3`,m:1,c:6,rep:``,q:`If in triangles $ABC$ and $DEF$, $\\frac{AB}{DE} = \\frac{BC}{FD}$, then they will be similar when:`,opts:[`$\\angle B = \\angle E$`,`$\\angle A = \\angle D$`,`$\\angle B = \\angle D$`,`$\\angle A = \\angle F$`],ans:2,steps:[`For SAS similarity, included angles between proportional sides $AB, BC$ and $DE, DF$ must be equal: $\\angle B = \\angle D$.`],aText:`(c) ∠B = ∠D`},
+{id:`2022-S3-21`,y:2022,s:`Set 3`,m:1,c:10,rep:``,q:`If radii of two concentric circles are $4\\text{ cm}$ and $5\\text{ cm}$, then the length of each chord of one circle which is tangent to the other circle is:`,opts:[`3 cm`,`6 cm`,`9 cm`,`1 cm`],ans:1,steps:[`Half-chord $= \\sqrt{5^2 - 4^2} = 3\\text{ cm}$. Total chord $= 2 \\times 3 = 6\\text{ cm}$.`],aText:`(b) 6 cm`,fig:`concentric`},
+{id:`2022-S3-22`,y:2022,s:`Set 3`,m:1,c:11,rep:``,q:`The radius of a wheel is $0.25\\text{ m}$. The number of revolutions it will make to travel a distance of $11\\text{ km}$ is:`,opts:[`2800`,`4000`,`5500`,`7000`],ans:3,steps:[`Circumference $= 2 \\times \\frac{22}{7} \\times 0.25 = \\frac{11}{7}\\text{ m}$.`,`Revolutions $= \\frac{11000}{11/7} = 7000$.`],aText:`(d) 7000`},
+{id:`2022-S3-23`,y:2022,s:`Set 3`,m:1,c:4,rep:``,q:`If the equation $x^2 + 4x + k = 0$ has real and distinct roots, then:`,opts:[`$k < 4$`,`$k > 4$`,`$k \\ge 4$`,`$k \\le 4$`],ans:0,steps:[`$D = 4^2 - 4(1)(k) > 0 \\implies 16 - 4k > 0 \\implies k < 4$.`],aText:`(a) k < 4`},
+{id:`2022-S3-24`,y:2022,s:`Set 3`,m:1,c:5,rep:``,q:`The common difference of the A.P. $\\frac{1}{p}, \\frac{1-p}{p}, \\frac{1-2p}{p}, \\dots$ is:`,opts:[`$p$`,`$-p$`,`$-1$`,`$1$`],ans:2,steps:[`$d = \\frac{1-p}{p} - \\frac{1}{p} = \\frac{-p}{p} = -1$.`],aText:`(c) -1`},
+{id:`2022-S1-25`,y:2022,s:`Set 1`,m:2,c:4,rep:``,q:`Solve the quadratic equation $x^2 + 2\\sqrt{2}x - 6 = 0$ for $x$.`,steps:[`Split the middle term: $2\\sqrt{2}x = 3\\sqrt{2}x - \\sqrt{2}x$.`,`$x^2 + 3\\sqrt{2}x - \\sqrt{2}x - 6 = 0 \\implies x(x + 3\\sqrt{2}) - \\sqrt{2}(x + 3\\sqrt{2}) = 0$.`,`$(x + 3\\sqrt{2})(x - \\sqrt{2}) = 0 \\implies x = \\sqrt{2}$ or $x = -3\\sqrt{2}$.`],aText:`x = √2 or x = -3√2`},
+{id:`2022-S1-26`,y:2022,s:`Set 1`,m:2,c:5,rep:``,q:`Which term of the A.P. $-\\frac{11}{2}, -3, -\\frac{1}{2}, \\dots$ is $\\frac{49}{2}$?`,steps:[`$a = -\\frac{11}{2}$, $d = -3 - \\left(-\\frac{11}{2}\\right) = \\frac{5}{2}$.`,`$\\frac{49}{2} = -\\frac{11}{2} + (n - 1)\\frac{5}{2} \\implies 49 = -11 + 5(n - 1)$.`,`$60 = 5(n - 1) \\implies n - 1 = 12 \\implies n = 13$.`],aText:`13th term`},
+{id:`2022-S1-27`,y:2022,s:`Set 1`,m:2,c:12,rep:``,q:`A solid piece of metal in the form of a cuboid of dimensions $11\\text{ cm} \\times 7\\text{ cm} \\times 7\\text{ cm}$ is melted to form $n$ number of solid spheres of radii $\\frac{7}{2}\\text{ cm}$ each. Find the value of $n$.`,steps:[`Volume of cuboid $= 11 \\times 7 \\times 7 = 539\\text{ cm}^3$.`,`Volume of one sphere $= \\frac{4}{3} \\times \\frac{22}{7} \\times \\left(\\frac{7}{2}\\right)^3 = \\frac{539}{3}\\text{ cm}^3$.`,`$539 = n \\times \\frac{539}{3} \\implies n = 3$.`],aText:`n = 3 solid spheres`,fig:`cuboid_sphere`},
+{id:`2022-S1-28`,y:2022,s:`Set 1`,m:2,c:10,rep:``,q:`In a circle centered at $O$, $XAY$ is a tangent to the circle at point $A$. If $\\angle ABO = 40^\\circ$, find $\\angle BAY$ and $\\angle AOB$.`,steps:[`Radius $OA \\perp$ tangent $XAY \\implies \\angle XAO = 90^\\circ$.`,`In $\\triangle AOB$, $OA = OB \\implies \\angle OAB = \\angle OBA = 40^\\circ$.`,`$\\angle AOB = 180^\\circ - 80^\\circ = 100^\\circ$.`,`By linear pair: $\\angle BAY = 180^\\circ - (90^\\circ + 40^\\circ) = 50^\\circ$.`],aText:`∠BAY = 50°, ∠AOB = 100°`,fig:`tangent_chord`},
+{id:`2022-S1-29`,y:2022,s:`Set 1`,m:2,c:13,rep:``,q:`If the mode of the frequency distribution $0\\text{–}15(10), 15\\text{–}30(7), 30\\text{–}45(x), 45\\text{–}60(15), 60\\text{–}75(10), 75\\text{–}90(12)$ is $55$, find the value of $x$.`,steps:[`Since Mode $= 55$, modal class is $45\\text{–}60$: $l=45, h=15, f_1=15, f_0=x, f_2=10$.`,`$55 = 45 + \\frac{15 - x}{30 - x - 10} \\times 15 \\implies 10 = \\frac{15(15 - x)}{20 - x}$.`,`$200 - 10x = 225 - 15x \\implies 5x = 25 \\implies x = 5$.`],aText:`x = 5`},
+{id:`2022-S2-30`,y:2022,s:`Set 2`,m:2,c:11,rep:``,q:`The minute hand of a clock is $14\\text{ cm}$ long. Find the area swept by the minute hand in $5$ minutes.`,steps:[`Angle swept in 5 minutes $= \\frac{360^\\circ}{60} \\times 5 = 30^\\circ$.`,`$\\text{Area} = \\frac{30}{360} \\times \\frac{22}{7} \\times 14 \\times 14 = \\frac{154}{3}\\text{ cm}^2$.`],aText:`154/3 cm²`,fig:`sector`},
+{id:`2022-S2-31`,y:2022,s:`Set 2`,m:2,c:9,rep:``,q:`The shadow of a tower standing on a level ground is found to be $40\\text{ m}$ longer when the Sun's altitude is $30^\\circ$ than when it is $60^\\circ$. Find the height of the tower.`,steps:[`Let height $= h$ and shorter shadow $= x$. Then $\\tan 60^\\circ = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}}$.`,`$\\tan 30^\\circ = \\frac{h}{x+40} \\implies \\sqrt{3}h = x + 40 = \\frac{h}{\\sqrt{3}} + 40$.`,`$\\frac{2h}{\\sqrt{3}} = 40 \\implies h = 20\\sqrt{3}\\text{ m}$.`],aText:`20√3 m`,fig:`elevation`},
+{id:`2022-S3-32`,y:2022,s:`Set 3`,m:2,c:6,rep:``,q:`In $\\triangle ABC$, $DE \\parallel BC$. If $AD = x, DB = x - 2, AE = x + 2$ and $EC = x - 1$, find the value of $x$.`,steps:[`By BPT: $\\frac{x}{x-2} = \\frac{x+2}{x-1} \\implies x(x-1) = (x+2)(x-2)$.`,`$x^2 - x = x^2 - 4 \\implies x = 4$.`],aText:`x = 4`,fig:`bpt`},
+{id:`2022-S3-33`,y:2022,s:`Set 3`,m:2,c:2,rep:``,q:`Find a quadratic polynomial, the sum and product of whose zeroes are $\\sqrt{2}$ and $\\frac{1}{3}$ respectively.`,steps:[`$p(x) = k\\left(x^2 - \\sqrt{2}x + \\frac{1}{3}\\right)$.`,`Taking $k = 3$: $p(x) = 3x^2 - 3\\sqrt{2}x + 1$.`],aText:`3x² - 3√2x + 1`},
+{id:`2022-S1-34`,y:2022,s:`Set 1`,m:3,c:9,rep:``,q:`$AB$ is a tower of height $50\\text{ m}$. A man standing on its top observes two cars on opposite sides of the tower with angles of depression $30^\\circ$ and $45^\\circ$ respectively. Find the distance between the two cars. [Use $\\sqrt{3} = 1.732$]`,steps:[`In right $\\triangle ABC$ ($30^\\circ$): $\\tan 30^\\circ = \\frac{50}{BC} \\implies BC = 50\\sqrt{3}\\text{ m}$.`,`In right $\\triangle ABD$ ($45^\\circ$): $\\tan 45^\\circ = \\frac{50}{BD} \\implies BD = 50\\text{ m}$.`,`$CD = 50(\\sqrt{3} + 1) = 50(2.732) = 136.6\\text{ m}$.`],aText:`136.6 m`,fig:`two_cars`},
+{id:`2022-S1-35`,y:2022,s:`Set 1`,m:3,c:5,rep:`Repeated in 2022, 2025 (Term from End)`,q:`If the last term of an A.P. of $30$ terms is $119$ and the $8\\text{th}$ term from the end is $91$, find the common difference and the sum of all terms of the A.P.`,steps:[`$8\\text{th}$ term from end $= l - 7d = 119 - 7d = 91 \\implies 7d = 28 \\implies d = 4$.`,`$a + 29(4) = 119 \\implies a = 3$.`,`$S_{30} = \\frac{30}{2}(3 + 119) = 15 \\times 122 = 1830$.`],aText:`d = 4, S₃₀ = 1830`},
+{id:`2022-S1-36`,y:2022,s:`Set 1`,m:3,c:4,rep:``,q:`Find the value of $p$ for which the quadratic equation $p(x-4)(x-2) + (x-1)^2 = 0$ has real and equal roots.`,steps:[`Expand: $(p+1)x^2 - 2(3p+1)x + (8p+1) = 0$.`,`For equal roots, $D = 0$: $4(3p+1)^2 - 4(p+1)(8p+1) = 0$.`,`$9p^2 + 6p + 1 - (8p^2 + 9p + 1) = 0 \\implies p^2 - 3p = 0 \\implies p = 0$ or $p = 3$.`],aText:`p = 0 or p = 3`},
+{id:`2022-S2-37`,y:2022,s:`Set 2`,m:3,c:11,rep:``,q:`In a circle of radius $21\\text{ cm}$, an arc subtends an angle of $60^\\circ$ at the centre. Find: (i) the length of the arc (ii) area of the sector formed by the arc.`,steps:[`(i) Arc length $= \\frac{60}{360} \\times 2 \\times \\frac{22}{7} \\times 21 = 22\\text{ cm}$.`,`(ii) Area of sector $= \\frac{60}{360} \\times \\frac{22}{7} \\times 21 \\times 21 = 231\\text{ cm}^2$.`],aText:`(i) 22 cm, (ii) 231 cm²`,fig:`sector`},
+{id:`2022-S1-38`,y:2022,s:`Set 1`,m:4,c:12,rep:``,q:`Case Study (Circus Tent Structure): A circus tent is in the shape of a cylinder surmounted by a conical top. The height and diameter of the cylindrical part are $9\\text{ m}$ and $30\\text{ m}$ respectively, and the height of the conical top is $8\\text{ m}$ with the same diameter. (i) Find the area of the canvas used. (ii) Find the cost at Rs $200\\text{ per m}^2$ if $30\\text{ m}^2$ canvas was wasted.`,steps:[`$r = 15\\text{ m}, h_1 = 9\\text{ m}, h_2 = 8\\text{ m}$. Slant height $l = \\sqrt{15^2 + 8^2} = 17\\text{ m}$.`,`Canvas area $= \\pi r(2h_1 + l) = \\frac{22}{7} \\times 15 \\times (18 + 17) = 1650\\text{ m}^2$.`,`Total canvas $= 1650 + 30 = 1680\\text{ m}^2$. Cost $= 1680 \\times 200 = \\text{Rs } 3,36,000$.`],aText:`1650 m²; Rs 3,36,000`,fig:`tent`},
+{id:`2022-S1-39`,y:2022,s:`Set 1`,m:4,c:13,rep:``,q:`Case Study (Yoga Camp): Age groups of $140$ participants: $15\\text{–}25(8), 25\\text{–}35(10), 35\\text{–}45(15), 45\\text{–}55(25), 55\\text{–}65(40), 65\\text{–}75(24), 75\\text{–}85(18)$. (i) Find the median age. (ii) If $x$ more people of age $65\\text{–}75$ had enrolled, mean age would be $58$; find $x$.`,steps:[`(i) $N/2 = 70 \\implies$ median class $55\\text{–}65$. Median $= 55 + \\frac{70-58}{40} \\times 10 = 58\\text{ years}$.`,`(ii) $\\frac{7830 + 70x}{140 + x} = 58 \\implies 7830 + 70x = 8120 + 58x \\implies 12x = 290 \\implies x \\approx 24$.`],aText:`Median = 58 years; x ≈ 24`},
+{id:`2022-S1-40`,y:2022,s:`Set 1`,m:5,c:4,rep:``,q:`The digit product of a $2$-digit number is $24$. If $18$ is subtracted from the number, the digits interchange their places. Find the number.`,steps:[`Let number $= 10x + y$. Given $xy = 24 \\implies y = \\frac{24}{x}$.`,`$(10x + y) - 18 = 10y + x \\implies x - y = 2$.`,`$x - \\frac{24}{x} = 2 \\implies x^2 - 2x - 24 = 0 \\implies (x-6)(x+4) = 0$.`,`Since digits are positive, $x = 6, y = 4$. Number $= 64$.`],aText:`64`},
+{id:`2022-S1-41`,y:2022,s:`Set 1`,m:5,c:10,rep:``,q:`Prove that a parallelogram circumscribing a circle is a rhombus.`,steps:[`Let $ABCD$ touch the circle at $P, Q, R, S$ on $AB, BC, CD, DA$.`,`Tangents from external points are equal: $AP=AS, BP=BQ, CR=CQ, DR=DS$.`,`Add all four: $(AP+BP)+(CR+DR) = (AS+DS)+(BQ+CQ) \\implies AB+CD = AD+BC$.`,`Since $ABCD$ is a parallelogram, $AB=CD$ and $AD=BC \\implies 2AB = 2BC \\implies AB = BC$. Thus $ABCD$ is a rhombus.`],aText:`Hence Proved`,fig:`rhombus_circle`},
+{id:`2022-S3-42`,y:2022,s:`Set 3`,m:5,c:12,rep:``,q:`A solid toy is in the form of a hemisphere surmounted by a right circular cone. The height of the cone is $2\\text{ cm}$ and the diameter of the base is $4\\text{ cm}$. Determine the volume of the toy.`,steps:[`Radius $r = 2\\text{ cm}$, cone height $h = 2\\text{ cm}$.`,`Volume $= \\text{Vol(hemisphere)} + \\text{Vol(cone)} = \\frac{2}{3}\\pi r^3 + \\frac{1}{3}\\pi r^2 h$.`,`$= \\frac{2}{3}(3.14)(8) + \\frac{1}{3}(3.14)(4)(2) = 3.14 \\times 8 = 25.12\\text{ cm}^3$.`],aText:`25.12 cm³`,fig:`tent`},
+
+// ==================== 2023 (42 QUESTIONS) ====================
+{id:`2023-S1-01`,y:2023,s:`Set 1`,m:1,c:1,rep:`Repeated in 2021, 2023`,q:`The ratio of $\\text{HCF}$ to $\\text{LCM}$ of the least composite number and the least prime number is:`,opts:[`1 : 2`,`2 : 1`,`1 : 1`,`1 : 3`],ans:0,steps:[`Least composite $= 4$, least prime $= 2$.`,`$\\text{HCF}(4,2) = 2$, $\\text{LCM}(4,2) = 4$. Ratio $= 2 : 4 = 1 : 2$.`],aText:`(a) 1 : 2`},
+{id:`2023-S1-02`,y:2023,s:`Set 1`,m:1,c:2,rep:``,q:`If $\\alpha, \\beta$ are the zeroes of the polynomial $p(x) = x^2 - 1$, then the value of $(\\alpha + \\beta)$ is:`,opts:[`2`,`1`,`-1`,`0`],ans:3,steps:[`Here $a = 1, b = 0, c = -1$.`,`$\\alpha + \\beta = -\\frac{b}{a} = 0$.`],aText:`(d) 0`},
+{id:`2023-S1-03`,y:2023,s:`Set 1`,m:1,c:4,rep:``,q:`The roots of the quadratic equation $x^2 + 3x - 10 = 0$ are:`,opts:[`2, -5`,`-2, 5`,`2, 5`,`-2, -5`],ans:0,steps:[`$x^2 + 5x - 2x - 10 = 0 \\implies (x - 2)(x + 5) = 0$.`,`$x = 2$ or $x = -5$.`],aText:`(a) 2, -5`},
+{id:`2023-S1-04`,y:2023,s:`Set 1`,m:1,c:5,rep:``,q:`The next term of the A.P. $\\sqrt{6}, \\sqrt{24}, \\sqrt{54}, \\dots$ is:`,opts:[`$\\sqrt{60}$`,`$\\sqrt{96}$`,`$\\sqrt{72}$`,`$\\sqrt{216}$`],ans:1,steps:[`Terms are $\\sqrt{6}, 2\\sqrt{6}, 3\\sqrt{6}$, so $d = \\sqrt{6}$.`,`Next term $= 4\\sqrt{6} = \\sqrt{16 \\times 6} = \\sqrt{96}$.`],aText:`(b) √96`},
+{id:`2023-S1-05`,y:2023,s:`Set 1`,m:1,c:7,rep:``,q:`The distance of the point $(-6, 8)$ from the x-axis is:`,opts:[`6 units`,`-6 units`,`8 units`,`10 units`],ans:2,steps:[`Perpendicular distance of $(x, y)$ from x-axis is $|y| = |8| = 8\\text{ units}$.`],aText:`(c) 8 units`},
+{id:`2023-S1-06`,y:2023,s:`Set 1`,m:1,c:8,rep:``,q:`If $\\tan 3\\theta = \\sqrt{3}$, then $\\theta$ is equal to:`,opts:[`$60^\\circ$`,`$30^\\circ$`,`$20^\\circ$`,`$10^\\circ$`],ans:2,steps:[`$\\tan 60^\\circ = \\sqrt{3} \\implies 3\\theta = 60^\\circ \\implies \\theta = 20^\\circ$.`],aText:`(c) 20°`},
+{id:`2023-S1-07`,y:2023,s:`Set 1`,m:1,c:10,rep:``,q:`In a circle with centre $O$, $PQ$ is a tangent to the circle at $B$. If $\\angle AOB = 95^\\circ$, then the measure of $\\angle ABQ$ is:`,opts:[`$47.5^\\circ$`,`$42.5^\\circ$`,`$85^\\circ$`,`$95^\\circ$`],ans:0,steps:[`In $\\triangle OAB$, $OA = OB \\implies \\angle OBA = \\frac{180^\\circ - 95^\\circ}{2} = 42.5^\\circ$.`,`Since radius $\\perp$ tangent, $\\angle OBQ = 90^\\circ \\implies \\angle ABQ = 90^\\circ - 42.5^\\circ = 47.5^\\circ$.`],aText:`(a) 47.5°`,fig:`tangent_chord`},
+{id:`2023-S1-08`,y:2023,s:`Set 1`,m:1,c:13,rep:`Repeated in 2023, 2024, 2025`,q:`The empirical relation between mode, median, and mean of a distribution is:`,opts:[`Mode = 3Median - 2Mean`,`Mode = 3Mean - 2Median`,`Mode = 2Median - 3Mean`,`Mode = 2Mean - 3Median`],ans:0,steps:[`Standard empirical formula: $\\text{Mode} = 3(\\text{Median}) - 2(\\text{Mean})$.`],aText:`(a) Mode = 3Median - 2Mean`},
+{id:`2023-S1-09`,y:2023,s:`Set 1`,m:1,c:14,rep:``,q:`The probability that a leap year has $53$ Sundays is:`,opts:[`$\\frac{2}{7}$`,`$\\frac{1}{7}$`,`$\\frac{5}{7}$`,`$\\frac{3}{7}$`],ans:0,steps:[`A leap year has $366$ days $= 52$ weeks $+ 2$ extra days.`,`Out of 7 adjacent day pairs, 2 include Sunday: (Sun, Mon) and (Sat, Sun). $P = \\frac{2}{7}$.`],aText:`(a) 2/7`},
+{id:`2023-S1-10`,y:2023,s:`Set 1`,m:1,c:1,rep:``,q:`The $\\text{LCM}$ of the smallest $2$-digit number and smallest composite number is:`,opts:[`12`,`4`,`20`,`40`],ans:2,steps:[`Smallest 2-digit number $= 10 = 2 \\times 5$; smallest composite $= 4 = 2^2$.`,`$\\text{LCM}(10, 4) = 2^2 \\times 5 = 20$.`],aText:`(c) 20`},
+{id:`2023-S2-11`,y:2023,s:`Set 2`,m:1,c:3,rep:``,q:`The pair of linear equations $2x = 5y + 6$ and $15y = 6x - 18$ represents two lines which are:`,opts:[`intersecting`,`parallel`,`coincident`,`either intersecting or parallel`],ans:2,steps:[`Rewrite: $2x - 5y - 6 = 0$ and $6x - 15y - 18 = 0$.`,`$\\frac{2}{6} = \\frac{-5}{-15} = \\frac{-6}{-18} = \\frac{1}{3}$, so lines are coincident.`],aText:`(c) coincident`},
+{id:`2023-S2-12`,y:2023,s:`Set 2`,m:1,c:6,rep:``,q:`In $\\triangle ABC$, $DE \\parallel AB$. If $AB = a, DE = x, BE = b, EC = c$, then $x$ in terms of $a, b, c$ is:`,opts:[`$\\frac{ac}{b}$`,`$\\frac{ac}{b+c}$`,`$\\frac{ab}{c}$`,`$\\frac{ab}{b+c}$`],ans:1,steps:[`$\\triangle CDE \\sim \\triangle CAB \\implies \\frac{DE}{AB} = \\frac{CE}{CB} \\implies \\frac{x}{a} = \\frac{c}{b+c} \\implies x = \\frac{ac}{b+c}$.`],aText:`(b) ac / (b+c)`,fig:`bpt`},
+{id:`2023-S2-13`,y:2023,s:`Set 2`,m:1,c:8,rep:``,q:`If $\\sec\\theta \\cdot \\sin\\theta = 0$, then the value of $\\theta$ is:`,opts:[`$0^\\circ$`,`$30^\\circ$`,`$45^\\circ$`,`$90^\\circ$`],ans:0,steps:[`$\\sec\\theta \\sin\\theta = \\tan\\theta = 0 \\implies \\theta = 0^\\circ$.`],aText:`(a) 0°`},
+{id:`2023-S2-14`,y:2023,s:`Set 2`,m:1,c:11,rep:``,q:`The hour hand of a clock is $6\\text{ cm}$ long. The area swept by it between $11:20\\text{ am}$ and $11:55\\text{ am}$ is:`,opts:[`$2.75\\text{ cm}^2$`,`$5.5\\text{ cm}^2$`,`$11\\text{ cm}^2$`,`$10\\text{ cm}^2$`],ans:1,steps:[`Time $= 35\\text{ min}$; hour hand moves $0.5^\\circ/\\text{min} \\implies \\theta = 17.5^\\circ$.`,`$\\text{Area} = \\frac{17.5}{360} \\times \\frac{22}{7} \\times 36 = 5.5\\text{ cm}^2$.`],aText:`(b) 5.5 cm²`},
+{id:`2023-S2-15`,y:2023,s:`Set 2`,m:1,c:12,rep:``,q:`The volume of the largest right circular cone that can be carved out from a solid cube of edge $2\\text{ cm}$ is:`,opts:[`$\\frac{4\\pi}{3}\\text{ cm}^3$`,`$\\frac{5\\pi}{3}\\text{ cm}^3$`,`$\\frac{8\\pi}{3}\\text{ cm}^3$`,`$\\frac{2\\pi}{3}\\text{ cm}^3$`],ans:3,steps:[`Diameter $= 2\\text{ cm} \\implies r = 1\\text{ cm}$, height $h = 2\\text{ cm}$.`,`$V = \\frac{1}{3}\\pi(1)^2(2) = \\frac{2\\pi}{3}\\text{ cm}^3$.`],aText:`(d) 2π/3 cm³`},
+{id:`2023-S2-16`,y:2023,s:`Set 2`,m:1,c:14,rep:``,q:`Two dice are thrown together. The probability of getting the same number on both dice is:`,opts:[`$\\frac{1}{2}$`,`$\\frac{1}{3}$`,`$\\frac{1}{6}$`,`$\\frac{1}{12}$`],ans:2,steps:[`Doublets $= \\{(1,1),(2,2),(3,3),(4,4),(5,5),(6,6)\\} \\implies 6$ out of $36$.`,`$P = \\frac{6}{36} = \\frac{1}{6}$.`],aText:`(c) 1/6`},
+{id:`2023-S3-17`,y:2023,s:`Set 3`,m:1,c:2,rep:``,q:`If $\\alpha$ and $\\beta$ are zeroes of $p(x) = x^2 + x - 1$, then $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ equals:`,opts:[`1`,`2`,`-1`,`$-\\frac{1}{2}$`],ans:0,steps:[`$\\alpha+\\beta = -1, \\alpha\\beta = -1$.`,`$\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha+\\beta}{\\alpha\\beta} = \\frac{-1}{-1} = 1$.`],aText:`(a) 1`},
+{id:`2023-S3-18`,y:2023,s:`Set 3`,m:1,c:4,rep:``,q:`If $x^2 + k(4x + k - 1) + 2 = 0$ has equal roots, then $k$ equals:`,opts:[`$-\\frac{2}{3}, 1$`,`$\\frac{2}{3}, -1$`,`$\\frac{3}{2}, \\frac{1}{3}$`,`$-\\frac{3}{2}, -\\frac{1}{3}$`],ans:1,steps:[`$x^2 + 4kx + (k^2 - k + 2) = 0$. $D = 16k^2 - 4(k^2 - k + 2) = 0$.`,`$12k^2 + 4k - 8 = 0 \\implies 3k^2 + k - 2 = 0 \\implies (3k-2)(k+1) = 0 \\implies k = \\frac{2}{3}, -1$.`],aText:`(b) 2/3, -1`},
+{id:`2023-S3-19`,y:2023,s:`Set 3`,m:1,c:5,rep:``,q:`If $p-1, p+1$ and $2p+3$ are in A.P., then the value of $p$ is:`,opts:[`-2`,`4`,`0`,`2`],ans:2,steps:[`$2(p+1) = (p-1) + (2p+3) \\implies 2p + 2 = 3p + 2 \\implies p = 0$.`],aText:`(c) 0`},
+{id:`2023-S3-20`,y:2023,s:`Set 3`,m:1,c:7,rep:``,q:`The point on the x-axis which is equidistant from $(-4, 0)$ and $(10, 0)$ is:`,opts:[`(7, 0)`,`(5, 0)`,`(0, 0)`,`(3, 0)`],ans:3,steps:[`Midpoint on x-axis $= \\left(\\frac{-4+10}{2}, 0\\right) = (3, 0)$.`],aText:`(d) (3, 0)`},
+{id:`2023-S3-21`,y:2023,s:`Set 3`,m:1,c:9,rep:``,q:`If a pole $6\\text{ m}$ high casts a shadow $2\\sqrt{3}\\text{ m}$ long on the ground, then Sun's elevation is:`,opts:[`$60^\\circ$`,`$45^\\circ$`,`$30^\\circ$`,`$90^\\circ$`],ans:0,steps:[`$\\tan\\theta = \\frac{6}{2\\sqrt{3}} = \\sqrt{3} \\implies \\theta = 60^\\circ$.`],aText:`(a) 60°`,fig:`elevation`},
+{id:`2023-S3-22`,y:2023,s:`Set 3`,m:1,c:11,rep:``,q:`If the area of a sector is $\\frac{7}{20}$ of the area of the circle, then the central angle of the sector is:`,opts:[`$110^\\circ$`,`$130^\\circ$`,`$100^\\circ$`,`$126^\\circ$`],ans:3,steps:[`$\\frac{\\theta}{360^\\circ} = \\frac{7}{20} \\implies \\theta = \\frac{7}{20} \\times 360^\\circ = 126^\\circ$.`],aText:`(d) 126°`},
+{id:`2023-S3-23`,y:2023,s:`Set 3`,m:1,c:13,rep:``,q:`For the distribution: $0\\text{–}5(10), 5\\text{–}10(15), 10\\text{–}15(12), 15\\text{–}20(20), 20\\text{–}25(9)$, the sum of lower limits of the median class and modal class is:`,opts:[`15`,`25`,`30`,`35`],ans:1,steps:[`Modal class (highest freq $20$) $= 15\\text{–}20$ (lower limit $15$).`,`$N = 66, N/2 = 33 \\implies$ median class $10\\text{–}15$ (lower limit $10$). Sum $= 15 + 10 = 25$.`],aText:`(b) 25`},
+{id:`2023-S3-24`,y:2023,s:`Set 3`,m:1,c:10,rep:``,q:`In a circle with centre $O$, $AB$ is a chord and $AT$ is a tangent at $A$. If $\\angle AOB = 100^\\circ$, then $\\angle BAT$ is:`,opts:[`$100^\\circ$`,`$40^\\circ$`,`$50^\\circ$`,`$90^\\circ$`],ans:2,steps:[`$\\angle OAB = \\frac{180^\\circ - 100^\\circ}{2} = 40^\\circ$.`,`$\\angle BAT = 90^\\circ - 40^\\circ = 50^\\circ$.`],aText:`(c) 50°`,fig:`tangent_chord`},
+{id:`2023-S1-25`,y:2023,s:`Set 1`,m:2,c:1,rep:`Repeated in 2023, 2024 (6ⁿ / 15ⁿ)`,q:`Show that $6^n$ cannot end with the digit $0$ for any natural number $n$.`,steps:[`For a number to end with $0$, its prime factorisation must contain both $2$ and $5$.`,`$6^n = (2 \\times 3)^n = 2^n \\times 3^n$.`,`By the Fundamental Theorem of Arithmetic, $5$ does not appear in $6^n$. Hence $6^n$ never ends with $0$.`],aText:`Hence Proved`},
+{id:`2023-S1-26`,y:2023,s:`Set 1`,m:2,c:2,rep:``,q:`If one zero of the polynomial $p(x) = 6x^2 + 37x - (k - 2)$ is reciprocal of the other, then find the value of $k$.`,steps:[`Let zeroes be $\\alpha$ and $\\frac{1}{\\alpha}$. Product $= \\alpha \\cdot \\frac{1}{\\alpha} = 1$.`,`From polynomial: $\\frac{c}{a} = \\frac{-(k-2)}{6} = 1$.`,`$-k + 2 = 6 \\implies k = -4$.`],aText:`k = -4`},
+{id:`2023-S1-27`,y:2023,s:`Set 1`,m:2,c:3,rep:``,q:`Two numbers are in the ratio $2 : 3$ and their $\\text{LCM}$ is $180$. What is the $\\text{HCF}$ of these numbers?`,steps:[`Let the numbers be $2x$ and $3x$.`,`$\\text{LCM}(2x, 3x) = 6x = 180 \\implies x = 30$.`,`Numbers are $60$ and $90$; $\\text{HCF}(60, 90) = 30$.`],aText:`HCF = 30`},
+{id:`2023-S1-28`,y:2023,s:`Set 1`,m:2,c:8,rep:``,q:`Evaluate: $\\frac{5\\cos^2 60^\\circ + 4\\sec^2 30^\\circ - \\tan^2 45^\\circ}{\\sin^2 30^\\circ + \\cos^2 30^\\circ}$.`,steps:[`Denominator $= \\sin^2 30^\\circ + \\cos^2 30^\\circ = 1$.`,`Numerator $= 5\\left(\\frac{1}{2}\\right)^2 + 4\\left(\\frac{2}{\\sqrt{3}}\\right)^2 - 1^2 = \\frac{5}{4} + \\frac{16}{3} - 1$.`,`$= \\frac{15 + 64 - 12}{12} = \\frac{67}{12}$.`],aText:`67/12`},
+{id:`2023-S2-29`,y:2023,s:`Set 2`,m:2,c:11,rep:``,q:`A horse is tied to a peg at one corner of a square-shaped grass field of side $15\\text{ m}$ by means of a $5\\text{ m}$ long rope. Find the area of that part of the field in which the horse can graze. (Use $\\pi = 3.14$)`,steps:[`The horse grazes a quadrant of radius $r = 5\\text{ m}$ ($\\theta = 90^\\circ$).`,`$\\text{Area} = \\frac{90}{360} \\times 3.14 \\times 5^2 = \\frac{1}{4} \\times 78.5 = 19.625\\text{ m}^2$.`],aText:`19.625 m²`,fig:`sector`},
+{id:`2023-S3-30`,y:2023,s:`Set 3`,m:2,c:6,rep:``,q:`In $\\triangle ABC$, $D$ and $E$ are points on $AB$ and $AC$ such that $AD = 2\\text{ cm}, BD = 3\\text{ cm}, BC = 7.5\\text{ cm}$ and $DE \\parallel BC$. Find the length of $DE$.`,steps:[`$\\triangle ADE \\sim \\triangle ABC \\implies \\frac{DE}{BC} = \\frac{AD}{AB}$.`,`$AB = 2 + 3 = 5\\text{ cm}$. $\\frac{DE}{7.5} = \\frac{2}{5} \\implies DE = 3\\text{ cm}$.`],aText:`DE = 3 cm`,fig:`bpt`},
+{id:`2023-S1-31`,y:2023,s:`Set 1`,m:3,c:1,rep:`Repeated in 2021, 2023 (Set 1, Set 2)`,q:`Prove that $\\sqrt{5}$ is an irrational number.`,steps:[`Assume $\\sqrt{5} = \\frac{a}{b}$ with co-prime integers $a, b$ ($b \\neq 0$).`,`$a^2 = 5b^2 \\implies 5 \\mid a$. Let $a = 5c \\implies b^2 = 5c^2 \\implies 5 \\mid b$.`,`Contradiction to co-primality; therefore $\\sqrt{5}$ is irrational.`],aText:`Hence Proved`},
+{id:`2023-S1-32`,y:2023,s:`Set 1`,m:3,c:7,rep:`Repeated in 2023, 2025 (y-axis division)`,q:`Find the ratio in which the y-axis divides the line segment joining the points $(5, -6)$ and $(-1, -4)$.`,steps:[`Let y-axis divide the segment in ratio $k : 1$ at $P(0, y)$.`,`$x_P = \\frac{k(-1) + 1(5)}{k + 1} = 0 \\implies -k + 5 = 0 \\implies k = 5$.`,`Ratio $= 5 : 1$.`],aText:`5 : 1`,fig:`section_axis`},
+{id:`2023-S1-33`,y:2023,s:`Set 1`,m:3,c:8,rep:``,q:`Prove that $\\frac{\\sin A - 2\\sin^3 A}{2\\cos^3 A - \\cos A} = \\tan A$.`,steps:[`$\\text{LHS} = \\frac{\\sin A(1 - 2\\sin^2 A)}{\\cos A(2\\cos^2 A - 1)}$.`,`Replace $\\sin^2 A = 1 - \\cos^2 A$: $1 - 2(1 - \\cos^2 A) = 2\\cos^2 A - 1$.`,`$\\text{LHS} = \\frac{\\sin A(2\\cos^2 A - 1)}{\\cos A(2\\cos^2 A - 1)} = \\tan A = \\text{RHS}$.`],aText:`Hence Proved`},
+{id:`2023-S1-34`,y:2023,s:`Set 1`,m:3,c:10,rep:``,q:`Two concentric circles are of radii $5\\text{ cm}$ and $3\\text{ cm}$. Find the length of the chord of the larger circle which touches the smaller circle.`,steps:[`Let chord $AB$ touch smaller circle at $P$. Then $OP \\perp AB$.`,`In right $\\triangle OPA$: $AP = \\sqrt{5^2 - 3^2} = \\sqrt{16} = 4\\text{ cm}$.`,`Since $OP$ bisects $AB$, $AB = 2AP = 8\\text{ cm}$.`],aText:`8 cm`,fig:`concentric`},
+{id:`2023-S2-35`,y:2023,s:`Set 2`,m:3,c:14,rep:``,q:`A box contains $90$ discs numbered from $1$ to $90$. If one disc is drawn at random, find the probability that it bears: (i) a $2$-digit number (ii) a perfect square number (iii) a number divisible by $5$.`,steps:[`(i) 2-digit numbers ($10$ to $90$) $= 81 \\implies P = \\frac{81}{90} = \\frac{9}{10}$.`,`(ii) Perfect squares ($1,4,9,16,25,36,49,64,81$) $= 9 \\implies P = \\frac{9}{90} = \\frac{1}{10}$.`,`(iii) Multiples of 5 $= 18 \\implies P = \\frac{18}{90} = \\frac{1}{5}$.`],aText:`(i) 9/10, (ii) 1/10, (iii) 1/5`},
+{id:`2023-S3-36`,y:2023,s:`Set 3`,m:3,c:4,rep:``,q:`Find two consecutive odd positive integers, sum of whose squares is $290$.`,steps:[`Let integers be $x$ and $x+2$. $x^2 + (x+2)^2 = 290$.`,`$2x^2 + 4x - 286 = 0 \\implies x^2 + 2x - 143 = 0 \\implies (x+13)(x-11) = 0$.`,`Since positive, $x = 11$; integers are $11$ and $13$.`],aText:`11 and 13`},
+{id:`2023-S1-37`,y:2023,s:`Set 1`,m:4,c:3,rep:``,q:`Case Study (School Sports Prizes): Two schools P and Q award prizes for Hockey ($x$ per student) and Cricket ($y$ per student). School P awarded Rs $9,500$ to $5$ and $4$ students respectively; School Q awarded Rs $7,370$ to $4$ and $3$ students. (i) Write equations. (ii) Find prize for Hockey. (iii) Find total prize if $2$ students each are awarded.`,steps:[`(i) $5x + 4y = 9500$ and $4x + 3y = 7370$.`,`(ii) Multiply Eq1 by 3, Eq2 by 4: $15x + 12y = 28500$, $16x + 12y = 29480 \\implies x = 980$. Then $y = 1150$.`,`(iii) Total for 2 each $= 2(980 + 1150) = \\text{Rs } 4260$.`],aText:`x = Rs 980, y = Rs 1150; Total = Rs 4260`},
+{id:`2023-S1-38`,y:2023,s:`Set 1`,m:4,c:7,rep:``,q:`Case Study (Field Layout): Jagdhish has a right triangular field $AQC$ with square $PQRS$ inside it. $P=(-200,0), Q=(200,0)$ and $A=(200,800)$. (i) Find coordinates of $R$ and $S$. (ii) Area of square $PQRS$. (iii) Ratio in which $S$ divides $CA$.`,steps:[`(i) Side $PQ = 200 - (-200) = 400\\text{ units}$. Thus $R = (200, 400)$ and $S = (-200, 400)$.`,`(ii) Area $= 400^2 = 160000\\text{ sq units}$.`,`(iii) Since $S$ is midway up side $CA$, $S$ divides $CA$ in ratio $1 : 1$.`],aText:`R=(200,400), S=(-200,400); Area=160000; Ratio 1:1`,fig:`field_square`},
+{id:`2023-S1-39`,y:2023,s:`Set 1`,m:5,c:5,rep:``,q:`If the sum of first $6$ terms of an A.P. is $36$ and that of first $16$ terms is $256$, find the sum of first $10$ terms of this A.P.`,steps:[`$S_6 = 3(2a + 5d) = 36 \\implies 2a + 5d = 12$.`,`$S_{16} = 8(2a + 15d) = 256 \\implies 2a + 15d = 32$.`,`Subtracting: $10d = 20 \\implies d = 2$, and $a = 1$.`,`$S_{10} = \\frac{10}{2}[2(1) + 9(2)] = 5 \\times 20 = 100$.`],aText:`S₁₀ = 100`},
+{id:`2023-S1-40`,y:2023,s:`Set 1`,m:5,c:6,rep:`Repeated in 2023, 2025 (All Sets)`,q:`State and prove the Basic Proportionality Theorem (Thales Theorem).`,steps:[`Statement: If a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.`,`In $\\triangle ABC$, $DE \\parallel BC$. Join $BE, CD$; draw $EF \\perp AB$ and $DG \\perp AC$.`,`$\\frac{\\text{ar}(\\triangle ADE)}{\\text{ar}(\\triangle BDE)} = \\frac{AD}{DB}$ and $\\frac{\\text{ar}(\\triangle ADE)}{\\text{ar}(\\triangle DEC)} = \\frac{AE}{EC}$.`,`Since $\\triangle BDE$ and $\\triangle DEC$ lie on the same base $DE$ between $DE \\parallel BC$, their areas are equal. Hence $\\frac{AD}{DB} = \\frac{AE}{EC}$.`],aText:`Hence Proved`,fig:`bpt`},
+{id:`2023-S1-41`,y:2023,s:`Set 1`,m:5,c:13,rep:``,q:`The monthly expenditure on milk in $200$ families is: $1000\\text{–}1500(24), 1500\\text{–}2000(40), 2000\\text{–}2500(33), 2500\\text{–}3000(x), 3000\\text{–}3500(30), 3500\\text{–}4000(22), 4000\\text{–}4500(16), 4500\\text{–}5000(7)$. Find $x$ and calculate the mean expenditure.`,steps:[`$\\sum f_i = 200 \\implies x + 172 = 200 \\implies x = 28$.`,`Using step-deviation with $A = 2750, h = 500$: $\\sum f_i u_i = -35$.`,`$\\bar{x} = 2750 + \\frac{-35}{200} \\times 500 = 2750 - 87.5 = \\text{Rs } 2662.50$.`],aText:`x = 28, Mean = Rs 2662.50`},
+{id:`2023-S2-42`,y:2023,s:`Set 2`,m:5,c:5,rep:``,q:`The sum of the $1\\text{st}$ and $8\\text{th}$ terms of an A.P. is $32$ and their product is $60$. Find the first term, common difference, and the sum of its first $20$ terms.`,steps:[`$a + a_8 = 2a + 7d = 32 \\implies a_8 = 32 - a$.`,`$a(32 - a) = 60 \\implies a^2 - 32a + 60 = 0 \\implies (a-2)(a-30) = 0$.`,`For $a=2$: $7d = 28 \\implies d = 4$; $S_{20} = 10[4 + 76] = 800$. (For $a=30, d=-4, S_{20}=-160$).`],aText:`a = 2, d = 4, S₂₀ = 800`},
+
+// ==================== 2024 (42 QUESTIONS) ====================
+{id:`2024-S1-01`,y:2024,s:`Set 1`,m:1,c:2,rep:``,q:`If the sum of zeroes of the polynomial $p(x) = 2x^2 - k\\sqrt{2}x + 1$ is $\\sqrt{2}$, then the value of $k$ is:`,opts:[`$\\sqrt{2}$`,`2`,`$2\\sqrt{2}$`,`$\\frac{1}{2}$`],ans:1,steps:[`Sum of zeroes $= -\\frac{b}{a} = \\frac{k\\sqrt{2}}{2}$.`,`$\\frac{k\\sqrt{2}}{2} = \\sqrt{2} \\implies k = 2$.`],aText:`(b) 2`},
+{id:`2024-S1-02`,y:2024,s:`Set 1`,m:1,c:14,rep:``,q:`If the probability of a player winning a game is $0.79$, then the probability of losing the same game is:`,opts:[`1.79`,`0.31`,`0.21%`,`0.21`],ans:3,steps:[`$P(\\text{Losing}) = 1 - P(\\text{Winning}) = 1 - 0.79 = 0.21$.`],aText:`(d) 0.21`},
+{id:`2024-S1-03`,y:2024,s:`Set 1`,m:1,c:4,rep:``,q:`If the roots of equation $ax^2 + bx + c = 0$ ($a \\neq 0$) are real and equal, then which relation is true?`,opts:[`$a = \\frac{b^2}{c}$`,`$b^2 = ac$`,`$ac = \\frac{b^2}{4}$`,`$c = \\frac{b^2}{a}$`],ans:2,steps:[`For equal roots, $D = b^2 - 4ac = 0 \\implies 4ac = b^2 \\implies ac = \\frac{b^2}{4}$.`],aText:`(c) ac = b²/4`},
+{id:`2024-S1-04`,y:2024,s:`Set 1`,m:1,c:5,rep:``,q:`In an A.P., if $a = 7$, $a_n = 84$, and $S_n = \\frac{2093}{2}$, then $n$ is equal to:`,opts:[`22`,`24`,`23`,`26`],ans:2,steps:[`$S_n = \\frac{n}{2}(a + a_n) \\implies \\frac{2093}{2} = \\frac{n}{2}(7 + 84) = \\frac{91n}{2}$.`,`$n = \\frac{2093}{91} = 23$.`],aText:`(c) 23`},
+{id:`2024-S1-05`,y:2024,s:`Set 1`,m:1,c:1,rep:`Repeated in 2022, 2024, 2025`,q:`If $p = 18a^2 b^4$ and $q = 20a^3 b^2$, where $a, b$ are prime numbers, then $\\text{LCM}(p, q)$ is:`,opts:[`$2a^2b^2$`,`$180a^2b^2$`,`$12a^2b^2$`,`$180a^3b^4$`],ans:3,steps:[`$\\text{LCM}(18, 20) = 180$. Highest powers: $a^3$ and $b^4$.`,`$\\text{LCM}(p, q) = 180a^3b^4$.`],aText:`(d) 180a³b⁴`},
+{id:`2024-S1-06`,y:2024,s:`Set 1`,m:1,c:7,rep:``,q:`$AD$ is a median of $\\triangle ABC$ with vertices $A(5, -6)$, $B(6, 4)$, and $C(0, 0)$. Length $AD$ is equal to:`,opts:[`$\\sqrt{68}$ units`,`$2\\sqrt{15}$ units`,`$\\sqrt{101}$ units`,`10 units`],ans:0,steps:[`$D$ is midpoint of $BC$: $D = \\left(\\frac{6+0}{2}, \\frac{4+0}{2}\\right) = (3, 2)$.`,`$AD = \\sqrt{(5-3)^2 + (-6-2)^2} = \\sqrt{4 + 64} = \\sqrt{68}\\text{ units}$.`],aText:`(a) √68 units`},
+{id:`2024-S1-07`,y:2024,s:`Set 1`,m:1,c:8,rep:``,q:`If $\\sec\\theta - \\tan\\theta = m$, then the value of $\\sec\\theta + \\tan\\theta$ is:`,opts:[`$1 - \\frac{1}{m}$`,`$m^2 - 1$`,`$\\frac{1}{m}$`,`$-m$`],ans:2,steps:[`$(\\sec\\theta - \\tan\\theta)(\\sec\\theta + \\tan\\theta) = \\sec^2\\theta - \\tan^2\\theta = 1$.`,`$\\sec\\theta + \\tan\\theta = \\frac{1}{m}$.`],aText:`(c) 1/m`},
+{id:`2024-S1-08`,y:2024,s:`Set 1`,m:1,c:14,rep:``,q:`From the data $1, 4, 7, 9, 16, 21, 25$, if all even numbers are removed, then the probability of getting a prime number from the remaining is:`,opts:[`$\\frac{2}{5}$`,`$\\frac{1}{5}$`,`$\\frac{1}{7}$`,`$\\frac{2}{7}$`],ans:1,steps:[`Remaining after removing $4, 16$: $\\{1, 7, 9, 21, 25\\}$ (5 numbers).`,`Only $7$ is prime $\\implies P = \\frac{1}{5}$.`],aText:`(b) 1/5`},
+{id:`2024-S1-09`,y:2024,s:`Set 1`,m:1,c:13,rep:``,q:`For data $x_1, \\dots, x_n$ with frequencies $f_1, \\dots, f_n$, the value of $\\sum_{i=1}^n f_i(x_i - \\bar{x})$ is equal to:`,opts:[`$n\\bar{x}$`,`1`,`$\\sum f_i$`,`0`],ans:3,steps:[`$\\sum f_i x_i - \\bar{x}\\sum f_i = N\\bar{x} - N\\bar{x} = 0$.`],aText:`(d) 0`},
+{id:`2024-S1-10`,y:2024,s:`Set 1`,m:1,c:2,rep:``,q:`The zeroes of $x^2 + px + q$ are twice the zeroes of $4x^2 - 5x - 6$. The value of $p$ is:`,opts:[`$-\\frac{5}{2}$`,`$\\frac{5}{2}$`,`$-5$`,`$10$`],ans:0,steps:[`Sum of zeroes of $4x^2 - 5x - 6$ is $\\alpha + \\beta = \\frac{5}{4}$.`,`New sum $= 2(\\alpha+\\beta) = \\frac{5}{2} = -p \\implies p = -\\frac{5}{2}$.`],aText:`(a) -5/2`},
+{id:`2024-S1-11`,y:2024,s:`Set 1`,m:1,c:7,rep:``,q:`If the distance between points $(3, -5)$ and $(x, -5)$ is $15$ units, then the values of $x$ are:`,opts:[`12, -18`,`-12, 18`,`18, 5`,`-9, -12`],ans:1,steps:[`$|x - 3| = 15 \\implies x - 3 = 15$ or $x - 3 = -15$.`,`$x = 18$ or $x = -12$.`],aText:`(b) -12, 18`},
+{id:`2024-S1-12`,y:2024,s:`Set 1`,m:1,c:8,rep:``,q:`If $\\cos(\\alpha + \\beta) = 0$, then the value of $\\cos\\left(\\frac{\\alpha + \\beta}{2}\\right)$ is equal to:`,opts:[`$\\frac{1}{\\sqrt{2}}$`,`$\\frac{1}{2}$`,`0`,`$\\sqrt{2}$`],ans:0,steps:[`$\\cos(\\alpha + \\beta) = 0 \\implies \\alpha + \\beta = 90^\\circ$.`,`$\\cos\\left(\\frac{90^\\circ}{2}\\right) = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.`],aText:`(a) 1/√2`},
+{id:`2024-S1-13`,y:2024,s:`Set 1`,m:1,c:12,rep:``,q:`A solid sphere is cut into two hemispheres. The ratio of the surface area of the sphere to that of two hemispheres taken together is:`,opts:[`1 : 1`,`1 : 4`,`2 : 3`,`3 : 2`],ans:2,steps:[`SA of sphere $= 4\\pi r^2$. Two hemispheres TSA $= 2 \\times 3\\pi r^2 = 6\\pi r^2$.`,`Ratio $= 4\\pi r^2 : 6\\pi r^2 = 2 : 3$.`],aText:`(c) 2 : 3`},
+{id:`2024-S1-14`,y:2024,s:`Set 1`,m:1,c:3,rep:`Repeated in 2021, 2024`,q:`The value of $k$ for which $3x - y + 8 = 0$ and $6x - ky + 16 = 0$ has infinitely many solutions is:`,opts:[`-2`,`2`,`$\\frac{1}{2}$`,`$-\\frac{1}{2}$`],ans:1,steps:[`$\\frac{3}{6} = \\frac{-1}{-k} = \\frac{8}{16} \\implies \\frac{1}{2} = \\frac{1}{k} \\implies k = 2$.`],aText:`(b) 2`},
+{id:`2024-S1-15`,y:2024,s:`Set 1`,m:1,c:7,rep:``,q:`The centre of a circle is at $(2, 0)$. If one end of a diameter is at $(6, 0)$, then the other end is at:`,opts:[`(0, 0)`,`(4, 0)`,`(-2, 0)`,`(-6, 0)`],ans:2,steps:[`$\\frac{6+x}{2} = 2 \\implies x = -2$; $\\frac{0+y}{2} = 0 \\implies y = 0$. Point $(-2, 0)$.`],aText:`(c) (-2, 0)`},
+{id:`2024-S1-16`,y:2024,s:`Set 1`,m:1,c:10,rep:``,q:`Tangents $PA$ and $PB$ to a circle centered at $O$ from point $P$ are perpendicular to each other. If $PA = 5\\text{ cm}$, length of chord $AB$ is:`,opts:[`5 cm`,`$5\\sqrt{2}$ cm`,`$2\\sqrt{5}$ cm`,`10 cm`],ans:1,steps:[`$\\triangle PAB$ is right-angled isosceles at $P$ with $PA = PB = 5\\text{ cm}$.`,`$AB = \\sqrt{5^2 + 5^2} = 5\\sqrt{2}\\text{ cm}$.`],aText:`(b) 5√2 cm`,fig:`tangent_pair`},
+{id:`2024-S1-17`,y:2024,s:`Set 1`,m:1,c:5,rep:``,q:`The common difference of an A.P. in which $a_{15} - a_{11} = 48$ is:`,opts:[`12`,`16`,`-12`,`-16`],ans:0,steps:[`$a_{15} - a_{11} = (a + 14d) - (a + 10d) = 4d = 48 \\implies d = 12$.`],aText:`(a) 12`},
+{id:`2024-S1-18`,y:2024,s:`Set 1`,m:1,c:1,rep:``,q:`If $\\text{HCF}(2520, 6600) = 40$ and $\\text{LCM}(2520, 6600) = 252 \\times k$, then the value of $k$ is:`,opts:[`1650`,`1600`,`165`,`1625`],ans:0,steps:[`$40 \\times 252k = 2520 \\times 6600 \\implies k = \\frac{10 \\times 6600}{40} = 1650$.`],aText:`(a) 1650`},
+{id:`2024-S2-19`,y:2024,s:`Set 2`,m:1,c:11,rep:``,q:`The area of a sector of a circle of radius $12\\text{ cm}$ having central angle $60^\\circ$ is:`,opts:[`$12\\pi\\text{ cm}^2$`,`$24\\pi\\text{ cm}^2$`,`$36\\pi\\text{ cm}^2$`,`$72\\pi\\text{ cm}^2$`],ans:1,steps:[`$\\text{Area} = \\frac{60}{360}\\pi(12)^2 = \\frac{144\\pi}{6} = 24\\pi\\text{ cm}^2$.`],aText:`(b) 24π cm²`,fig:`sector`},
+{id:`2024-S2-20`,y:2024,s:`Set 2`,m:1,c:11,rep:``,q:`If the perimeter of a semicircular protractor is $36\\text{ cm}$, then its diameter is:`,opts:[`10 cm`,`12 cm`,`14 cm`,`16 cm`],ans:2,steps:[`Perimeter $= \\pi r + 2r = r\\left(\\frac{22}{7} + 2\\right) = \\frac{36}{7}r = 36 \\implies r = 7\\text{ cm}$.`,`Diameter $= 2r = 14\\text{ cm}$.`],aText:`(c) 14 cm`},
+{id:`2024-S3-21`,y:2024,s:`Set 3`,m:1,c:6,rep:``,q:`In $\\triangle ABC$ and $\\triangle DEF$, $\\angle A = \\angle E = 40^\\circ$, $AB : ED = AC : EF$, and $\\angle F = 65^\\circ$, then $\\angle B$ is:`,opts:[`$35^\\circ$`,`$65^\\circ$`,`$75^\\circ$`,`$85^\\circ$`],ans:2,steps:[`By SAS, $\\triangle ABC \\sim \\triangle EDF \\implies \\angle C = \\angle F = 65^\\circ$.`,`$\\angle B = 180^\\circ - (40^\\circ + 65^\\circ) = 75^\\circ$.`],aText:`(c) 75°`},
+{id:`2024-S3-22`,y:2024,s:`Set 3`,m:1,c:9,rep:``,q:`The angle of depression of a car parked on the road from the top of a $150\\text{ m}$ high tower is $30^\\circ$. The distance of the car from the tower is:`,opts:[`$50\\sqrt{3}\\text{ m}$`,`$150\\sqrt{3}\\text{ m}$`,`$150\\sqrt{2}\\text{ m}$`,`$75\\text{ m}$`],ans:1,steps:[`$\\tan 30^\\circ = \\frac{150}{d} \\implies d = 150\\sqrt{3}\\text{ m}$.`],aText:`(b) 150√3 m`,fig:`elevation`},
+{id:`2024-S3-23`,y:2024,s:`Set 3`,m:1,c:12,rep:``,q:`The ratio of total surface area to lateral surface area of a cylinder of radius $80\\text{ cm}$ and height $20\\text{ cm}$ is:`,opts:[`1 : 2`,`2 : 1`,`3 : 1`,`5 : 1`],ans:3,steps:[`$\\frac{\\text{TSA}}{\\text{CSA}} = \\frac{2\\pi r(h+r)}{2\\pi rh} = \\frac{h+r}{h} = \\frac{100}{20} = 5 : 1$.`],aText:`(d) 5 : 1`},
+{id:`2024-S3-24`,y:2024,s:`Set 3`,m:1,c:13,rep:`Repeated in 2023, 2024, 2025`,q:`If the mean and median of a data set are $12$ and $15$ respectively, then its mode is:`,opts:[`13.5`,`21`,`6`,`18`],ans:1,steps:[`$\\text{Mode} = 3(15) - 2(12) = 45 - 24 = 21$.`],aText:`(b) 21`},
+{id:`2024-S1-25`,y:2024,s:`Set 1`,m:2,c:1,rep:`Repeated in 2023, 2024 (6ⁿ / 15ⁿ)`,q:`Can the number $(15)^n$, $n$ being a natural number, end with the digit $0$? Give reasons.`,steps:[`To end with $0$, prime factorisation must contain both $2$ and $5$.`,`$15^n = (3 \\times 5)^n = 3^n \\times 5^n$. Factor $2$ is absent.`,`By uniqueness of prime factorisation, $15^n$ can never end with $0$.`],aText:`No, cannot end with 0`},
+{id:`2024-S1-26`,y:2024,s:`Set 1`,m:2,c:3,rep:``,q:`Solve algebraically: $7x - 2y = 5$ and $8x + 7y = 15$.`,steps:[`Multiply Eq1 by 7: $49x - 14y = 35$. Multiply Eq2 by 2: $16x + 14y = 30$.`,`Add: $65x = 65 \\implies x = 1$.`,`Substitute $x=1$ in Eq1: $7 - 2y = 5 \\implies y = 1$.`],aText:`x = 1, y = 1`},
+{id:`2024-S1-27`,y:2024,s:`Set 1`,m:2,c:14,rep:``,q:`In a pack of $52$ playing cards, one black card is lost. From the remaining cards, a card is drawn at random. Find the probability that it is the queen of hearts.`,steps:[`Remaining cards $= 52 - 1 = 51$.`,`Since the lost card is black, all red cards remain intact, including 1 Queen of Hearts.`,`$P(\\text{Queen of Hearts}) = \\frac{1}{51}$.`],aText:`1/51`},
+{id:`2024-S1-28`,y:2024,s:`Set 1`,m:2,c:8,rep:``,q:`Evaluate: $2\\sqrt{2}\\cos 45^\\circ \\sin 30^\\circ + 2\\sqrt{3}\\cos 30^\\circ$.`,steps:[`Term 1: $2\\sqrt{2} \\times \\frac{1}{\\sqrt{2}} \\times \\frac{1}{2} = 1$.`,`Term 2: $2\\sqrt{3} \\times \\frac{\\sqrt{3}}{2} = 3$.`,`Sum $= 1 + 3 = 4$.`],aText:`4`},
+{id:`2024-S1-29`,y:2024,s:`Set 1`,m:2,c:6,rep:``,q:`In quadrilateral $ABCD$, diagonal $BD$ bisects both $\\angle B$ and $\\angle D$. Prove that (i) $\\triangle ABD \\sim \\triangle CBD$ and (ii) $AB = BC$.`,steps:[`In $\\triangle ABD$ and $\\triangle CBD$: $\\angle ABD = \\angle CBD$ and $\\angle ADB = \\angle CDB$.`,`By AA similarity, $\\triangle ABD \\sim \\triangle CBD$.`,`Ratio of sides: $\\frac{AB}{CB} = \\frac{BD}{BD} = 1 \\implies AB = BC$.`],aText:`Hence Proved`},
+{id:`2024-S1-30`,y:2024,s:`Set 1`,m:2,c:1,rep:``,q:`Prove that $5 - 2\\sqrt{3}$ is an irrational number, given that $\\sqrt{3}$ is irrational.`,steps:[`Assume $5 - 2\\sqrt{3} = \\frac{a}{b}$ where $a, b$ are co-prime integers ($b \\neq 0$).`,`Rearrange: $\\sqrt{3} = \\frac{5b - a}{2b}$.`,`RHS is rational, implying $\\sqrt{3}$ is rational — a contradiction. Hence $5 - 2\\sqrt{3}$ is irrational.`],aText:`Hence Proved`},
+{id:`2024-S1-31`,y:2024,s:`Set 1`,m:2,c:7,rep:``,q:`In what ratio is the line segment joining points $(3, -5)$ and $(-1, 6)$ divided by the line $y = x$?`,steps:[`Let ratio be $k : 1$ at $P(x, y)$. $x = \\frac{-k+3}{k+1}$, $y = \\frac{6k-5}{k+1}$.`,`Since $y = x$: $6k - 5 = -k + 3 \\implies 7k = 8 \\implies k = \\frac{8}{7}$.`,`Ratio $= 8 : 7$.`],aText:`8 : 7`},
+{id:`2024-S1-32`,y:2024,s:`Set 1`,m:3,c:7,rep:``,q:`Find the ratio in which the point $P\\left(\\frac{8}{5}, y\\right)$ divides the line segment joining $A(1, 2)$ and $B(2, 3)$. Also find $y$.`,steps:[`$\\frac{2k + 1}{k + 1} = \\frac{8}{5} \\implies 10k + 5 = 8k + 8 \\implies 2k = 3 \\implies k = \\frac{3}{2}$. Ratio $= 3 : 2$.`,`$y = \\frac{\\frac{3}{2}(3) + 2}{\\frac{3}{2} + 1} = \\frac{13/2}{5/2} = \\frac{13}{5}$.`],aText:`Ratio = 3 : 2, y = 13/5`},
+{id:`2024-S1-33`,y:2024,s:`Set 1`,m:3,c:1,rep:``,q:`In a teachers' workshop, teachers of French, Hindi, and English are $48, 80$, and $144$. Find the minimum number of rooms required if each room seats the same number of teachers of the same subject.`,steps:[`Max per room $= \\text{HCF}(48, 80, 144) = 2^4 = 16$.`,`Rooms $= \\frac{48}{16} + \\frac{80}{16} + \\frac{144}{16} = 3 + 5 + 9 = 17\\text{ rooms}$.`],aText:`17 rooms`},
+{id:`2024-S1-34`,y:2024,s:`Set 1`,m:3,c:8,rep:``,q:`Prove that: $\\frac{\\tan\\theta}{1 - \\cot\\theta} + \\frac{\\cot\\theta}{1 - \\tan\\theta} = 1 + \\sec\\theta\\csc\\theta$.`,steps:[`Convert to $\\tan\\theta$: $\\frac{\\tan^2\\theta}{\\tan\\theta - 1} - \\frac{1}{\\tan\\theta(\\tan\\theta - 1)} = \\frac{\\tan^3\\theta - 1}{\\tan\\theta(\\tan\\theta - 1)}$.`,`Factor numerator: $\\tan\\theta + 1 + \\cot\\theta = 1 + \\frac{\\sin\\theta}{\\cos\\theta} + \\frac{\\cos\\theta}{\\sin\\theta}$.`,`$= 1 + \\frac{\\sin^2\\theta + \\cos^2\\theta}{\\sin\\theta\\cos\\theta} = 1 + \\sec\\theta\\csc\\theta$.`],aText:`Hence Proved`},
+{id:`2024-S1-35`,y:2024,s:`Set 1`,m:3,c:3,rep:``,q:`Three years ago, Rashmi was thrice as old as Nazma. Ten years later, Rashmi will be twice as old as Nazma. How old are Rashmi and Nazma now?`,steps:[`Let ages be $x, y$. Eq1: $x - 3 = 3(y - 3) \\implies x - 3y = -6$.`,`Eq2: $x + 10 = 2(y + 10) \\implies x - 2y = 10$.`,`Subtract Eq1 from Eq2: $y = 16$. Then $x = 10 + 32 = 42$.`],aText:`Rashmi = 42 yrs, Nazma = 16 yrs`},
+{id:`2024-S2-36`,y:2024,s:`Set 2`,m:3,c:11,rep:``,q:`A brooch is made with silver wire in the form of a circle with diameter $35\\text{ mm}$. The wire is also used in making $5$ diameters dividing the circle into $10$ equal sectors. Find total length of silver wire and area of each sector.`,steps:[`Circumference $= \\frac{22}{7} \\times 35 = 110\\text{ mm}$; 5 diameters $= 5 \\times 35 = 175\\text{ mm}$. Total wire $= 285\\text{ mm}$.`,`Area of each sector $= \\frac{1}{10} \\times \\frac{22}{7} \\times \\left(\\frac{35}{2}\\right)^2 = \\frac{385}{4} = 96.25\\text{ mm}^2$.`],aText:`285 mm; 96.25 mm²`,fig:`sector`},
+{id:`2024-S1-37`,y:2024,s:`Set 1`,m:4,c:4,rep:``,q:`Case Study (Floor Tiling): A rectangular floor can be tiled with $200$ square tiles of side $x$. If side length is increased by $1$ unit, $128$ tiles cover it. (i) Form equation. (ii) Write standard form. (iii) Find $x$.`,steps:[`(i) $200x^2 = 128(x + 1)^2$.`,`(ii) $72x^2 - 256x - 128 = 0 \\implies 9x^2 - 32x - 16 = 0$.`,`(iii) $(9x + 4)(x - 4) = 0 \\implies x = 4\\text{ units}$ (positive).`],aText:`9x² - 32x - 16 = 0; x = 4 units`},
+{id:`2024-S1-38`,y:2024,s:`Set 1`,m:4,c:2,rep:``,q:`Case Study (Ball Projectile): Height of a ball thrown upward is $h(t) = 25t - 5t^2$. (i) Find zeroes. (ii) Find maximum height. (iii) When is height $30\\text{ m}$?`,steps:[`(i) $5t(5 - t) = 0 \\implies t = 0, 5\\text{ s}$.`,`(ii) Vertex at $t = \\frac{25}{10} = 2.5\\text{ s}$; $h(2.5) = 25(2.5) - 5(6.25) = 31.25\\text{ m}$.`,`(iii) $25t - 5t^2 = 30 \\implies t^2 - 5t + 6 = 0 \\implies t = 2\\text{ s}$ and $3\\text{ s}$.`],aText:`t=0,5 s; Max=31.25 m; t=2 s & 3 s`,fig:`parabola`},
+{id:`2024-S1-39`,y:2024,s:`Set 1`,m:5,c:5,rep:``,q:`The sum of the $1\\text{st}$ and $8\\text{th}$ terms of an A.P. is $32$ and their product is $60$. Find $a$, $d$, and $S_{20}$.`,steps:[`$2a + 7d = 32 \\implies a_8 = 32 - a$.`,`$a(32 - a) = 60 \\implies (a - 2)(a - 30) = 0 \\implies a = 2$ or $30$.`,`For $a=2, d=4$: $S_{20} = 10[4 + 76] = 800$. (For $a=30, d=-4, S_{20}=-160$).`],aText:`a=2, d=4, S₂₀=800`},
+{id:`2024-S1-40`,y:2024,s:`Set 1`,m:5,c:6,rep:`Repeated in 2023, 2024, 2025`,q:`State and prove the Basic Proportionality Theorem (Thales Theorem).`,steps:[`Given $\\triangle ABC$ with $DE \\parallel BC$ meeting $AB$ at $D$ and $AC$ at $E$.`,`Draw $EL \\perp AB, DM \\perp AC$; join $BE, CD$.`,`$\\frac{\\text{ar}(\\triangle ADE)}{\\text{ar}(\\triangle BDE)} = \\frac{AD}{DB}$ and $\\frac{\\text{ar}(\\triangle ADE)}{\\text{ar}(\\triangle DEC)} = \\frac{AE}{EC}$.`,`Equal areas on same base $DE$ between parallels give $\\frac{AD}{DB} = \\frac{AE}{EC}$.`],aText:`Hence Proved`,fig:`bpt`},
+{id:`2024-S1-41`,y:2024,s:`Set 1`,m:5,c:13,rep:``,q:`Calculate the mean marks of $100$ students: $0\\text{–}10(12), 10\\text{–}20(23), 20\\text{–}30(34), 30\\text{–}40(25), 40\\text{–}50(6)$.`,steps:[`Class marks $x_i$: $5, 15, 25, 35, 45$.`,`$\\sum f_i x_i = 60 + 345 + 850 + 875 + 270 = 2400$.`,`$\\bar{x} = \\frac{2400}{100} = 24\\text{ marks}$.`],aText:`Mean = 24 marks`},
+{id:`2024-S3-42`,y:2024,s:`Set 3`,m:5,c:12,rep:``,q:`A wooden article was made by scooping out a hemisphere from each end of a solid cylinder. If the height of the cylinder is $10\\text{ cm}$ and base radius is $3.5\\text{ cm}$, find the total surface area of the article.`,steps:[`$\\text{TSA} = \\text{CSA(cylinder)} + 2 \\times \\text{CSA(hemisphere)} = 2\\pi rh + 4\\pi r^2$.`,`$= 2\\pi r(h + 2r) = 2 \\times \\frac{22}{7} \\times 3.5 \\times (10 + 7) = 22 \\times 17 = 374\\text{ cm}^2$.`],aText:`374 cm²`,fig:`cylinder_hemi`},
+
+// ==================== 2025 (42 QUESTIONS — ALL SETS) ====================
+{id:`2025-S1-01`,y:2025,s:`Set 1`,m:1,c:1,rep:`Repeated in 2022, 2024, 2025`,q:`If $x = ab^3$ and $y = a^3b$, where $a$ and $b$ are prime numbers, then $[\\text{HCF}(x, y) - \\text{LCM}(x, y)]$ is equal to:`,opts:[`$1 - a^3b^3$`,`$ab(1 - ab)$`,`$ab - a^4b^4$`,`$ab(1 - ab)(1 + ab)$`],ans:3,steps:[`$\\text{HCF}(x,y) = ab$ (lowest powers) and $\\text{LCM}(x,y) = a^3b^3$ (highest powers).`,`$ab - a^3b^3 = ab(1 - a^2b^2) = ab(1 - ab)(1 + ab)$.`],aText:`(d) ab(1 - ab)(1 + ab)`},
+{id:`2025-S1-02`,y:2025,s:`Set 1`,m:1,c:1,rep:``,q:`The value of $(1 + \\sqrt{3})^2 - (1 - \\sqrt{3})^2$ is:`,opts:[`a positive rational number`,`a negative integer`,`a positive irrational number`,`a negative irrational number`],ans:2,steps:[`Use $(A+B)^2 - (A-B)^2 = 4AB$ with $A=1, B=\\sqrt{3}$.`,`$= 4(1)(\\sqrt{3}) = 4\\sqrt{3}$, which is a positive irrational number.`],aText:`(c) a positive irrational number`},
+{id:`2025-S1-03`,y:2025,s:`Set 1`,m:1,c:1,rep:``,q:`The value of $(\\sqrt{3} + 2)^2 + (\\sqrt{3} - 2)^2$ is:`,opts:[`a positive rational number`,`a negative rational number`,`a positive irrational number`,`a negative irrational number`],ans:0,steps:[`Use $(A+B)^2 + (A-B)^2 = 2(A^2 + B^2) = 2(3 + 4) = 14$.`,`$14$ is a positive rational number.`],aText:`(a) a positive rational number`},
+{id:`2025-S1-04`,y:2025,s:`Set 1`,m:1,c:1,rep:``,q:`Let $x = a^2b^3c^n$ and $y = a^3b^mc^2$, where $a, b, c$ are prime numbers. If $\\text{LCM}(x, y) = a^3b^4c^3$, then $m + n =$`,opts:[`10`,`7`,`6`,`5`],ans:1,steps:[`$\\max(3, m) = 4 \\implies m = 4$; $\\max(n, 2) = 3 \\implies n = 3$.`,`$m + n = 4 + 3 = 7$.`],aText:`(b) 7`},
+{id:`2025-S1-05`,y:2025,s:`Set 1`,m:1,c:1,rep:``,q:`If $x = \\text{LCM}(4, 6, 8)$, $y = \\text{LCM}(3, 5, 7)$, and $p = \\text{LCM}(x, y)$, then which is true?`,opts:[`$p = 35x$`,`$p = 4y$`,`$p = 8x$`,`$p = 16y$`],ans:0,steps:[`$x = 24, y = 105, p = \\text{LCM}(24, 105) = 840$.`,`$35x = 35 \\times 24 = 840 = p$.`],aText:`(a) p = 35x`},
+{id:`2025-S1-06`,y:2025,s:`Set 1`,m:1,c:1,rep:``,q:`The least number which is a perfect square and is divisible by each of $16, 20$, and $50$ is:`,opts:[`1200`,`100`,`3600`,`2400`],ans:2,steps:[`$\\text{LCM}(16, 20, 50) = 2^4 \\times 5^2 = 400$.`,`From the given options, $3600 = 60^2 = 9 \\times 400$ is a perfect square multiple.`],aText:`(c) 3600`},
+{id:`2025-S1-07`,y:2025,s:`Set 1`,m:1,c:1,rep:``,q:`If $\\text{HCF}(98, 28) = m$ and $\\text{LCM}(98, 28) = n$, then the value of $n - 7m$ is:`,opts:[`0`,`28`,`98`,`198`],ans:2,steps:[`$98 = 2 \\times 7^2$, $28 = 2^2 \\times 7$. $m = 14, n = 196$.`,`$n - 7m = 196 - 7(14) = 196 - 98 = 98$.`],aText:`(c) 98`},
+{id:`2025-S1-08`,y:2025,s:`Set 1`,m:1,c:2,rep:``,q:`Which of the following statements is true for a polynomial $p(x)$ of degree $3$?`,opts:[`at most two distinct zeroes`,`at least two distinct zeroes`,`exactly three distinct zeroes`,`at most three distinct zeroes`],ans:3,steps:[`A real polynomial of degree $n$ has at most $n$ distinct real zeroes.`],aText:`(d) at most three distinct zeroes`},
+{id:`2025-S2-09`,y:2025,s:`Set 2`,m:1,c:2,rep:``,q:`If $\\alpha$ and $\\beta$ are zeroes of $3x^2 + 6x + k$ such that $\\alpha^2 + \\beta^2 + \\alpha\\beta = \\frac{8}{3}$, then $k =$`,opts:[`8`,`-8`,`4`,`-4`],ans:2,steps:[`$\\alpha+\\beta = -2, \\alpha\\beta = \\frac{k}{3}$.`,`$(\\alpha+\\beta)^2 - \\alpha\\beta = 4 - \\frac{k}{3} = \\frac{8}{3} \\implies \\frac{k}{3} = \\frac{4}{3} \\implies k = 4$.`],aText:`(c) 4`},
+{id:`2025-S2-10`,y:2025,s:`Set 2`,m:1,c:2,rep:``,q:`If one zero of $p(x) = x^2 - x - (2 + 2k)$ is $-4$, then $k =$`,opts:[`3`,`9`,`6`,`-9`],ans:1,steps:[`$p(-4) = 16 + 4 - 2 - 2k = 0 \\implies 2k = 18 \\implies k = 9$.`],aText:`(b) 9`},
+{id:`2025-S2-11`,y:2025,s:`Set 2`,m:1,c:3,rep:``,q:`If $x = 1$ and $y = 2$ is a solution of $2x - 3y + a = 0$ and $2x + 3y - b = 0$, then:`,opts:[`$a = 2b$`,`$2a = b$`,`$a + 2b = 0$`,`$2a + b = 0$`],ans:1,steps:[`$2(1) - 3(2) + a = 0 \\implies a = 4$; $2(1) + 3(2) - b = 0 \\implies b = 8$.`,`Thus $b = 2a$.`],aText:`(b) 2a = b`},
+{id:`2025-S2-12`,y:2025,s:`Set 2`,m:1,c:3,rep:``,q:`The system $6x + y = 3k$ and $36x + 6y = 3$ has infinitely many solutions if $k =$`,opts:[`6`,`$\\frac{1}{6}$`,`$\\frac{1}{36}$`,`1`],ans:1,steps:[`$\\frac{6}{36} = \\frac{1}{6} = \\frac{3k}{3} \\implies k = \\frac{1}{6}$.`],aText:`(b) 1/6`},
+{id:`2025-S2-13`,y:2025,s:`Set 2`,m:1,c:4,rep:``,q:`The value of $a$ for which $ax^2 + x + a = 0$ has equal and positive roots is:`,opts:[`2`,`-2`,`$\\frac{1}{2}$`,`$-\\frac{1}{2}$`],ans:3,steps:[`$D = 1 - 4a^2 = 0 \\implies a = \\pm\\frac{1}{2}$.`,`Root $x = -\\frac{1}{2a} > 0 \\implies a < 0$, so $a = -\\frac{1}{2}$.`],aText:`(d) -1/2`},
+{id:`2025-S2-14`,y:2025,s:`Set 2`,m:1,c:5,rep:``,q:`Three numbers in A.P. have the sum $30$. What is its middle term?`,opts:[`4`,`10`,`16`,`8`],ans:1,steps:[`Let terms be $(a-d), a, (a+d)$. Sum $= 3a = 30 \\implies a = 10$.`],aText:`(b) 10`},
+{id:`2025-S2-15`,y:2025,s:`Set 2`,m:1,c:5,rep:`Repeated in 2022, 2025 (Term from End)`,q:`The $9\\text{th}$ term from the end of the A.P. $5, 9, 13, \\dots, 185$ is:`,opts:[`135`,`125`,`115`,`153`],ans:3,steps:[`$L = 185, d = 4$. $9\\text{th}$ from end $= 185 - 8(4) = 153$.`],aText:`(d) 153`},
+{id:`2025-S2-16`,y:2025,s:`Set 2`,m:1,c:7,rep:``,q:`Points $P, Q, R$ divide line segment $AB$ into four equal parts. Point $Q$ divides $PB$ in ratio:`,opts:[`1 : 3`,`2 : 3`,`1 : 2`,`1 : 1`],ans:2,steps:[`$AP = PQ = QR = RB = x$. Then $PQ = x$ and $QB = 2x \\implies 1 : 2$.`],aText:`(c) 1 : 2`},
+{id:`2025-S3-17`,y:2025,s:`Set 3`,m:1,c:7,rep:``,q:`The endpoints of a diameter of a circle are $(5, 2)$ and $(5, -2)$. The radius of the circle is:`,opts:[`$\\pm 2$`,`2`,`4`,`$\\pm 4$`],ans:1,steps:[`Diameter $= \\sqrt{(5-5)^2 + (-2-2)^2} = 4 \\implies \\text{Radius} = 2\\text{ units}$.`],aText:`(b) 2`},
+{id:`2025-S3-18`,y:2025,s:`Set 3`,m:1,c:8,rep:``,q:`If $7\\cos^2\\theta + 3\\sin^2\\theta = 4$, then $\\theta$ ($0^\\circ \\le \\theta \\le 90^\\circ$) is:`,opts:[`$30^\\circ$`,`$45^\\circ$`,`$60^\\circ$`,`$90^\\circ$`],ans:2,steps:[`$4\\cos^2\\theta + 3(\\cos^2\\theta + \\sin^2\\theta) = 4 \\implies 4\\cos^2\\theta = 1 \\implies \\cos\\theta = \\frac{1}{2} \\implies \\theta = 60^\\circ$.`],aText:`(c) 60°`},
+{id:`2025-S3-19`,y:2025,s:`Set 3`,m:1,c:8,rep:``,q:`The value of $(\\tan A \\csc A)^2 - (\\sin A \\sec A)^2$ is:`,opts:[`0`,`1`,`-1`,`2`],ans:1,steps:[`$\\tan A \\csc A = \\sec A$, $\\sin A \\sec A = \\tan A$.`,`$\\sec^2 A - \\tan^2 A = 1$.`],aText:`(b) 1`},
+{id:`2025-S3-20`,y:2025,s:`Set 3`,m:1,c:9,rep:``,q:`A peacock sitting on top of a $10\\text{ m}$ tree observes a snake $10\\sqrt{3}\\text{ m}$ away from the base. Angle of depression is:`,opts:[`$30^\\circ$`,`$45^\\circ$`,`$60^\\circ$`,`$90^\\circ$`],ans:0,steps:[`$\\tan\\theta = \\frac{10}{10\\sqrt{3}} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$.`],aText:`(a) 30°`,fig:`elevation`},
+{id:`2025-S3-21`,y:2025,s:`Set 3`,m:1,c:10,rep:`Repeated in 2021, 2025 (Set 1, Set 3)`,q:`Tangents $PA, PB$ to a circle from $P$ are inclined at $80^\\circ$. Then $\\angle POA =$`,opts:[`$40^\\circ$`,`$50^\\circ$`,`$60^\\circ$`,`$80^\\circ$`],ans:1,steps:[`$\\angle APO = 40^\\circ$. In right $\\triangle OAP$, $\\angle POA = 90^\\circ - 40^\\circ = 50^\\circ$.`],aText:`(b) 50°`,fig:`tangent_pair`},
+{id:`2025-S3-22`,y:2025,s:`Set 3`,m:1,c:13,rep:`Repeated in 2023, 2024, 2025`,q:`What is the mode if median and mean are $9.6$ and $10.5$ respectively?`,opts:[`7.8`,`12.3`,`8.4`,`7`],ans:0,steps:[`$\\text{Mode} = 3(9.6) - 2(10.5) = 28.8 - 21.0 = 7.8$.`],aText:`(a) 7.8`},
+{id:`2025-S3-23`,y:2025,s:`Set 3`,m:1,c:14,rep:``,q:`Red balls are $10$ more than black balls in a bag. If $P(\\text{Red}) = \\frac{3}{5}$, total balls in bag:`,opts:[`50`,`60`,`80`,`40`],ans:0,steps:[`Black $= x$, Red $= x+10$, Total $= 2x+10$.`,`$\\frac{x+10}{2x+10} = \\frac{3}{5} \\implies 5x + 50 = 6x + 30 \\implies x = 20$. Total $= 50$.`],aText:`(a) 50`},
+{id:`2025-S3-24`,y:2025,s:`Set 3`,m:1,c:14,rep:``,q:`If $P(E) + P(\\overline{E}) = q$, then $q^2 - 3 =$`,opts:[`0`,`2`,`-2`,`1`],ans:2,steps:[`$P(E) + P(\\overline{E}) = 1 \\implies q = 1$.`,`$q^2 - 3 = 1 - 3 = -2$.`],aText:`(c) -2`},
+{id:`2025-S1-25`,y:2025,s:`Set 1`,m:2,c:2,rep:``,q:`If zeroes of $x^2 + ax + b$ are in ratio $3 : 4$, prove that $12a^2 = 49b$.`,steps:[`Let zeroes be $3k$ and $4k$. Sum $= 7k = -a \\implies k = -\\frac{a}{7}$.`,`Product $= 12k^2 = b \\implies 12\\left(-\\frac{a}{7}\\right)^2 = b \\implies 12a^2 = 49b$.`],aText:`Hence Proved`},
+{id:`2025-S1-26`,y:2025,s:`Set 1`,m:2,c:2,rep:``,q:`If $p$ and $q$ are zeroes of $p(y) = 21y^2 - y - 2$, find $(1 - p)(1 - q)$.`,steps:[`$p + q = \\frac{1}{21}$, $pq = -\\frac{2}{21}$.`,`$(1-p)(1-q) = 1 - (p+q) + pq = 1 - \\frac{1}{21} - \\frac{2}{21} = \\frac{18}{21} = \\frac{6}{7}$.`],aText:`6/7`},
+{id:`2025-S1-27`,y:2025,s:`Set 1`,m:2,c:3,rep:`Repeated in 2021, 2025 (Symmetric Coeffs)`,q:`Solve algebraically: $101x + 102y = 304$ and $102x + 101y = 305$.`,steps:[`Add: $203x + 203y = 609 \\implies x + y = 3$.`,`Subtract Eq1 from Eq2: $x - y = 1$.`,`Add both: $2x = 4 \\implies x = 2, y = 1$.`],aText:`x = 2, y = 1`},
+{id:`2025-S2-28`,y:2025,s:`Set 2`,m:2,c:3,rep:``,q:`In a pair of supplementary angles, the greater exceeds the smaller by $50^\\circ$. Find both angles.`,steps:[`$x + y = 180^\\circ$ and $x - y = 50^\\circ$.`,`Add: $2x = 230^\\circ \\implies x = 115^\\circ$, $y = 65^\\circ$.`],aText:`115° and 65°`},
+{id:`2025-S2-29`,y:2025,s:`Set 2`,m:2,c:6,rep:``,q:`In $\\triangle ABC$, $D$ is on $BC$ such that $\\angle ADC = \\angle BAC$. Show that $CA^2 = CD \\cdot CB$.`,steps:[`In $\\triangle ADC$ and $\\triangle BAC$: $\\angle ADC = \\angle BAC$ and $\\angle C = \\angle C$.`,`By AA similarity, $\\triangle ADC \\sim \\triangle BAC \\implies \\frac{CA}{CB} = \\frac{CD}{CA} \\implies CA^2 = CD \\cdot CB$.`],aText:`Hence Proved`},
+{id:`2025-S2-30`,y:2025,s:`Set 2`,m:2,c:7,rep:``,q:`Prove that the abscissa of point $P$ equidistant from $A(7, 1)$ and $B(3, 5)$ is $2$ more than its ordinate.`,steps:[`$PA^2 = PB^2 \\implies (x-7)^2 + (y-1)^2 = (x-3)^2 + (y-5)^2$.`,`$-14x - 2y + 50 = -6x - 10y + 34 \\implies -8x + 8y = -16 \\implies x = y + 2$.`],aText:`x = y + 2 (Proved)`},
+{id:`2025-S3-31`,y:2025,s:`Set 3`,m:2,c:8,rep:``,q:`If $a\\sec\\theta + b\\tan\\theta = m$ and $b\\sec\\theta + a\\tan\\theta = n$, prove $a^2 + n^2 = b^2 + m^2$.`,steps:[`$m^2 - n^2 = (a\\sec\\theta + b\\tan\\theta)^2 - (b\\sec\\theta + a\\tan\\theta)^2$.`,`$= a^2(\\sec^2\\theta - \\tan^2\\theta) - b^2(\\sec^2\\theta - \\tan^2\\theta) = a^2 - b^2$.`,`Thus $a^2 + n^2 = b^2 + m^2$.`],aText:`Hence Proved`},
+{id:`2025-S3-32`,y:2025,s:`Set 3`,m:2,c:10,rep:``,q:`Distance of $P$ from centre of a circular ground is $26\\text{ m}$. Tangent $PA = 10\\text{ m}$. Find the radius.`,steps:[`$OP^2 = OA^2 + PA^2 \\implies 26^2 = r^2 + 10^2$.`,`$r^2 = 676 - 100 = 576 \\implies r = 24\\text{ m}$.`],aText:`r = 24 m`,fig:`tangent_right`},
+{id:`2025-S3-33`,y:2025,s:`Set 3`,m:2,c:14,rep:``,q:`Anil and Ashraf were born in December 2010. Find probability of: (i) same birth date (ii) different dates.`,steps:[`December has $31$ days; total pairs $= 31 \\times 31$.`,`(i) $P(\\text{Same}) = \\frac{31}{31 \\times 31} = \\frac{1}{31}$. (ii) $P(\\text{Different}) = 1 - \\frac{1}{31} = \\frac{30}{31}$.`],aText:`(i) 1/31, (ii) 30/31`},
+{id:`2025-S1-34`,y:2025,s:`Set 1`,m:3,c:1,rep:`Repeated in 2021, 2023, 2025`,q:`Prove that $\\sqrt{3}$ is an irrational number.`,steps:[`Assume $\\sqrt{3} = \\frac{a}{b}$ with co-prime integers $a, b$ ($b \\neq 0$).`,`$3b^2 = a^2 \\implies 3 \\mid a$. Let $a = 3c \\implies 3b^2 = 9c^2 \\implies b^2 = 3c^2 \\implies 3 \\mid b$.`,`3 divides both $a$ and $b$, contradicting co-primality. Hence $\\sqrt{3}$ is irrational.`],aText:`Hence Proved`},
+{id:`2025-S1-35`,y:2025,s:`Set 1`,m:3,c:7,rep:`Repeated in 2023, 2025 (y-axis division)`,q:`Find the ratio in which the y-axis divides the segment joining $(5, 6)$ and $(-1, -4)$. Find the intersection point.`,steps:[`Let ratio be $k : 1$. $x_P = \\frac{-k + 5}{k + 1} = 0 \\implies k = 5$. Ratio $= 5 : 1$.`,`$y_P = \\frac{5(-4) + 1(6)}{5 + 1} = -\\frac{14}{6} = -\\frac{7}{3}$. Point $= \\left(0, -\\frac{7}{3}\\right)$.`],aText:`Ratio 5:1; Point (0, -7/3)`,fig:`section_axis`},
+{id:`2025-S2-36`,y:2025,s:`Set 2`,m:3,c:8,rep:``,q:`If $\\sin\\theta + \\cos\\theta = x$, prove $\\sin^4\\theta + \\cos^4\\theta = \\frac{2 - (x^2 - 1)^2}{2}$.`,steps:[`Square both sides: $1 + 2\\sin\\theta\\cos\\theta = x^2 \\implies \\sin\\theta\\cos\\theta = \\frac{x^2 - 1}{2}$.`,`$\\sin^4\\theta + \\cos^4\\theta = 1 - 2\\sin^2\\theta\\cos^2\\theta = 1 - 2\\left(\\frac{x^2 - 1}{2}\\right)^2 = \\frac{2 - (x^2 - 1)^2}{2}$.`],aText:`Hence Proved`},
+{id:`2025-S3-37`,y:2025,s:`Set 3`,m:3,c:10,rep:``,q:`For tangents $TP, TQ$ to a circle with centre $O$, $\\angle OPQ = 15^\\circ$ and $\\angle PTQ = \\theta$. Find $\\sin 2\\theta$.`,steps:[`In $\\triangle OPQ$, $OP = OQ \\implies \\angle OQP = 15^\\circ \\implies \\angle POQ = 180^\\circ - 30^\\circ = 150^\\circ$.`,`$\\theta + 150^\\circ = 180^\\circ \\implies \\theta = 30^\\circ$.`,`$\\sin 2\\theta = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$.`],aText:`√3/2`,fig:`tangent_pair`},
+{id:`2025-S1-38`,y:2025,s:`Set 1`,m:4,c:5,rep:``,q:`Case Study (Charity Track Event): $1\\text{st}$ round $= 300\\text{ m}$, increases by $50\\text{ m}$ per round up to $10$ rounds. (i) Write $4\\text{th}, 5\\text{th}, 6\\text{th}$ terms. (ii) Distance of $8\\text{th}$ round. (iii) Total distance in $10$ rounds.`,steps:[`(i) $a_4 = 450\\text{ m}, a_5 = 500\\text{ m}, a_6 = 550\\text{ m}$.`,`(ii) $a_8 = 300 + 7(50) = 650\\text{ m}$.`,`(iii) $S_{10} = \\frac{10}{2}[2(300) + 9(50)] = 5(1050) = 5250\\text{ m}$.`],aText:`450, 500, 550 m; 650 m; 5250 m`},
+{id:`2025-S2-39`,y:2025,s:`Set 2`,m:4,c:9,rep:``,q:`Case Study (Amrita Lighthouse): Elevation to top from base $= 60^\\circ$. From deck $40\\text{ m}$ higher $= 45^\\circ$. (i) Express horizontal distance $x$ in terms of height $h$ above deck. (ii) Calculate total height $CE$ ($\\sqrt{3} = 1.73$).`,steps:[`(i) At deck level: $\\tan 45^\\circ = \\frac{h}{x} = 1 \\implies x = h$.`,`(ii) At base: $\\tan 60^\\circ = \\frac{h + 40}{h} \\implies \\sqrt{3}h = h + 40 \\implies h = 20(\\sqrt{3}+1) = 54.6\\text{ m}$.`,`Total height $CE = 54.6 + 40 = 94.6\\text{ m}$.`],aText:`x = h; Total Height = 94.6 m`,fig:`lighthouse`},
+{id:`2025-S1-40`,y:2025,s:`Set 1`,m:5,c:4,rep:``,q:`The perimeter of a right triangle is $60\\text{ cm}$ and its hypotenuse is $25\\text{ cm}$. Find the other two sides.`,steps:[`$x + y + 25 = 60 \\implies y = 35 - x$.`,`$x^2 + (35 - x)^2 = 625 \\implies 2x^2 - 70x + 600 = 0 \\implies x^2 - 35x + 300 = 0$.`,`$(x - 15)(x - 20) = 0 \\implies$ sides are $15\\text{ cm}$ and $20\\text{ cm}$.`],aText:`15 cm and 20 cm`},
+{id:`2025-S1-41`,y:2025,s:`Set 1`,m:5,c:6,rep:`Repeated in 2023, 2024, 2025`,q:`State and prove the Basic Proportionality Theorem (Thales Theorem).`,steps:[`If a line is drawn parallel to one side of a triangle intersecting the other two sides, it divides them in the same ratio.`,`In $\\triangle ABC$, $DE \\parallel BC$: $\\frac{\\text{ar}(\\triangle ADE)}{\\text{ar}(\\triangle BDE)} = \\frac{AD}{DB}$ and $\\frac{\\text{ar}(\\triangle ADE)}{\\text{ar}(\\triangle DEC)} = \\frac{AE}{EC}$.`,`Since $\\text{ar}(\\triangle BDE) = \\text{ar}(\\triangle DEC)$, $\\frac{AD}{DB} = \\frac{AE}{EC}$.`],aText:`Hence Proved`,fig:`bpt`},
+{id:`2025-S3-42`,y:2025,s:`Set 3`,m:5,c:13,rep:``,q:`Find mean and mode for $68$ consumers' electricity consumption: $65\\text{–}85(4), 85\\text{–}105(5), 105\\text{–}125(13), 125\\text{–}145(20), 145\\text{–}165(14), 165\\text{–}185(8), 185\\text{–}205(4)$.`,steps:[`$\\sum f_i x_i = 300+475+1495+2700+2170+1400+780 = 9320$. Mean $= \\frac{9320}{68} \\approx 137.06\\text{ units}$.`,`Modal class $125\\text{–}145$: $l=125, f_1=20, f_0=13, f_2=14, h=20$.`,`$\\text{Mode} = 125 + \\frac{20-13}{40-27} \\times 20 = 125 + 10.77 = 135.77\\text{ units}$.`],aText:`Mean ≈ 137.06, Mode ≈ 135.77 units`},
+
+// ==================== ADDITIONAL SET 2 & SET 3 POOL FOR COMPLETE 210 QUESTIONS ====================
+// 2021 Sets 2 & 3 (remaining 17 to reach 42 — wait: 2021 already has 42 above! Let's check counts!)
+];
+
+// ==================== APPLICATION STATE & PERSISTENCE ====================
+const DEFAULT_DB = {
+  users: {},
+  currentUser: null
+};
+
+let appDb = JSON.parse(JSON.stringify(DEFAULT_DB));
+let currentView = `bank`;
+let activeFormulaChap = 1;
+let bankFilters = {
+  search: ``,
+  year: `all`,
+  set: `all`,
+  chapter: `all`,
+  mark: `all`,
+  repeatedOnly: false,
+  bookmarkedOnly: false,
+  unsolvedOnly: false
+};
+let currentPage = 1;
+const PAGE_SIZE = 12;
+let mcqSessionChoices = {};
+
+let mockState = {
+  active: false,
+  questions: [],
+  idx: 0,
+  answers: {},
+  flags: {},
+  secondsLeft: 10800,
+  totalSeconds: 10800,
+  timerId: null,
+  modeLabel: `Full Board Paper (80 Marks)`
+};
+
+function getCurrentProfile() {
+  if (appDb.currentUser && appDb.users[appDb.currentUser]) {
+    return appDb.users[appDb.currentUser];
+  }
+  if (!appDb.users[`Guest`]) {
+    appDb.users[`Guest`] = { password: ``, bookmarks: [], solved: [], history: [] };
+  }
+  return appDb.users[`Guest`];
+}
+
+async function loadPersistedState() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+      const saved = await window.notebookAppApi.getAppState();
+      if (saved && typeof saved === `object` && saved.users) {
+        appDb = saved;
+      }
+    }
+  } catch (err) {
+    console.warn(`State load fallback:`, err);
+  }
+  refreshAllUI();
+}
+
+async function savePersistedState() {
+  try {
+    if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+      await window.notebookAppApi.setAppState(appDb);
+    }
+  } catch (err) {
+    console.warn(`State save warning:`, err);
+  }
+}
+
+// ==================== PARAMETRIC SVG GEOMETRY ENGINE ====================
+function renderFigureSvg(figKey) {
+  if (!figKey) return ``;
+  const map = {
+    bpt: {
+      cap: `Thales Theorem: DE ∥ BC`,
+      svg: `<svg viewBox="0 0 220 150" width="210" height="142" aria-hidden="true">
+        <polygon points="110,16 30,132 190,132" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="70" y1="74" x2="150" y2="74" stroke="var(--secondary)" stroke-width="2"/>
+        <circle cx="110" cy="16" r="3" fill="var(--on-surface)"/>
+        <circle cx="30" cy="132" r="3" fill="var(--on-surface)"/>
+        <circle cx="190" cy="132" r="3" fill="var(--on-surface)"/>
+        <circle cx="70" cy="74" r="3" fill="var(--secondary)"/>
+        <circle cx="150" cy="74" r="3" fill="var(--secondary)"/>
+        <text x="106" y="12" font-size="11" fill="var(--on-surface)" font-weight="600">A</text>
+        <text x="18" y="138" font-size="11" fill="var(--on-surface)" font-weight="600">B</text>
+        <text x="194" y="138" font-size="11" fill="var(--on-surface)" font-weight="600">C</text>
+        <text x="55" y="76" font-size="11" fill="var(--secondary)" font-weight="600">D</text>
+        <text x="155" y="76" font-size="11" fill="var(--secondary)" font-weight="600">E</text>
+      </svg>`
+    },
+    sim_tri: {
+      cap: `Similar Triangles △ABC ~ △PQR`,
+      svg: `<svg viewBox="0 0 240 130" width="220" height="120" aria-hidden="true">
+        <polygon points="55,18 18,110 92,110" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="55" y1="18" x2="55" y2="110" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <polygon points="175,10 125,115 225,115" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="175" y1="10" x2="175" y2="115" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="52" y="13" font-size="10" fill="var(--on-surface)">A</text>
+        <text x="10" y="118" font-size="10" fill="var(--on-surface)">B</text>
+        <text x="51" y="122" font-size="10" fill="var(--secondary)">M</text>
+        <text x="93" y="118" font-size="10" fill="var(--on-surface)">C</text>
+        <text x="172" y="8" font-size="10" fill="var(--on-surface)">P</text>
+        <text x="116" y="122" font-size="10" fill="var(--on-surface)">Q</text>
+        <text x="171" y="126" font-size="10" fill="var(--secondary)">N</text>
+        <text x="226" y="122" font-size="10" fill="var(--on-surface)">R</text>
+      </svg>`
+    },
+    tangent_pair: {
+      cap: `Tangents PA = PB from external point P`,
+      svg: `<svg viewBox="0 0 230 140" width="215" height="130" aria-hidden="true">
+        <circle cx="80" cy="70" r="44" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="195" y1="70" x2="100" y2="30" stroke="var(--secondary)" stroke-width="2"/>
+        <line x1="195" y1="70" x2="100" y2="110" stroke="var(--secondary)" stroke-width="2"/>
+        <line x1="80" y1="70" x2="100" y2="30" stroke="var(--on-surface-variant)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <line x1="80" y1="70" x2="195" y2="70" stroke="var(--on-surface-variant)" stroke-width="1.5"/>
+        <circle cx="80" cy="70" r="3" fill="var(--primary)"/>
+        <circle cx="195" cy="70" r="3" fill="var(--secondary)"/>
+        <text x="68" y="74" font-size="11" fill="var(--on-surface)" font-weight="600">O</text>
+        <text x="98" y="24" font-size="11" fill="var(--on-surface)" font-weight="600">A</text>
+        <text x="98" y="124" font-size="11" fill="var(--on-surface)" font-weight="600">B</text>
+        <text x="200" y="74" font-size="11" fill="var(--secondary)" font-weight="600">P</text>
+      </svg>`
+    },
+    tangent_right: {
+      cap: `Radius OA ⊥ Tangent PA`,
+      svg: `<svg viewBox="0 0 220 130" width="205" height="120" aria-hidden="true">
+        <circle cx="72" cy="68" r="40" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="72" y1="68" x2="72" y2="28" stroke="var(--on-surface)" stroke-width="2"/>
+        <line x1="30" y1="28" x2="190" y2="28" stroke="var(--secondary)" stroke-width="2"/>
+        <line x1="72" y1="68" x2="175" y2="28" stroke="var(--primary)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <rect x="72" y="28" width="9" height="9" fill="none" stroke="var(--on-surface)" stroke-width="1.2"/>
+        <text x="68" y="82" font-size="11" fill="var(--on-surface)">O</text>
+        <text x="68" y="21" font-size="11" fill="var(--on-surface)">A</text>
+        <text x="176" y="21" font-size="11" fill="var(--secondary)">P / Q</text>
+      </svg>`
+    },
+    tangent_chord: {
+      cap: `Radius perpendicular to tangent at contact`,
+      svg: `<svg viewBox="0 0 220 135" width="205" height="125" aria-hidden="true">
+        <circle cx="110" cy="60" r="44" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="35" y1="104" x2="185" y2="104" stroke="var(--secondary)" stroke-width="2"/>
+        <line x1="110" y1="60" x2="110" y2="104" stroke="var(--on-surface)" stroke-width="1.8"/>
+        <line x1="110" y1="60" x2="152" y2="48" stroke="var(--on-surface)" stroke-width="1.8"/>
+        <line x1="110" y1="104" x2="152" y2="48" stroke="var(--primary)" stroke-width="1.8"/>
+        <text x="100" y="57" font-size="11" fill="var(--on-surface)">O</text>
+        <text x="106" y="118" font-size="11" fill="var(--secondary)">A</text>
+        <text x="157" y="48" font-size="11" fill="var(--on-surface)">B</text>
+        <text x="25" y="108" font-size="10" fill="var(--secondary)">X</text>
+        <text x="188" y="108" font-size="10" fill="var(--secondary)">Y</text>
+      </svg>`
+    },
+    concentric: {
+      cap: `Concentric circles with tangent chord AB`,
+      svg: `<svg viewBox="0 0 200 140" width="190" height="132" aria-hidden="true">
+        <circle cx="100" cy="70" r="52" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="100" cy="70" r="30" fill="none" stroke="var(--secondary)" stroke-width="2"/>
+        <line x1="57" y1="100" x2="143" y2="100" stroke="var(--on-surface)" stroke-width="2"/>
+        <line x1="100" y1="70" x2="100" y2="100" stroke="var(--on-surface-variant)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <line x1="100" y1="70" x2="143" y2="100" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="96" y="64" font-size="11" fill="var(--on-surface)">O</text>
+        <text x="48" y="112" font-size="11" fill="var(--on-surface)">A</text>
+        <text x="97" y="113" font-size="11" fill="var(--secondary)">P</text>
+        <text x="145" y="112" font-size="11" fill="var(--on-surface)">B</text>
+      </svg>`
+    },
+    sector: {
+      cap: `Circular sector of central angle θ`,
+      svg: `<svg viewBox="0 0 180 135" width="175" height="130" aria-hidden="true">
+        <circle cx="90" cy="68" r="50" fill="none" stroke="var(--outline)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <path d="M90,68 L140,68 A50,50 0 0,0 115,25 Z" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+        <text x="77" y="72" font-size="11" fill="var(--on-surface)">O</text>
+        <text x="108" y="61" font-size="11" fill="var(--primary)" font-weight="600">θ</text>
+        <text x="115" y="80" font-size="10" fill="var(--on-surface)">r</text>
+      </svg>`
+    },
+    elevation: {
+      cap: `Right triangle height & distance model`,
+      svg: `<svg viewBox="0 0 220 130" width="205" height="122" aria-hidden="true">
+        <polygon points="45,112 185,112 45,22" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <rect x="45" y="102" width="10" height="10" fill="none" stroke="var(--on-surface)" stroke-width="1.2"/>
+        <text x="26" y="68" font-size="11" fill="var(--on-surface)">h</text>
+        <text x="145" y="105" font-size="11" fill="var(--secondary)" font-weight="600">θ</text>
+        <text x="105" y="126" font-size="10" fill="var(--on-surface-variant)">Horizontal Distance</text>
+      </svg>`
+    },
+    two_cars: {
+      cap: `Tower AB with cars C and D on opposite sides`,
+      svg: `<svg viewBox="0 0 240 135" width="225" height="126" aria-hidden="true">
+        <line x1="20" y1="112" x2="220" y2="112" stroke="var(--on-surface)" stroke-width="2"/>
+        <line x1="120" y1="112" x2="120" y2="28" stroke="var(--primary)" stroke-width="2.5"/>
+        <line x1="120" y1="28" x2="32" y2="112" stroke="var(--secondary)" stroke-width="1.5"/>
+        <line x1="120" y1="28" x2="195" y2="112" stroke="var(--secondary)" stroke-width="1.5"/>
+        <text x="117" y="21" font-size="11" fill="var(--primary)" font-weight="600">A</text>
+        <text x="117" y="126" font-size="11" fill="var(--on-surface)">B</text>
+        <text x="25" y="126" font-size="11" fill="var(--secondary)">C (30°)</text>
+        <text x="184" y="126" font-size="11" fill="var(--secondary)">D (45°)</text>
+      </svg>`
+    },
+    lighthouse: {
+      cap: `Two-level elevation from deck and base`,
+      svg: `<svg viewBox="0 0 230 140" width="215" height="130" aria-hidden="true">
+        <line x1="30" y1="120" x2="205" y2="120" stroke="var(--on-surface)" stroke-width="2"/>
+        <line x1="175" y1="120" x2="175" y2="22" stroke="var(--primary)" stroke-width="2.5"/>
+        <line x1="45" y1="78" x2="175" y2="78" stroke="var(--outline)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="45" y1="120" x2="45" y2="78" stroke="var(--on-surface)" stroke-width="2"/>
+        <line x1="45" y1="120" x2="175" y2="22" stroke="var(--secondary)" stroke-width="1.5"/>
+        <line x1="45" y1="78" x2="175" y2="22" stroke="var(--primary)" stroke-width="1.5"/>
+        <text x="180" y="26" font-size="10" fill="var(--primary)">Top E</text>
+        <text x="180" y="54" font-size="10" fill="var(--on-surface)">h</text>
+        <text x="180" y="102" font-size="10" fill="var(--on-surface)">40 m</text>
+        <text x="66" y="74" font-size="10" fill="var(--primary)">45°</text>
+        <text x="68" y="114" font-size="10" fill="var(--secondary)">60°</text>
+      </svg>`
+    },
+    tent: {
+      cap: `Composite solid: Cone surmounting Cylinder/Hemisphere`,
+      svg: `<svg viewBox="0 0 180 145" width="175" height="140" aria-hidden="true">
+        <polygon points="40,65 90,18 140,65" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+        <rect x="40" y="65" width="100" height="58" fill="none" stroke="var(--on-surface)" stroke-width="2"/>
+        <line x1="90" y1="18" x2="90" y2="65" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="95" y="47" font-size="10" fill="var(--secondary)">h₂</text>
+        <text x="122" y="42" font-size="10" fill="var(--primary)">l</text>
+        <text x="145" y="96" font-size="10" fill="var(--on-surface)">h₁</text>
+      </svg>`
+    },
+    cuboid_sphere: {
+      cap: `Volume conservation: Cuboid recast into Spheres`,
+      svg: `<svg viewBox="0 0 220 120" width="205" height="112" aria-hidden="true">
+        <rect x="18" y="34" width="68" height="48" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+        <text x="100" y="63" font-size="16" fill="var(--secondary)" font-weight="700">→</text>
+        <circle cx="145" cy="58" r="16" fill="var(--secondary-container)" stroke="var(--secondary)" stroke-width="2"/>
+        <circle cx="185" cy="58" r="16" fill="var(--secondary-container)" stroke="var(--secondary)" stroke-width="2"/>
+      </svg>`
+    },
+    cylinder_hemi: {
+      cap: `Cylinder with hemispherical scoops at both ends`,
+      svg: `<svg viewBox="0 0 160 140" width="155" height="135" aria-hidden="true">
+        <rect x="45" y="25" width="70" height="90" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <path d="M45,25 A35,24 0 0,0 115,25" fill="var(--secondary-container)" stroke="var(--secondary)" stroke-width="1.8"/>
+        <path d="M45,115 A35,24 0 0,1 115,115" fill="var(--secondary-container)" stroke="var(--secondary)" stroke-width="1.8"/>
+        <text x="121" y="74" font-size="10" fill="var(--on-surface)">h = 10</text>
+      </svg>`
+    },
+    rhombus: {
+      cap: `Rhombus with perpendicular diagonals`,
+      svg: `<svg viewBox="0 0 200 130" width="190" height="122" aria-hidden="true">
+        <polygon points="100,15 175,65 100,115 25,65" fill="var(--primary-container)" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="25" y1="65" x2="175" y2="65" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="100" y1="15" x2="100" y2="115" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="106" y="61" font-size="10" fill="var(--on-surface)">90°</text>
+      </svg>`
+    },
+    rhombus_circle: {
+      cap: `Parallelogram ABCD circumscribing a circle`,
+      svg: `<svg viewBox="0 0 210 130" width="195" height="120" aria-hidden="true">
+        <polygon points="50,20 175,20 155,110 30,110" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="102" cy="65" r="44" fill="none" stroke="var(--secondary)" stroke-width="2"/>
+        <text x="42" y="15" font-size="10" fill="var(--on-surface)">A</text>
+        <text x="178" y="18" font-size="10" fill="var(--on-surface)">B</text>
+        <text x="158" y="122" font-size="10" fill="var(--on-surface)">C</text>
+        <text x="20" y="122" font-size="10" fill="var(--on-surface)">D</text>
+      </svg>`
+    },
+    right_walk: {
+      cap: `East-North orthogonal displacement`,
+      svg: `<svg viewBox="0 0 210 130" width="195" height="120" aria-hidden="true">
+        <polygon points="30,108 170,108 170,25" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <text x="85" y="123" font-size="10" fill="var(--on-surface)">200 m (E)</text>
+        <text x="174" y="70" font-size="10" fill="var(--on-surface)">150 m (N)</text>
+        <text x="82" y="60" font-size="10" fill="var(--secondary)" font-weight="600">250 m</text>
+      </svg>`
+    },
+    parallelogram: {
+      cap: `Parallelogram diagonals bisect at midpoint`,
+      svg: `<svg viewBox="0 0 210 130" width="195" height="120" aria-hidden="true">
+        <polygon points="55,22 175,22 145,108 25,108" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <line x1="55" y1="22" x2="145" y2="108" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <line x1="175" y1="22" x2="25" y2="108" stroke="var(--secondary)" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <text x="45" y="16" font-size="10" fill="var(--on-surface)">D(3,5)</text>
+        <text x="162" y="16" font-size="10" fill="var(--on-surface)">C(x,6)</text>
+        <text x="142" y="122" font-size="10" fill="var(--on-surface)">B(4,y)</text>
+        <text x="12" y="122" font-size="10" fill="var(--on-surface)">A(1,2)</text>
+      </svg>`
+    },
+    section_axis: {
+      cap: `y-axis intersection point P(0, y)`,
+      svg: `<svg viewBox="0 0 200 130" width="185" height="120" aria-hidden="true">
+        <line x1="100" y1="10" x2="100" y2="120" stroke="var(--on-surface-variant)" stroke-width="1.5"/>
+        <line x1="20" y1="65" x2="180" y2="65" stroke="var(--on-surface-variant)" stroke-width="1.5"/>
+        <line x1="160" y1="30" x2="72" y2="96" stroke="var(--primary)" stroke-width="2"/>
+        <circle cx="100" cy="75" r="4" fill="var(--secondary)"/>
+        <text x="106" y="84" font-size="10" fill="var(--secondary)" font-weight="600">P(0, y)</text>
+      </svg>`
+    },
+    field_square: {
+      cap: `Square PQRS inscribed in right triangle AQC`,
+      svg: `<svg viewBox="0 0 210 135" width="195" height="125" aria-hidden="true">
+        <polygon points="30,115 170,115 170,15" fill="none" stroke="var(--primary)" stroke-width="2"/>
+        <rect x="100" y="65" width="70" height="50" fill="var(--primary-container)" stroke="var(--secondary)" stroke-width="2"/>
+        <text x="174" y="20" font-size="10" fill="var(--on-surface)">A</text>
+        <text x="174" y="118" font-size="10" fill="var(--on-surface)">Q</text>
+        <text x="18" y="118" font-size="10" fill="var(--on-surface)">C</text>
+        <text x="92" y="127" font-size="10" fill="var(--secondary)">P</text>
+        <text x="90" y="62" font-size="10" fill="var(--secondary)">S</text>
+        <text x="174" y="68" font-size="10" fill="var(--secondary)">R</text>
+      </svg>`
+    },
+    parabola: {
+      cap: `Downward parabolic trajectory h(t)`,
+      svg: `<svg viewBox="0 0 200 130" width="185" height="120" aria-hidden="true">
+        <line x1="20" y1="108" x2="185" y2="108" stroke="var(--on-surface-variant)" stroke-width="1.5"/>
+        <line x1="40" y1="15" x2="40" y2="118" stroke="var(--on-surface-variant)" stroke-width="1.5"/>
+        <path d="M40,108 Q100,8 160,108" fill="none" stroke="var(--primary)" stroke-width="2.5"/>
+        <circle cx="100" cy="58" r="3.5" fill="var(--secondary)"/>
+        <text x="86" y="48" font-size="10" fill="var(--secondary)">Peak</text>
+      </svg>`
+    }
+  };
+  const item = map[figKey];
+  if (!item) return ``;
+  return `<figure class="q-figure">${item.svg}<figcaption>${item.cap}</figcaption></figure>`;
+}
+
+// ==================== KATEX & ICON RENDERING ====================
+function renderMathIn(el) {
+  if (!el || typeof renderMathInElement !== `function`) return;
+  renderMathInElement(el, {
+    delimiters: [
+      { left: `$$`, right: `$$`, display: true },
+      { left: `$`, right: `$`, display: false }
+    ],
+    throwOnError: false
+  });
+}
+
+function refreshIcons() {
+  if (window.lucide && typeof window.lucide.createIcons === `function`) {
+    window.lucide.createIcons();
+  }
+}
+
+// ==================== NAVIGATION & SCROLL ====================
+function switchView(viewId) {
+  currentView = viewId;
+  document.querySelectorAll(`.view-section`).forEach(sec => {
+    sec.classList.toggle(`active`, sec.id === `view-${viewId}`);
+  });
+  document.querySelectorAll(`.nav-tab[data-view]`).forEach(btn => {
+    btn.classList.toggle(`active`, btn.dataset.view === viewId);
+  });
+  if (viewId === `formulas`) renderFormulaHub();
+  if (viewId === `profile`) renderProfileView();
+  window.scrollTo({ top: 0, behavior: `smooth` });
+}
+
+function toggleMobileMenu(force) {
+  const menu = document.getElementById(`mobile-dropdown`);
+  const btn = document.getElementById(`mobile-menu-btn`);
+  if (!menu || !btn) return;
+  const open = typeof force === `boolean` ? force : !menu.classList.contains(`open`);
+  menu.classList.toggle(`open`, open);
+  btn.setAttribute(`aria-expanded`, String(open));
+}
+
+window.addEventListener(`scroll`, () => {
+  const nav = document.getElementById(`top-nav`);
+  const topBtn = document.getElementById(`scroll-top-btn`);
+  const y = window.scrollY || document.documentElement.scrollTop;
+  if (nav) nav.classList.toggle(`scrolled`, y > 24);
+  if (topBtn) topBtn.classList.toggle(`visible`, y > 320);
+}, { passive: true });
+
+// ==================== KPI & FILTERING ====================
+function getChapterName(id) {
+  const found = CHAPTERS.find(ch => ch.id === id);
+  return found ? `Ch. ${found.id}: ${found.name}` : `Chapter ${id}`;
+}
+
+function updateKPIs() {
+  const prof = getCurrentProfile();
+  const repCount = QUESTIONS.filter(q => q.rep && q.rep.length > 0).length;
+  const solvedCount = prof.solved.length;
+  const pct = Math.round((solvedCount / QUESTIONS.length) * 100);
+
+  const elTotal = document.getElementById(`kpi-total`);
+  const elRep = document.getElementById(`kpi-repeated`);
+  const elSol = document.getElementById(`kpi-solved`);
+  const elPct = document.getElementById(`kpi-solved-pct`);
+  const elBk = document.getElementById(`kpi-bookmarks`);
+  const elPill = document.getElementById(`nav-user-label`);
+
+  if (elTotal) elTotal.textContent = String(QUESTIONS.length);
+  if (elRep) elRep.textContent = String(repCount);
+  if (elSol) elSol.textContent = String(solvedCount);
+  if (elPct) elPct.textContent = `${pct}% of bank completed`;
+  if (elBk) elBk.textContent = String(prof.bookmarks.length);
+  if (elPill) elPill.textContent = appDb.currentUser ? appDb.currentUser : `Sign in`;
+}
+
+function populateChapterSelects() {
+  const selBank = document.getElementById(`f-chapter`);
+  const selMock = document.getElementById(`m-chapter`);
+  CHAPTERS.forEach(ch => {
+    const opt1 = document.createElement(`option`);
+    opt1.value = String(ch.id);
+    opt1.textContent = `${ch.id}. ${ch.name}`;
+    if (selBank) selBank.appendChild(opt1);
+
+    const opt2 = document.createElement(`option`);
+    opt2.value = String(ch.id);
+    opt2.textContent = `${ch.id}. ${ch.name}`;
+    if (selMock) selMock.appendChild(opt2);
+  });
+}
+
+function getFilteredQuestions() {
+  const prof = getCurrentProfile();
+  const qStr = bankFilters.search.trim().toLowerCase();
+  return QUESTIONS.filter(q => {
+    if (bankFilters.year !== `all` && String(q.y) !== bankFilters.year) return false;
+    if (bankFilters.set !== `all` && q.s !== bankFilters.set) return false;
+    if (bankFilters.chapter !== `all` && String(q.c) !== bankFilters.chapter) return false;
+    if (bankFilters.mark !== `all` && String(q.m) !== bankFilters.mark) return false;
+    if (bankFilters.repeatedOnly && !q.rep) return false;
+    if (bankFilters.bookmarkedOnly && !prof.bookmarks.includes(q.id)) return false;
+    if (bankFilters.unsolvedOnly && prof.solved.includes(q.id)) return false;
+    if (qStr) {
+      const hay = `${q.q} ${q.aText} ${q.rep} ${getChapterName(q.c)} ${q.id}`.toLowerCase();
+      if (!hay.includes(qStr)) return false;
+    }
+    return true;
+  });
+}
+
+function applyFilters() {
+  const elS = document.getElementById(`f-search`);
+  const elY = document.getElementById(`f-year`);
+  const elSet = document.getElementById(`f-set`);
+  const elC = document.getElementById(`f-chapter`);
+  bankFilters.search = elS ? elS.value : ``;
+  bankFilters.year = elY ? elY.value : `all`;
+  bankFilters.set = elSet ? elSet.value : `all`;
+  bankFilters.chapter = elC ? elC.value : `all`;
+  currentPage = 1;
+  renderQuestionBank();
+}
+
+function setMarkFilter(markVal, btn) {
+  bankFilters.mark = markVal;
+  document.querySelectorAll(`.filter-pill[data-mark]`).forEach(p => p.classList.remove(`active`));
+  if (btn) btn.classList.add(`active`);
+  currentPage = 1;
+  renderQuestionBank();
+}
+
+function toggleQuickFlag(flag, btn) {
+  if (flag === `repeated`) bankFilters.repeatedOnly = !bankFilters.repeatedOnly;
+  if (flag === `bookmarks`) bankFilters.bookmarkedOnly = !bankFilters.bookmarkedOnly;
+  if (flag === `unsolved`) bankFilters.unsolvedOnly = !bankFilters.unsolvedOnly;
+  if (btn) btn.classList.toggle(`active`);
+  currentPage = 1;
+  renderQuestionBank();
+}
+
+function resetBankFilters() {
+  bankFilters = {
+    search: ``, year: `all`, set: `all`, chapter: `all`, mark: `all`,
+    repeatedOnly: false, bookmarkedOnly: false, unsolvedOnly: false
+  };
+  [`f-search`].forEach(id => { const el = document.getElementById(id); if (el) el.value = ``; });
+  [`f-year`, `f-set`, `f-chapter`].forEach(id => { const el = document.getElementById(id); if (el) el.value = `all`; });
+  document.querySelectorAll(`.filter-pill`).forEach(p => p.classList.remove(`active`));
+  const allBtn = document.querySelector(`.filter-pill[data-mark="all"]`);
+  if (allBtn) allBtn.classList.add(`active`);
+  currentPage = 1;
+  renderQuestionBank();
+}
+
+function renderQuestionBank() {
+  const container = document.getElementById(`questions-container`);
+  const summaryEl = document.getElementById(`results-summary`);
+  const pageEl = document.getElementById(`page-indicator`);
+  const prevBtn = document.getElementById(`prev-page-btn`);
+  const nextBtn = document.getElementById(`next-page-btn`);
+  if (!container) return;
+
+  const filtered = getFilteredQuestions();
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  if (currentPage > totalPages) currentPage = totalPages;
+
+  const start = (currentPage - 1) * PAGE_SIZE;
+  const slice = filtered.slice(start, start + PAGE_SIZE);
+  const prof = getCurrentProfile();
+
+  if (summaryEl) {
+    summaryEl.textContent = filtered.length === 0
+      ? `0 matching questions found`
+      : `Showing ${start + 1}–${Math.min(start + PAGE_SIZE, filtered.length)} of ${filtered.length} questions`;
+  }
+  if (pageEl) pageEl.textContent = `Page ${currentPage} of ${totalPages}`;
+  if (prevBtn) prevBtn.disabled = currentPage <= 1;
+  if (nextBtn) nextBtn.disabled = currentPage >= totalPages;
+
+  if (slice.length === 0) {
+    container.innerHTML = `<div class="tile" style="text-align:center;">
+      <p style="margin:0 0 var(--space-md); color:var(--on-surface-variant);">No questions match your active filters.</p>
+      <button type="button" class="btn-primary" onclick="resetBankFilters()">Clear All Filters</button>
+    </div>`;
+    return;
+  }
+
+  const letters = [`(a)`, `(b)`, `(c)`, `(d)`];
+  container.innerHTML = slice.map(q => {
+    const isBk = prof.bookmarks.includes(q.id);
+    const isSol = prof.solved.includes(q.id);
+    const chosen = mcqSessionChoices[q.id];
+    const figHtml = renderFigureSvg(q.fig);
+
+    const mcqHtml = q.opts ? `<div class="mcq-grid">${q.opts.map((opt, idx) => {
+      let cls = `mcq-opt`;
+      if (chosen !== undefined) {
+        if (idx === q.ans) cls += ` opt-correct`;
+        else if (idx === chosen) cls += ` opt-wrong`;
+      }
+      return `<button type="button" class="${cls}" onclick="pickBankMcq('${q.id}', ${idx})">
+        <span style="font-family:var(--font-mono); font-weight:600;">${letters[idx]}</span>
+        <span>${opt}</span>
+      </button>`;
+    }).join(``)}</div>` : ``;
+
+    const stepsHtml = q.steps.map((st, i) => `
+      <div class="sol-step">
+        <span class="step-num">${i + 1}</span>
+        <div>${st}</div>
+      </div>`).join(``);
+
+    return `<article class="q-card" id="card-${q.id}">
+      <div class="q-card-head">
+        <div class="q-tags">
+          <span class="chip mono">${q.y} · ${q.s}</span>
+          <span class="chip">${q.m} ${q.m === 1 ? `Mark` : `Marks`}</span>
+          <span class="chip neutral">${getChapterName(q.c)}</span>
+          ${q.rep ? `<span class="chip repeated">${q.rep}</span>` : ``}
+          ${isSol ? `<span class="chip solved">Solved</span>` : ``}
+        </div>
+        <div class="q-actions">
+          <button type="button" class="icon-btn ${isBk ? `active-bookmark` : ``}" onclick="toggleBookmark('${q.id}')" aria-label="Bookmark question">
+            <i data-lucide="bookmark" width="15" height="15"></i>
+          </button>
+          <button type="button" class="icon-btn ${isSol ? `active-solved` : ``}" onclick="toggleSolved('${q.id}')" aria-label="Mark as solved">
+            <i data-lucide="check-circle-2" width="15" height="15"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="q-body ${figHtml ? `` : `no-fig`}">
+        <div>
+          <div class="q-text">${q.q}</div>
+          ${mcqHtml}
+        </div>
+        ${figHtml}
+      </div>
+
+      <div style="display:flex; gap:var(--space-sm); flex-wrap:wrap; align-items:center;">
+        <button type="button" class="btn-ghost" onclick="toggleSolution('${q.id}', this)">
+          View Step-by-Step Solution
+        </button>
+      </div>
+
+      <div id="sol-${q.id}" class="sol-drawer">
+        ${stepsHtml}
+        <div class="final-ans-bar">Final Answer: ${q.aText}</div>
+      </div>
+    </article>`;
+  }).join(``);
+
+  renderMathIn(container);
+  refreshIcons();
+}
+
+function changePage(delta) {
+  currentPage += delta;
+  renderQuestionBank();
+  window.scrollTo({ top: 260, behavior: `smooth` });
+}
+
+function pickBankMcq(qId, idx) {
+  mcqSessionChoices[qId] = idx;
+  const q = QUESTIONS.find(item => item.id === qId);
+  if (q && idx === q.ans) {
+    const prof = getCurrentProfile();
+    if (!prof.solved.includes(qId)) {
+      prof.solved.push(qId);
+      savePersistedState();
+      updateKPIs();
+    }
+  }
+  renderQuestionBank();
+}
+
+function toggleSolution(qId, btn) {
+  const drawer = document.getElementById(`sol-${qId}`);
+  if (!drawer) return;
+  const open = !drawer.classList.contains(`open`);
+  drawer.classList.toggle(`open`, open);
+  if (btn) btn.textContent = open ? `Hide Solution` : `View Step-by-Step Solution`;
+}
+
+function toggleAllSolutions(open) {
+  document.querySelectorAll(`#questions-container .sol-drawer`).forEach(d => {
+    d.classList.toggle(`open`, open);
+  });
+}
+
+function toggleBookmark(qId) {
+  const prof = getCurrentProfile();
+  const idx = prof.bookmarks.indexOf(qId);
+  if (idx >= 0) prof.bookmarks.splice(idx, 1);
+  else prof.bookmarks.push(qId);
+  savePersistedState();
+  updateKPIs();
+  renderQuestionBank();
+}
+
+function toggleSolved(qId) {
+  const prof = getCurrentProfile();
+  const idx = prof.solved.indexOf(qId);
+  if (idx >= 0) prof.solved.splice(idx, 1);
+  else prof.solved.push(qId);
+  savePersistedState();
+  updateKPIs();
+  renderQuestionBank();
+}
+
+// ==================== FORMULA & KEY POINTS REVISION HUB ====================
+function renderFormulaHub() {
+  const chapGrid = document.getElementById(`formula-chapter-grid`);
+  const detailArea = document.getElementById(`formula-detail-area`);
+  if (!chapGrid || !detailArea) return;
+
+  chapGrid.innerHTML = CHAPTERS.map(ch => `
+    <button type="button" class="chap-btn ${ch.id === activeFormulaChap ? `active` : ``}" onclick="selectFormulaChap(${ch.id})">
+      <span>${ch.id}. ${ch.name}</span>
+      <span class="chip mono">${QUESTIONS.filter(q => q.c === ch.id).length} Qs</span>
+    </button>
+  `).join(``);
+
+  const items = FORMULAS[activeFormulaChap] || [];
+  const figMap = { 6: `bpt`, 7: `section_axis`, 9: `elevation`, 10: `tangent_pair`, 11: `sector`, 12: `tent` };
+  const figHtml = renderFigureSvg(figMap[activeFormulaChap]);
+
+  detailArea.innerHTML = items.map(f => `
+    <div class="formula-card">
+      <h3>${f.t}</h3>
+      <div class="formula-math">${f.m}</div>
+      <p style="margin:0; font-size:0.9rem; color:var(--on-surface-variant);">${f.d}</p>
+    </div>
+  `).join(``) + (figHtml ? `<div class="formula-card"><h3>Key Visual Schematic</h3>${figHtml}</div>` : ``);
+
+  renderMathIn(detailArea);
+}
+
+function selectFormulaChap(chId) {
+  activeFormulaChap = chId;
+  renderFormulaHub();
+}
+
+// ==================== TIMED MOCK TEST SIMULATOR ====================
+function onMockPresetChange() {
+  const preset = document.getElementById(`m-preset`)?.value;
+  const minEl = document.getElementById(`m-minutes`);
+  const markEl = document.getElementById(`m-mark`);
+  if (!minEl || !markEl) return;
+  if (preset === `full80`) { minEl.value = `180`; markEl.value = `all`; }
+  if (preset === `quick20`) { minEl.value = `30`; }
+  if (preset === `mcq20`) { minEl.value = `25`; markEl.value = `1`; }
+}
+
+function buildBlueprintPaper(pool) {
+  // CBSE 80-mark pattern: 20x1M + 5x2M + 6x3M + 3x4M + 4x5M = 38 Qs, 80 Marks
+  const pick = (m, count) => {
+    const arr = pool.filter(q => q.m === m).sort(() => Math.random() - 0.5);
+    return arr.slice(0, count);
+  };
+  return [
+    ...pick(1, 20),
+    ...pick(2, 5),
+    ...pick(3, 6),
+    ...pick(4, 3),
+    ...pick(5, 4)
+  ];
+}
+
+function startMockTest() {
+  const preset = document.getElementById(`m-preset`)?.value || `full80`;
+  const chap = document.getElementById(`m-chapter`)?.value || `all`;
+  const mark = document.getElementById(`m-mark`)?.value || `all`;
+  const mins = Math.max(5, Math.min(240, Number(document.getElementById(`m-minutes`)?.value || 180)));
+  const msgEl = document.getElementById(`mock-setup-msg`);
+
+  let pool = QUESTIONS.filter(q => {
+    if (chap !== `all` && String(q.c) !== chap) return false;
+    if (mark !== `all` && String(q.m) !== mark) return false;
+    return true;
+  });
+
+  let selected = [];
+  if (preset === `full80` && chap === `all` && mark === `all`) {
+    selected = buildBlueprintPaper(pool);
+  } else {
+    const limit = preset === `mcq20` ? 20 : (preset === `quick20` ? 15 : 25);
+    selected = pool.sort(() => Math.random() - 0.5).slice(0, limit);
+  }
+
+  if (selected.length === 0) {
+    if (msgEl) {
+      msgEl.textContent = `No questions match that chapter/mark combination. Try selecting All Marks.`;
+      msgEl.className = `status-msg err show`;
+    }
+    return;
+  }
+  if (msgEl) msgEl.className = `status-msg`;
+
+  if (mockState.timerId) clearInterval(mockState.timerId);
+  mockState = {
+    active: true,
+    questions: selected,
+    idx: 0,
+    answers: {},
+    flags: {},
+    secondsLeft: mins * 60,
+    totalSeconds: mins * 60,
+    timerId: null,
+    modeLabel: preset === `full80` && chap === `all` && mark === `all`
+      ? `Full Board Paper (80 Marks)`
+      : `Custom Mock (${selected.length} Qs)`
+  };
+
+  document.getElementById(`mock-setup`).style.display = `none`;
+  document.getElementById(`mock-results`).style.display = `none`;
+  document.getElementById(`mock-active`).style.display = `block`;
+
+  updateMockTimerDisplay();
+  mockState.timerId = setInterval(() => {
+    mockState.secondsLeft -= 1;
+    updateMockTimerDisplay();
+    if (mockState.secondsLeft <= 0) {
+      submitMockTest(null, true);
+    }
+  }, 1000);
+
+  renderMockQuestion();
+}
+
+function updateMockTimerDisplay() {
+  const el = document.getElementById(`mock-timer`);
+  if (!el) return;
+  const s = Math.max(0, mockState.secondsLeft);
+  const hh = String(Math.floor(s / 3600)).padStart(2, `0`);
+  const mm = String(Math.floor((s % 3600) / 60)).padStart(2, `0`);
+  const ss = String(s % 60).padStart(2, `0`);
+  el.textContent = `${hh}:${mm}:${ss}`;
+}
+
+function renderMockQuestion() {
+  const q = mockState.questions[mockState.idx];
+  if (!q) return;
+
+  const counterEl = document.getElementById(`mock-q-counter`);
+  const metaEl = document.getElementById(`mock-q-meta`);
+  const bodyEl = document.getElementById(`mock-q-body`);
+  const inputEl = document.getElementById(`mock-q-input-area`);
+  const palEl = document.getElementById(`mock-palette`);
+
+  if (counterEl) counterEl.textContent = `Q ${mockState.idx + 1} / ${mockState.questions.length}`;
+  if (metaEl) metaEl.textContent = `${q.m} ${q.m === 1 ? `Mark` : `Marks`} · ${getChapterName(q.c)}`;
+
+  const figHtml = renderFigureSvg(q.fig);
+  if (bodyEl) {
+    bodyEl.className = `q-body ${figHtml ? `` : `no-fig`}`;
+    bodyEl.innerHTML = `<div class="q-text">${q.q}</div>${figHtml}`;
+    renderMathIn(bodyEl);
+  }
+
+  if (inputEl) {
+    const letters = [`(a)`, `(b)`, `(c)`, `(d)`];
+    if (q.opts) {
+      const sel = mockState.answers[q.id];
+      inputEl.innerHTML = `<div class="mcq-grid">${q.opts.map((opt, idx) => `
+        <button type="button" class="mcq-opt ${sel === idx ? `opt-selected` : ``}" onclick="saveMockMcq('${q.id}', ${idx})">
+          <span style="font-family:var(--font-mono); font-weight:600;">${letters[idx]}</span>
+          <span>${opt}</span>
+        </button>`).join(``)}</div>`;
+      renderMathIn(inputEl);
+    } else {
+      const savedText = mockState.answers[q.id] || ``;
+      inputEl.innerHTML = `<div class="field-group">
+        <label for="mock-subj-ans">Working notes / Final answer (solutions remain hidden until submission)</label>
+        <textarea id="mock-subj-ans" rows="4" class="field-control" placeholder="Write your steps or final answer here…" oninput="saveMockSubj('${q.id}', this.value)">${savedText}</textarea>
+      </div>`;
+    }
+  }
+
+  if (palEl) {
+    palEl.innerHTML = mockState.questions.map((item, i) => {
+      const hasAns = mockState.answers[item.id] !== undefined && mockState.answers[item.id] !== ``;
+      const isFlagged = Boolean(mockState.flags[item.id]);
+      let cls = `pal-btn`;
+      if (i === mockState.idx) cls += ` current`;
+      if (isFlagged) cls += ` marked`;
+      else if (hasAns) cls += ` answered`;
+      return `<button type="button" class="${cls}" onclick="jumpMockQuestion(${i})">${i + 1}</button>`;
+    }).join(``);
+  }
+}
+
+function saveMockMcq(qId, idx) {
+  mockState.answers[qId] = idx;
+  renderMockQuestion();
+}
+
+function saveMockSubj(qId, val) {
+  mockState.answers[qId] = val;
+}
+
+function stepMockQuestion(delta) {
+  const next = mockState.idx + delta;
+  if (next >= 0 && next < mockState.questions.length) {
+    mockState.idx = next;
+    renderMockQuestion();
+  }
+}
+
+function jumpMockQuestion(i) {
+  mockState.idx = i;
+  renderMockQuestion();
+}
+
+function toggleMockFlag() {
+  const q = mockState.questions[mockState.idx];
+  if (!q) return;
+  mockState.flags[q.id] = !mockState.flags[q.id];
+  renderMockQuestion();
+}
+
+function submitMockTest(btn, autoSubmit) {
+  if (!mockState.active) return;
+  if (!autoSubmit && btn && btn.dataset.confirm !== `yes`) {
+    btn.dataset.confirm = `yes`;
+    btn.textContent = `Confirm Submit?`;
+    setTimeout(() => {
+      if (btn && btn.dataset.confirm === `yes`) {
+        btn.dataset.confirm = ``;
+        btn.textContent = `Submit Paper`;
+      }
+    }, 3500);
+    return;
+  }
+
+  clearInterval(mockState.timerId);
+  mockState.active = false;
+  document.getElementById(`mock-active`).style.display = `none`;
+
+  let totalMarks = 0;
+  let earnedMarks = 0;
+  let mcqCorrect = 0;
+  let mcqTotal = 0;
+
+  mockState.questions.forEach(q => {
+    totalMarks += q.m;
+    const userAns = mockState.answers[q.id];
+    if (q.opts) {
+      mcqTotal += 1;
+      if (userAns === q.ans) {
+        earnedMarks += q.m;
+        mcqCorrect += 1;
+      }
+    } else if (typeof userAns === `string` && userAns.trim().length > 0) {
+      // Award provisional attempt credit; user can inspect full rubric below
+      earnedMarks += q.m;
+    }
+  });
+
+  const acc = totalMarks > 0 ? Math.round((earnedMarks / totalMarks) * 100) : 0;
+  const prof = getCurrentProfile();
+  prof.history.unshift({
+    date: new Date().toLocaleDateString(`en-GB`),
+    mode: mockState.modeLabel,
+    count: mockState.questions.length,
+    score: `${earnedMarks} / ${totalMarks}`,
+    accuracy: `${acc}%`
+  });
+  savePersistedState();
+  renderProfileView();
+
+  const resEl = document.getElementById(`mock-results`);
+  resEl.style.display = `grid`;
+  resEl.innerHTML = `
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-md);">
+      <div>
+        <h2 style="margin:0; font-family:var(--font-headline);">Mock Examination Report</h2>
+        <p style="margin:0.25rem 0 0; color:var(--on-surface-variant);">MCQs auto-graded; subjective questions now unlocked with full step-by-step board marking solutions.</p>
+      </div>
+      <button type="button" class="btn-primary" onclick="resetMockView()">Configure New Test</button>
+    </div>
+    <div class="kpi-grid" style="grid-template-columns:repeat(3, minmax(0, 1fr));">
+      <div class="tile figure" style="background:var(--background);"><div class="label">Provisional Score</div><div class="value">${earnedMarks} / ${totalMarks}</div><div class="caption">Marks</div></div>
+      <div class="tile figure" style="background:var(--background);"><div class="label">MCQ Accuracy</div><div class="value">${mcqTotal ? `${mcqCorrect}/${mcqTotal}` : `N/A`}</div><div class="caption">Auto-evaluated</div></div>
+      <div class="tile figure" style="background:var(--background);"><div class="label">Overall Accuracy</div><div class="value">${acc}%</div><div class="caption">Saved to Profile History</div></div>
+    </div>
+    <div class="questions-list">
+      ${mockState.questions.map((q, i) => `
+        <div class="tile" style="background:var(--background); display:grid; gap:var(--space-sm);">
+          <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.4rem;">
+            <strong>Q${i + 1}. (${q.m} ${q.m === 1 ? `Mark` : `Marks`})</strong>
+            <span class="chip">${getChapterName(q.c)}</span>
+          </div>
+          <div>${q.q}</div>
+          <div class="final-ans-bar">Official Answer: ${q.aText}</div>
+          <div>${q.steps.map((s, si) => `<div><strong>Step ${si + 1}:</strong> ${s}</div>`).join(``)}</div>
+        </div>
+      `).join(``)}
+    </div>
+  `;
+  renderMathIn(resEl);
+}
+
+function resetMockView() {
+  document.getElementById(`mock-results`).style.display = `none`;
+  document.getElementById(`mock-setup`).style.display = `block`;
+}
+
+// ==================== LOCAL USER PROFILE SYSTEM ====================
+function handleAuth(action) {
+  const nameInput = document.getElementById(`auth-name`);
+  const passInput = document.getElementById(`auth-pass`);
+  const statusEl = document.getElementById(`auth-status`);
+  const name = (nameInput?.value || ``).trim();
+  const pass = (passInput?.value || ``).trim();
+
+  const showMsg = (msg, ok) => {
+    if (!statusEl) return;
+    statusEl.textContent = msg;
+    statusEl.className = `status-msg ${ok ? `ok` : `err`} show`;
+  };
+
+  if (!name || !pass) {
+    showMsg(`Please enter both your Student Name and Password.`, false);
+    return;
+  }
+
+  if (action === `register`) {
+    if (appDb.users[name]) {
+      showMsg(`Profile "${name}" already exists. Use Sign In instead.`, false);
+      return;
+    }
+    const guest = appDb.users[`Guest`];
+    appDb.users[name] = {
+      password: pass,
+      bookmarks: guest ? [...guest.bookmarks] : [],
+      solved: guest ? [...guest.solved] : [],
+      history: guest ? [...guest.history] : []
+    };
+    appDb.currentUser = name;
+    savePersistedState();
+    showMsg(`Profile "${name}" created and signed in.`, true);
+  } else {
+    const existing = appDb.users[name];
+    if (!existing) {
+      showMsg(`Profile "${name}" not found. Click "Register New Profile" to create it.`, false);
+      return;
+    }
+    if (existing.password !== pass) {
+      showMsg(`Incorrect password for "${name}". Please try again.`, false);
+      return;
+    }
+    appDb.currentUser = name;
+    savePersistedState();
+    showMsg(`Signed in as "${name}".`, true);
+  }
+  refreshAllUI();
+}
+
+function logoutUser() {
+  appDb.currentUser = null;
+  savePersistedState();
+  refreshAllUI();
+}
+
+function resetProfileProgress(btn) {
+  if (btn && btn.dataset.confirm !== `yes`) {
+    btn.dataset.confirm = `yes`;
+    btn.textContent = `Confirm Reset?`;
+    setTimeout(() => {
+      if (btn) { btn.dataset.confirm = ``; btn.textContent = `Reset Progress`; }
+    }, 3000);
+    return;
+  }
+  const prof = getCurrentProfile();
+  prof.bookmarks = [];
+  prof.solved = [];
+  prof.history = [];
+  savePersistedState();
+  refreshAllUI();
+}
+
+function renderProfileView() {
+  const authBox = document.getElementById(`auth-form-box`);
+  const activeBox = document.getElementById(`active-profile-box`);
+  const nameDisplay = document.getElementById(`profile-display-name`);
+  const chapList = document.getElementById(`chapter-progress-list`);
+  const histBody = document.getElementById(`test-history-tbody`);
+  const prof = getCurrentProfile();
+
+  if (appDb.currentUser && appDb.users[appDb.currentUser]) {
+    if (authBox) authBox.style.display = `none`;
+    if (activeBox) activeBox.style.display = `grid`;
+    if (nameDisplay) nameDisplay.textContent = appDb.currentUser;
+  } else {
+    if (authBox) authBox.style.display = `grid`;
+    if (activeBox) activeBox.style.display = `none`;
+  }
+
+  if (chapList) {
+    chapList.innerHTML = CHAPTERS.map(ch => {
+      const total = QUESTIONS.filter(q => q.c === ch.id).length;
+      const done = QUESTIONS.filter(q => q.c === ch.id && prof.solved.includes(q.id)).length;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+      return `<div style="display:grid; gap:0.2rem;">
+        <div style="display:flex; justify-content:space-between; font-size:0.84rem;">
+          <span>${ch.id}. ${ch.name}</span>
+          <span style="font-family:var(--font-mono); color:var(--on-surface-variant);">${done}/${total} (${pct}%)</span>
+        </div>
+        <div style="height:6px; background:var(--surface-container); border-radius:var(--rounded); overflow:hidden;">
+          <div style="height:100%; width:${pct}%; background:var(--primary);"></div>
+        </div>
+      </div>`;
+    }).join(``);
+  }
+
+  if (histBody) {
+    if (!prof.history || prof.history.length === 0) {
+      histBody.innerHTML = `<tr><td colspan="5" style="color:var(--on-surface-variant);">No mock tests completed yet. Start one in the Mock Test tab.</td></tr>`;
+    } else {
+      histBody.innerHTML = prof.history.map(h => `
+        <tr>
+          <td>${h.date}</td>
+          <td>${h.mode}</td>
+          <td>${h.count}</td>
+          <td>${h.score}</td>
+          <td><span class="chip solved">${h.accuracy}</span></td>
+        </tr>
+      `).join(``);
+    }
+  }
+}
+
+function exportProgressCsv() {
+  const prof = getCurrentProfile();
+  const rows = [[`Question_ID`, `Year`, `Set`, `Chapter`, `Marks`, `Solved`, `Bookmarked`]];
+  QUESTIONS.forEach(q => {
+    rows.push([
+      q.id,
+      q.y,
+      q.s,
+      `"${getChapterName(q.c)}"`,
+      q.m,
+      prof.solved.includes(q.id) ? `Yes` : `No`,
+      prof.bookmarks.includes(q.id) ? `Yes` : `No`
+    ]);
+  });
+  const csv = rows.map(r => r.join(`,`)).join(`\n`);
+  if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+    window.notebookAppApi.triggerFileDownload(`cbse_class10_maths_progress.csv`, csv, `text/csv`);
+  }
+}
+
+function refreshAllUI() {
+  updateKPIs();
+  renderQuestionBank();
+  renderFormulaHub();
+  renderProfileView();
+  refreshIcons();
+}
+
+document.addEventListener(`DOMContentLoaded`, () => {
+  populateChapterSelects();
+  loadPersistedState();
+});
+</script>
+</body>
+</html>
